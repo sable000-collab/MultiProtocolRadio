@@ -1,0 +1,21 @@
+Schematic 1 GND
+Schematic 2 TX U14.4 R70 33 series
+Schematic 3 RX U14.1 R71 47k pull-up to 3V3_DIG
+Schematic 4 RTS_N U14.6 R72 33 series
+Schematic 5 CTS_N U14.5 R74 47k pull-up to 3V3_DIG
+Schematic 6 DTR_N U14.10 R73 33 series
+Schematic 7 DSR_N U14.9 R75 47k pull-up to 3V3_DIG
+Schematic 8 DCD_N U14.8 R76 47k pull-up to 3V3_DIG
+Schematic 9 RI_N U14.7 R79 47k pull-up to 3V3_DIG
+Schematic 10 GND
+PCB 1 GND
+PCB 2 TX U14.4 R70 33 series
+PCB 3 RX U14.1 R71 47k pull-up to 3V3_DIG
+PCB 4 RTS_N U14.6 R72 33 series
+PCB 5 CTS_N U14.5 R74 47k pull-up to 3V3_DIG
+PCB 6 DTR_N U14.10 R73 33 series
+PCB 7 DSR_N U14.9 R75 47k pull-up to 3V3_DIG
+PCB 8 DCD_N U14.8 R76 47k pull-up to 3V3_DIG
+PCB 9 RI_N U14.7 R79 47k pull-up to 3V3_DIG
+PCB 10 GND
+PASS J3 has two grounds, eight signals and no supply contact
