@@ -1,0 +1,34 @@
+Mask regions excluded from flash screen: ['J4', 'J5', 'J6']
+Mask flashes 920, paste flashes 838
+U14: 65 lands, 73 paste apertures
+  min gap mm: Cu 0.230000, mask 0.110000, paste 0.230000
+  center: 9 x 1 mm square, 1.5 mm pitch, 49.83% area
+  9 x (1.0, 1.0) mm, AR at 100/120/125 um: 2.5 2.0833 2.0
+  64 x (0.27, 0.85) mm, AR at 100/120/125 um: 1.0571 0.8809 0.8457
+U15: 36 lands, 36 paste apertures
+  min gap mm: Cu 0.400000, mask 0.400000, paste 0.400000
+  36 x (0.6, 2.4) mm, AR at 100/120/125 um: 2.4845 2.0704 1.9876
+U19: 36 lands, 36 paste apertures
+  min gap mm: Cu 0.400000, mask 0.400000, paste 0.400000
+  36 x (0.6, 2.4) mm, AR at 100/120/125 um: 2.4845 2.0704 1.9876
+U23: 48 lands, 48 paste apertures
+  min gap mm: Cu 0.166274, mask 0.166274, paste 0.243879
+  U23 paste / copper range: 79.984% to 79.995%
+  44 x (0.25, 0.30000000000000004) mm, AR at 100/120/125 um: 0.7219 0.6016 0.5775
+  4 x (0.4472, 0.4472) mm, AR at 100/120/125 um: 1.118 0.9317 0.8944
+Coincident mask flashes: 4
+Unique paste flashes by component: 834
+Mask flash pairs below 0.100 mm (overlapping shapes may share an opening):
+AR below 0.66 at 0.100 mm: {}
+AR below 0.66 at 0.120 mm: {'U23': 44}
+AR below 0.66 at 0.125 mm: {'U23': 44}
+U14 row/corner webs um 110.0 122.725
+U14 different-net F.Cu tracks and vias clear of 90 um mask buffer
+U23 different-net F.Cu tracks and vias clear of 90 um mask buffer
+Proposed 100 um rectangle (176.85, 43.6, 207.75, 69.1) mm from bottom left, 2 mm aperture keepout
+Thin group ['C15', 'C16', 'C17', 'C57', 'C58', 'C59', 'C60', 'J6', 'R103', 'R12', 'R13', 'U23', 'U4']
+Minimum nominal AR with outside foil 0.12 mm 0.7219
+Minimum nominal AR with outside foil 0.125 mm 0.7219
+U23 limiting foil thickness at AR 0.66, um 109.38
+U14 per-pin ideal volume vs original 125 um rectangle, percent [71.21, 85.46, 89.02]
+U23 illustrative -10 um on both dimensions at 105 um, fixed radius, AR 0.6615

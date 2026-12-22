@@ -6,7 +6,7 @@ Sheet 6 uses U14. CP2108.csv covers all 64 pins and EP65. Connections.csv lists 
 
 Feed U14 from U6. Join pins 58 and 60 with a short trace. Place C35/C36 there, C37/C38 at pin 24, C39/C40 at pin 39 and C41/C42 at pin 3. VIO pins 24/39 and VSS pins 25/59/EP65 are stacked in the symbol. Ground VSSHD pin 2. Leave 35/36 open. R33 pulls up RESET. Connect U12.4 to U14.61 and U13.3/7 to U14.62/63. VBUS_RAW stays off the power rails.
 
-The local footprint follows Silicon Labs table 5.2. Pitch 0.50 mm, row spacing 8.90 mm and pads 0.30 × 0.85 mm. Ground the 4.25 mm square EP. Use nine 1 mm square paste windows on 1.5 mm centers. A 0.06 mm mask expansion leaves a 0.08 mm web. Confirm fabrication rules and run DRC.
+[Step 31](Step31.md) uses rounded 0.27 × 0.85 mm lands, 0.50 mm pitch, 8.90 mm opposing centers and 0.06 mm mask expansion. Ground the 4.25 mm square EP. Retain nine 1 mm square paste windows on 1.5 mm centers. Confirm CAM and placement tolerances.
 
 ## UART and GPIO
 

@@ -95,7 +95,7 @@ for ref in focus:
     if ref=='U23' and not baseline:
         assert web(c)>=.16 and web(m)>=.16
         assert all(a.r==.03 for a in c if int(a.pad)<=44)
-        assert all(a.r==.025 for a in p if a.w<.4)
+        assert {a.r for a in p if a.w<.4} in ({.025}, {.081})
         areas = [100*next(t.area() for t in p if (t.x,t.y)==(a.x,a.y))/a.area() for a in c]
         print(f'  U23 paste / copper range: {min(areas):.3f}% to {max(areas):.3f}%')
     for a in c:

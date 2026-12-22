@@ -79,13 +79,14 @@ f = b.FindFootprintByReference('U14')
 pads = [f.FindPadByNumber(str(k)) for k in range(1, 65)]
 
 def web(a, c):
-    """U14 rectangular lands with rounded mask expansion in the Gerber."""
+    """U14 rounded lands with radial mask expansion."""
     gap = []
+    radius = sum(i.GetRoundRectCornerRadius() for i in (a,c))
     for attr in ('x', 'y'):
         pitch = abs(getattr(a.GetPosition(), attr) - getattr(c.GetPosition(), attr))
         size = sum((i.GetBoundingBox().GetWidth() if attr == 'x' else i.GetBoundingBox().GetHeight() for i in (a, c))) / 2
-        gap.append(max(0, pitch - size))
-    return (math.hypot(*gap) - sum((i.GetSolderMaskExpansion(p.F_Mask) for i in (a, c)))) / 1000000.0
+        gap.append(max(0, pitch - size + radius))
+    return (math.hypot(*gap) - radius - sum((i.GetSolderMaskExpansion(p.F_Mask) for i in (a, c)))) / 1000000.0
 print('U14 nominal mask web, row %.4f mm, corner %.4f mm' % (web(pads[0], pads[1]), web(pads[15], pads[16])))
 print('Radio trunk trace lengths by layer, mm (sum includes branches)')
 for net in sorted({t.GetNetname() for t in TR if uart(t.GetNetname())}):

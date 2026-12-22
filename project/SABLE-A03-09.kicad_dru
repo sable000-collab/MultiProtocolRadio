@@ -3,6 +3,6 @@
  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U23') && B.memberOfFootprint('U23')")
  (constraint clearance (min 0.16mm)))
 
-(rule "CP2108 prescribed corner lands"
+(rule "CP2108 green mask web allowance"
  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U14') && B.memberOfFootprint('U14')")
- (constraint clearance (min 0.175mm)))
+ (constraint clearance (min 0.225mm)))

@@ -1,5 +1,7 @@
 # Step 23 · Base assembly review
 
+[Step 31](../docs/design/Step31.md) supersedes the Step 22 U14 and U23 aperture geometry. Use the updated [CAM questions](../docs/design/CAM22.md).
+
 [Step 28](../docs/design/Step28.md) reserves TDK C3225X7R1C226M250AC for C14, C17, C20 and C23. The six remaining 22 µF parts retain the Yageo candidate. [Bias worksheet](Bias28.csv).
 
 Step 27 selects **Same Sky PJ-102BH** at J1 for a 5.5 × 2.5 mm center-positive 12 V adapter. Fit J1 after reflow. [Selection and checks](../docs/design/Step27.md).
