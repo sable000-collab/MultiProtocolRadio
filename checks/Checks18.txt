@@ -1,0 +1,11 @@
+pad net check 898
+J7 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J8 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J9 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+PASS via drill and pad clearance, return nets, RT strap, top-only SW and four monitor channels
+USB_DP total drawn segments 13.19 mm, vias 0
+USB_DM total drawn segments 13.66 mm, vias 0
+/05 - USB-C/PORT_DP total drawn segments 16.06 mm, vias 0
+/05 - USB-C/PORT_DM total drawn segments 15.88 mm, vias 2
+PASS complete pad inventory and LED DNP flags
+PASS C4 standard F polarity, 4 x 2 mm lands, 3.1 mm gap

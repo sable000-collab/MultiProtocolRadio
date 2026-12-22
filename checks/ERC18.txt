@@ -1,0 +1,30 @@
+ERC report (2026-12-22T19:14:53, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /02 - Filter + buck/
+
+***** Sheet /03 - LDO/
+
+***** Sheet /04 - Supervisor/
+
+***** Sheet /05 - USB-C/
+
+***** Sheet /06 - CP2108/
+
+***** Sheet /07 - Zigbee/
+
+***** Sheet /08 - Thread/
+
+***** Sheet /09 - ZWave/
+
+***** Sheet /10 - SWD/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
