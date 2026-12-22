@@ -1,16 +1,19 @@
-# SABLE MultiRadio USB · A03 · 02
-Первый лист схемы. Открывается в KiCad 10. Для EasyEDA используйте PDF и Connections.csv, сверяя номера выводов с документацией. Схема не проверена на плате.
+# Step 02 · Protected 12 V input
 
-## Порядок сборки схемы
-1. J1 на правом торце, центр +12 В. Проверьте на образце соответствие контактов 1 и 2 центру и гильзе при вставленном штекере, контакт 3 оставить свободным. Необходим изолированный от сети адаптер с ограничением тока. Общий GND соединится с USB. Исключить внешнюю перемычку между плюсом адаптера и землёй USB.
-2. F1 одноразовый 1,5 А перед D1. D1 двунаправленный. TP1 после F1. У C1 проверить эффективную ёмкость под смещением, цель от 1 мкФ при 12 В. Проверить совместно ток КЗ адаптера, время отключения F1 и энергию D1. TVS рассчитан на импульсы. Не считать блок универсальным входом 24–60 В.
-3. U1 именно TPS26600PWPR. Оба IN и оба OUT подключить. SHDN с внутренней подтяжкой свободен. MODE на EF_RTN для автоматического повтора. Тепловая площадка 17 и вывод 8 на отдельном медном участке EF_RTN. Переходные отверстия этой площадки должны иметь зазоры до всех чужих полигонов. Вывод 9 на GND. Не соединять EF_RTN с GND внешней перемычкой или зажимом осциллографа.
-4. Делитель от VIN_FUSED через R1, узел UVLO, R2, узел OVP и R3 к EF_RTN. Номинальные пороги включения 10,08 В, отключения при снижении 9,31 В, отключения при превышении 14,75 В, возврата 13,64 В. Расчёт по порогам 1,19 и 1,10 В без допусков и токов утечки. R4 задаёт 1 А на входе. Для C2 100 нФ расчётный фронт 12 В около 10,4 мс без задержки и ограничения тока.
-5. D2 катодом к P12_PROT, анодом к GND, рядом с выходом. TP2 относительно TP3. P12_PROT передаётся на демпфированный фильтр и DC/DC следующего листа. В этой версии P12_PROT и GND уже связывают оба листа.
-6. До выпуска платы проверить назначение и посадочные места компонентов, реальную тепловую площадку U1, динамику выбросов на P12_PROT при горячем подключении и запас до пределов DC/DC с фильтром и нагрузкой. Первое включение отдельно от Pi и радиомодулей от лабораторного источника с ограничением тока. Проверить пороги на медленном проходе 0–16–0 В и запуск под нагрузкой.
+Sheet 1 feeds the filter and buck converter on sheet 2. Verify the connector, pin assignments and footprints against the parts in hand before fabrication.
 
-## Источники
-- https://www.ti.com/lit/ds/symlink/tps2660.pdf — таблицы 7.3 и 7.5, разделы 9–12.
+1. Place center-positive J1 on the right edge. Check that pins 1 and 2 reach the center and sleeve with the plug inserted. Leave pin 3 open. Use a mains-isolated, current-limited adapter. USB shares ground. Never strap the adapter positive terminal to USB ground.
+2. Fit a single-use 1.5 A fuse F1 ahead of bidirectional TVS D1. TP1 is downstream of F1. Target at least 1 µF effective capacitance at C1 under 12 V bias. Check the adapter short-circuit current, fuse clearing time and D1 energy together. D1 handles transients. The board does not accept a continuous 24–60 V input.
+3. Use TPS26600PWPR for U1. Connect both IN and both OUT pins. Leave internally pulled-up SHDN open and tie MODE to EF_RTN for automatic retry. Keep EP17 and pin 8 on a dedicated EF_RTN island. Clear its vias from all other planes. Pin 9 goes to GND. Never bridge EF_RTN to GND with a jumper or oscilloscope clip.
+4. Wire VIN_FUSED → R1 → UVLO → R2 → OVP → R3 → EF_RTN. The nominal 1.19/1.10 V thresholds give 10.08 V startup, 9.31 V undervoltage shutdown, 14.75 V overvoltage shutdown and 13.64 V recovery before tolerances and leakage. R4 sets 1 A. C2 at 100 nF gives an estimated 10.4 ms rise to 12 V before delay or current limiting.
+5. Place D2 close to the output, cathode to P12_PROT and anode to GND. Measure TP2 against TP3.
+6. Check U1 thermal pad geometry, hot-plug overshoot at P12_PROT and buck input margin under load. For initial bring-up disconnect the Pi and radios. Use a current-limited bench supply, sweep 0 → 16 → 0 V slowly, then check loaded startup.
+
+See TI tables 7.3 and 7.5 and sections 9–12.
+
+## References
+
+- https://www.ti.com/lit/ds/symlink/tps2660.pdf
 - https://www.sameskydevices.com/product/resource/pj-102ah.pdf
 - https://www.st.com/en/protections-and-emi-filters/smbj24ca.html
 - https://www.digikey.com/en/products/detail/littelfuse-inc/046601-5NRHF/3306954

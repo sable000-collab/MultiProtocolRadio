@@ -1,29 +1,30 @@
-# SABLE A03 · Шаг 06 · USB-C
+# Step 06 · USB-C device interface
 
-Открыть SABLE-A03-06.kicad_pro в KiCad 10. Лист 5 добавляет USB-C на боковом торце. Источником питания всех активных узлов служит J1, 12 В. Земля общая. USB PD отсутствует. В архиве нет трассировки платы. Остальные файлы Markdown описывают предыдущие шаги.
+J1 supplies all active circuitry from 12 V. USB shares ground. There is no USB PD. Place GCT USB4105-GF-A J2 on the side edge. Both plug orientations use one data pair. R37/R38 are independent 5.1 kΩ CC pull-downs. Bond the shell to ground at entry. D3–D5 protect data, CC and VBUS. Leave the second D5 channel open.
 
-## Вход
+VBUS_RAW reaches only D5 and R39. At 5 V the R39/R40 divider draws approximately 71.8 µA excluding leakage and presents 3.41 V to U12. CC currents depend on the source. The circuit shares a ground and detects VBUS presence without precise 5 V qualification. Keep VBUS_DIV off the bridge. U12 produces VBUS_DET at TP26. R41 pulls it low when unpowered.
 
-J2 GCT USB4105-GF-A. Обе ориентации штекера используют одну пару данных. R37 и R38 по 5,1 кОм на землю, каждый на своей линии CC. Экран соединён с GND у входа. D3, D4 и D5 отводят импульсы с данных, CC и VBUS в землю. Второй канал D5 свободен.
+U13 uses the DGS package. S high selects D2, S low selects unused D1 and OE is grounded. Keep the Ioff feature of U12 and U13 in any substitution. Check D± limits relative to U13 VCC during partial brownout.
 
-VBUS_RAW подключён только к D5 и верхнему плечу R39. При 5 В делитель R39/R40 потребляет расчётно 71,8 мкА без учёта утечек, напряжение на входе U12 около 3,41 В. Токи через CC зависят от источника. Это не гальваническая развязка. VBUS_DIV не выводить на мост. U12 формирует местный VBUS_DET, R41 удерживает выход у земли при отключённом питании. TP26 измеряет VBUS_DET. Схема обнаруживает наличие кабельного питания, точный порог годности 5 В не контролируется.
-
-U13 в корпусе DGS. При S=1 к порту подключается D2, при S=0 выбран свободный D1. OE на земле. У U12 и U13 предусмотрен режим Ioff при нулевом питании. Не заменять аналогами без этой функции. При частичном спаде питания отдельно проверить допустимое напряжение D± относительно VCC U13.
-
-| Межлистовая цепь | Источник | Будущее соединение CP2108 |
+| Sheet net | Source | CP2108 destination |
 |---|---|---|
-| VBUS_DET | U12.4, также U13.1 | 61 VBUS |
+| VBUS_DET | U12.4, also U13.1 | 61 VBUS |
 | USB_DP | U13.3 | 62 D+ |
 | USB_DM | U13.7 | 63 D− |
 
-ERC показывает два предупреждения isolated_pin_label на USB_DP и USB_DM. После добавления моста проверить исчезновение обоих и фактическую связь всех трёх цепей. Настроить Self-Powered. Не подключать VBUS_RAW к VREGIN.
+Step 07a resolved the two isolated data labels from Step 06. Configure the bridge as self-powered. Never connect VBUS_RAW to VREGIN.
 
-## Разводка и стенд
+## Layout and verification
 
-- Соединить A6/B6 и A7/B7 у J2. D3 вплотную к J2, короткий возврат в сплошную землю. Вести через U13 без ответвлений, 90 Ом дифференциально по стеку производителя. C33 и C34 у входов питания.
-- Только USB. Измерить TP5, TP17, TP26 и остальные выходы LDO после разряда. Проверить отсутствие запуска и перечисления USB. Измерить ток по VBUS отдельно от CC и сопоставить с делителем и утечками.
-- Только 12 В. Проверить отсутствие выдачи напряжения на VBUS через измерительную оснастку, TP26 должен быть низким.
-- Оба источника в каждом порядке и обе ориентации штекера. Проверить четыре UART, затем снять 12 В на активном обмене. Осциллографом проверить спад 3V3_DIG и D±, исчезновение устройства и восстановление после возврата 12 В. Отдельно проверить быстрое повторное включение.
-- Проверить механическую посадку J2 и вылет относительно торца до заказа PCB. BOM относится только к текущим пяти листам.
+- Join A6/B6 and A7/B7 at J2. Place D3 beside J2 with a short ground return. Route through U13 without stubs at 90 Ω differential using the actual stack. Place C33/C34 by the supply pins. Verify connector fit and edge overhang.
+- USB only. After discharge measure TP5, TP17, TP26 and other LDO outputs. Confirm no boot or enumeration. Measure VBUS separately from CC and compare with divider current and leakage.
+- 12 V only. Check for backfeed to VBUS with the fixture attached. TP26 must stay low.
+- Test both connection orders and plug orientations. Exercise all UARTs, remove 12 V during traffic and capture 3V3_DIG and D± decay. Verify disconnect, recovery and rapid power cycling.
 
-[Silicon Labs CP2108, рис. 6.3](https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf) · [GCT](https://gct.co/connector/usb4105) · [U12](https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf) · [U13](https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf) · [ESD](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf)
+## References
+
+- https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf
+- https://gct.co/connector/usb4105
+- https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
+- https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf
+- https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf

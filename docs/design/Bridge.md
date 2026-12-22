@@ -1,31 +1,31 @@
-# SABLE MultiRadio A03 · Шаг 07a · CP2108
+# Step 07a · CP2108 quad UART bridge
 
-Открыть SABLE-A03-07a.kicad_pro в KiCad 10. Лист 6 содержит U14. Файлы Input, Buck, LDO, Supervisor и USB описывают предыдущие этапы. Предупреждения о USB_DP и USB_DM из USB.md устранены. CP2108.csv содержит 64 вывода и центральную площадку. Connections.csv задаёт физические соединения. BOM.csv учитывает только готовые листы. Разводка платы и радиомодули впереди.
+Sheet 6 uses U14. CP2108.csv covers all 64 pins and EP65. Connections.csv lists electrical connections.
 
-## U14
+## Power and package
 
-Питание от U6. Выводы 58 и 60 соединить коротко, C35/C36 у пары. C37/38 у 24, C39/40 у 39, C41/42 у 3. На символе VIO 24 и 39 наложены. Аналогично VSS 25, 59 и EP65. VSSHD 2 также на земле. 35 и 36 оставить свободными. R33 на листе 4 уже подтягивает RESET. U14.61 получает сигнал U12.4. VBUS_RAW изолирован от шин питания, общий GND сохранён. Выводы 62 и 63 подключены к U13.3 и U13.7 соответственно.
+Feed U14 from U6. Join pins 58 and 60 with a short trace. Place C35/C36 there, C37/C38 at pin 24, C39/C40 at pin 39 and C41/C42 at pin 3. VIO pins 24/39 and VSS pins 25/59/EP65 are stacked in the symbol. Ground VSSHD pin 2. Leave 35/36 open. R33 pulls up RESET. Connect U12.4 to U14.61 and U13.3/7 to U14.62/63. VBUS_RAW stays off the power rails.
 
-Локальная библиотека SABLE.pretty содержит площадку по таблице 5.2 Silicon Labs. Шаг 0,50 мм, расстояние между рядами 8,90 мм, контакты 0,30 × 0,85 мм. EP 4,25 × 4,25 мм на землю, паста девять окон 1 × 1 мм с шагом 1,5 мм. При расширении маски 0,06 мм остаётся перемычка 0,08 мм. Согласовать с производителем и проверить DRC на плате.
+The local footprint follows Silicon Labs table 5.2. Pitch 0.50 mm, row spacing 8.90 mm and pads 0.30 × 0.85 mm. Ground the 4.25 mm square EP. Use nine 1 mm square paste windows on 1.5 mm centers. A 0.06 mm mask expansion leaves a 0.08 mm web. Confirm fabrication rules and run DRC.
 
-## UART и GPIO
+## UART and GPIO
 
-Направления относительно моста. TX моста идёт на RX модуля, RTS на CTS. Суффикс _N обозначает активный ноль. Сигналы _SRC находятся до последовательного резистора. 33 Ом предварительно, ставить у U14 и уточнить по фронтам на прототипе. Для встречных сигналов предусмотреть место у драйвера на следующем этапе. TP27–35 ставить по ходу линии без длинного отвода.
+Directions are relative to the bridge. TX drives RX and RTS drives CTS. The _N suffix means active low and _SRC precedes the series resistor. Start with 33 Ω at the driver on each side and check edge quality. Keep TP27–35 inline.
 
-| UART | Канал | TX / RX | RTS / CTS / DTR | GPIO TX / RX | GPIO RESET / BOOT |
+| UART | Channel | TX / RX | RTS / CTS / DTR | GPIO TX / RX | GPIO RESET / BOOT |
 |---|---|---|---|---|---|
 | 0 | Zigbee | 57 / 56 | 55 / 54 / 53 | 0 / 1 | 2 / 3 |
 | 1 | Thread | 49 / 48 | 47 / 46 / 45 | 4 / 5 | 6 / 7 |
 | 2 | Z-Wave | 16 / 15 | 14 / 13 / 18 | 8 / 9 | 10 / 11 |
-| 3 | Сервис | 4 / 1 | 6 / 5 / 10 | 12 / 13 | — |
+| 3 | Service | 4 / 1 | 6 / 5 / 10 | 12 / 13 | — |
 
-### J3 · полный UART3
+## J3 service header
 
-3M N2510-6002-RB, вертикальная штыревая колодка с кожухом и центральным пазом. Ответная часть на шлейфе 3M 3473-6600 с выступом под ключ. Шаг контактов 2,54 мм, плоский кабель 10 жил с шагом 1,27 мм. Ответная часть и кабель относятся к оснастке, в BOM платы не входят.
+Use a vertical keyed 3M N2510-6002-RB with a 3M 3473-6600 socket on ten-conductor 1.27 mm ribbon. Header pitch is 2.54 mm. The fixture cable and socket are outside the PCB BOM.
 
-Вид сверху на плату, в разъём, паз слева. Контакт 1 сверху слева. При взгляде в снятую розетку с той же стороны ключа учитывать зеркальность. Красную жилу при обжиме совместить с отметкой контакта 1. Проверить прозвонкой. Ключ исключает разворот при штатной стыковке, но не ошибку обжима.
+Viewed into the board header from above with the notch on the left, pin 1 is upper left. The mating socket view is mirrored. Align the red stripe with pin 1 and check continuity. Keying cannot prevent a reversed crimp.
 
-| Нечётные у паза | Чётные |
+| Odd pins by notch | Even pins |
 |---|---|
 | 1 GND | 2 TX3 |
 | 3 RX3 | 4 RTS3 |
@@ -33,17 +33,18 @@
 | 7 DSR3 | 8 DCD3 |
 | 9 RI3 | 10 GND |
 
-J3.csv содержит направления от U14 и номиналы резисторов. На плате обозначить треугольником контакт 1, подписать UART3 и 3V3 LOGIC. Без питания. Распиновка собственная, несовместима с типовым COM-портом ПК. Перед трассировкой проверить отверстия и габариты по чертежу конкретной поставки.
+See J3.csv for directions and resistor values. Mark pin 1 with a triangle and label UART3 and 3V3 LOGIC. Check drill sizes and outline against the exact part. J3 has no supply pin and uses a custom 3.3 V TTL pinout incompatible with PC COM ports. Inputs lack Ioff isolation. Never drive an unpowered board.
 
-Только TTL 3,3 В. Не подавать сигнал на выключенную плату. Входы J3 не имеют ключей Ioff. Подключать сервисный адаптер с согласованным питанием.
+D6/D9 serve Zigbee, D7/D10 Thread, D8/D11 Z-Wave and D13/D14 UART3 via GPIO12/13. D12 near J1 indicates 3V3_DIG. All nine are optional through-hole LEDs, cathode pin 1, DNP by default. Check brightness before fixing the provisional 3 mm and 1 kΩ choices.
 
-D6/9 у Zigbee, D7/10 у Thread, D8/11 у Z-Wave, D12 у J1 показывает наличие 3V3_DIG. D13/14 у J3 на GPIO12/13. Все девять THT DNP, катод 1. Диаметр 3 мм и 1 кОм предварительные. Проверить яркость выбранных светодиодов. Сигналы активности исходят от моста.
+## Bring-up
 
-## Следующие проверки
+- Configure self-powered mode, unique serial and TX/RX toggle GPIOs. Verify Linux binding by serial and interface number. EEPROM programming remains pending.
+- Release reset and boot requests at startup and suspend. Disable RS-485 and clock functions on those GPIOs. Use local open drains across domains and test GPIO support on the target Pi. Automatic flashing remains unverified. Reserve RTS1 for Spinel flow control.
+- Begin with Zigbee 115200 and Thread 460800 baud. Match flow control to the images. Check Z-Wave Serial API settings, concurrent traffic, CTS stalls, data loss and USB recovery after loss of 12 V.
 
-- Настроить Self-Powered, уникальный серийный номер, TX/RX Toggle для GPIO из таблицы. Проверить привязку четырёх интерфейсов Linux по серийному номеру и номеру интерфейса. Конфигурация EEPROM ещё не записана.
-- GPIO запросов держать отпущенными при старте и suspend. Не включать на них RS-485 и Clock. Реализовать локальные открытые стоки и защиту от обратного питания между доменами. Проверить доступность GPIO на целевой ОС Pi. Автопрошивка пока не реализована. Не использовать RTS1 для сброса при активном потоке Spinel.
-- Стартовые режимы для проверки 115200 Zigbee и 460800 Thread с RTS/CTS по конфигурации образов. Z-Wave уточнить по Serial API выбранного модуля. Проверить одновременный обмен, паузы CTS, отсутствие потерь и восстановление USB после выключения 12 В.
-- Интерфейсные метки радио пока локальные. При добавлении листов связать их с приёмниками и проверить список цепей. GPIO запросов нельзя напрямую соединять с шинами сброса других доменов.
+See CP2108 Rev. 1.3 sections 3.4, 4, 5.2, 6.3 and 9.
 
-[Silicon Labs CP2108 Rev. 1.3](https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf) — разделы 3.4, 4, 5.2, 6.3 (рисунок), 9.
+## References
+
+- https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf

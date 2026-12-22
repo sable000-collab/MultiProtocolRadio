@@ -1,26 +1,23 @@
-# SABLE MultiRadio · A03 · 11 — первый участок PCB
+# Step 11 · Initial RF layout
 
-Открывать SABLE-A03-09.kicad_pro в KiCad 10. Имя основного проекта сохранено для привязки к листам схемы 09. Распаковать в отдельный каталог. Рабочий макет, производство исключено. RF11.svg показывает три увеличенных фрагмента без промежутков между ними. Антенны, коаксиал и каналы остаются открытыми до испытаний с эталонными устройствами. Положения J4/J5/J6 относятся к U.FL на плате.
+The 372 × 74 mm board uses a lower-left origin and positive Y upward for placement exports. J4–J6 are board connectors. Final antenna and cable positions remain open.
 
-## Изменения относительно RF10
+## Corrected MGM240P footprint
 
-Файл Placement11.csv задаёт координаты от левого нижнего угла, Y вверх. Локальная библиотека SABLE.pretty и оба листа схемы теперь используют MGM240P_RF_R14. Предыдущий DRAFT исключить. По рис. 8.3, с. 49 [MGM240P Rev 1.4](https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf#page=49) в локальных координатах KiCad Y вниз, выводы 1 и 36 на Y −6,80 мм, выводы 14 и 23 на +6,20. Нижний ряд +6,70 = +6,20 + 0,50 мм. Размер 1,25 относится к горизонтальной привязке границы антенной зоны. Для RF pin эту зону исключаем. При +90° смещение RFOUT 33 от центра по X равно −3,80 мм. Поэтому новые X центров 24,80 и 354,80. Зазор меди 1,84 мм до U.FL сохранён. ZGM230S совпал с [рис. 8.4, с. 44](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf#page=44). В углах между площадками U23 по диагонали 0,141 мм, для этой пары площадок задан минимум 0,13 мм. Проверить маску и трафарет отдельно на DFM. У R103 штатно 0 Ом, C63 и C64 не ставить.
+Use MGM240P_RF_R14, replacing the draft. In KiCad local coordinates with positive Y downward, pads 1 and 36 sit at −6.80 mm, pads 14 and 23 at +6.20 mm and the bottom row at +6.70 mm. The 1.25 mm dimension locates the horizontal antenna keepout boundary. Omit this keepout on the RF-pin version. With +90° rotation, RFOUT 33 is 3.80 mm left of center. Centers at X 24.80 and 354.80 mm retain 1.84 mm copper gaps. ZGM230S agrees with figure 8.4. The 0.141 mm diagonal corner clearance has a 0.13 mm minimum rule for U23 pad pairs. Review mask and paste separately.
 
-## Технология
+## Stack and impedance
 
-[JLC06161H-3313](https://jlcpcb.com/impedance), класс 1,6 мм. В редакторе геометрическая сумма без масок 1,5384 мм. Медь снаружи 35 мкм, внутри 15,2 мкм. Диэлектрики сверху вниз 99,4 / 550 / 108,8 / 550 / 99,4 мкм. L1 локальная земля и RF, L2 GND, L3 под UART, L4 GND, L5 под питание, L6 под медленные сигналы. Переходы земли 0,50/0,25 мм. Заливки L1 в этой версии ограничены радиочастью.
- 
-CPWG на L1, опора L2. Приняты прямоугольная медь, ширина 150 мкм, зазор 200 мкм, Dk 4,1, маска 3,8 над медью 15,24 мкм и на подложке 30,48 мкм. cpwg.py (Python, NumPy, SciPy) решает электростатическую задачу на половине сечения для воздуха и диэлектриков методом конечных объёмов. impedance.txt содержит оценку сходимости и сценарии изменения толщины на ±10%, это не допуски фабрики. Фактическое травление, потери, конечная ширина земли, площадки и разъёмы требуют проверки изготовителем и по купону. Перед заказом подтвердить стек для данного формата и уточнить геометрию 50 Ом. Не менять ширину отдельно от зазора.
+JLC06161H-3313, nominal 1.6 mm. The modeled sum excluding mask is 1.5384 mm. Outer copper 35 µm, inner copper 15.2 µm. Dielectrics from top to bottom measure 99.4 / 550 / 108.8 / 550 / 99.4 µm. L1 RF and local ground, L2 ground, L3 UART, L4 ground, L5 power, L6 slow signals. Ground vias use 0.50 mm pads and 0.25 mm drills.
 
-## Объём проверки
+The grounded coplanar model uses rectangular 150 µm traces, 200 µm gaps, Dk 4.1 and mask Dk 3.8 with 15.24 µm over copper and 30.48 µm over substrate. tools/cpwg.py solves half the symmetric electrostatic cross-section using finite volumes for air and the dielectric stack. checks/impedance.txt records convergence and ±10% dielectric thickness scenarios, not factory tolerances. Confirm the stack for this board size, etch, losses, finite grounds, pads and launches with the fabricator and a coupon. Tune width and gap together.
 
-Из 264 позиций схемы перенесены 17, плюс 8 механических отверстий. Остальные 247 не размещены. DRC.txt относится к этой частичной плате. При сравнении с полной схемой KiCad ожидаемо сообщает об отсутствующих компонентах. На плате нет ввода питания, питающих магистралей, моста и управляющих цепей. Нулевой счётчик обрывов не означает готовность изделия. Ранние документы по шагам описывают историю. Данные этого файла приоритетны.
+## Historical scope
 
-Из родительского каталога с проектом в project выполнить для повторной проверки
+Step 11 placed 17 of 264 references plus eight mechanical holes. Local DRC could not cover omitted circuits. Step 12 supersedes these counts and placement data. No manufacturing release has been issued.
 
-    kicad-cli sch export netlist --format kicadxml project/SABLE-A03-09.kicad_sch -o export.xml
-    /usr/bin/python3 project/check_rf.py export.xml project
-    /usr/bin/python3 project/verify.py
-    kicad-cli pcb drc --refill-zones project/SABLE-A03-09.kicad_pcb -o drc-new.txt
+## References
 
-Дальше разместить локальные стабилизаторы, буферы UART и цепи RESET/BOOT. Сохранить короткие возвраты тока, проверить доступ SWD и механический зазор от креплений. Силовую часть и USB-C размещать по бокам. Питание только от внешних 12 В.
+- https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf#page=49
+- https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf#page=44
+- https://jlcpcb.com/impedance

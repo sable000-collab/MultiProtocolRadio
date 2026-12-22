@@ -1,44 +1,40 @@
-# SABLE MultiRadio A03 · Шаг 09 · Z-Wave 800 US LR
+# Step 09 · Z-Wave 800 US LR
 
-Открыть SABLE-A03-09.kicad_pro в KiCad 10. Лист 9 добавляет субгигагерцовый канал. Документы предыдущих этапов сохранены для истории. Этот файл заменяет прежние указания по R35, RESET и UART2. Плата ещё не разведена. Набор для инженерной проверки.
+U23 is a ZGM230SB27HGN3 with EFR32ZG23, Secure Vault High, +14 dBm class, internal 50 Ω matching and an RF crystal. The controller image runs on U23 and Z-Wave JS UI runs on the Pi 4.
 
-## Решения
+U4 supplies 3V3_ZW. Place C57/C58 at VREGVDD and C59/C60 at IOVDD. Verify ≥10 µF effective per input after bias, tolerance and temperature using the specific 22 µF MLCC curves. Leave DECOUPLE 18 and VDCDC 24 open. Ground all eight ground pads including 45–48 and RF neighbors 2 and 4.
 
-U23 — ZGM230SB27HGN3 на базе EFR32ZG23, Secure Vault High, класс +14 дБм. Внутри модуля уже есть согласование RFIO с 50 Ом и ВЧ-кварц. Прошивка контроллера нужна на самом U23. На Pi 4 работает Z-Wave JS UI. Дополнительный микроконтроллер моста не требуется.
-
-Питание U4 → 3V3_ZW. С57/58 у VREGVDD, C59/60 у IOVDD. Для каждого входа проверить эффективную ёмкость ≥10 мкФ после учёта напряжения 3,3 В, допуска и температуры. Оба номинала 22 мкФ требуют проверки по графикам конкретного MLCC. DECOUPLE 18 и VDCDC 24 не соединять. Все восемь GND, включая центральные 45–48, уходят на общую землю. Выводы 2 и 4 расположены по обе стороны от RFIO.
-
-| Канал | CP2108 | U24 TXU0204 | ZGM230S |
+| Channel | CP2108 | U24 TXU0204 | ZGM230S |
 |---|---|---|---|
 | TX2 → RX | 16, R48 | 2 → 13 | 22, PA09 |
 | RX2 ← TX | 15, R98 | 4 ← 11 | 21, PA08 |
 | RTS2 → CTS | 14, R49 | 3 → 12 | 23, PA10 |
 | CTS2 ← RTS | 13, R99 | 5 ← 10 | 12, PA00 |
-| Общий и локальный RESET | GPIO10, 28 | U10 и U25, открытые стоки | 1, внутренняя подтяжка DVDD |
-| Запрос BOOT | GPIO11, 27 | U26, открытый сток | 10, PB01, проектное назначение |
+| Global and local RESET | GPIO10, 28 | U10 and U25, open drains | 1, internal pull-up to DVDD |
+| BOOT request | GPIO11, 27 | U26, open drain | 10, PB01, proposed |
 
-R35 удалён. Выход RESET не подтягивать к 3,3 В. DTR2 остаётся на TP35. Входы запросов на время загрузки Pi и suspend оставить отпущенными. UART выбран по BRD4205B VCOM. Установить 115200 8N1, включать управление потоком только при поддержке обеими сторонами.
+R35 was removed. Do not pull RESET up to 3.3 V. DTR2 stays at TP35. Release requests at startup and suspend. Start with BRD4205B VCOM mapping at 115200 8N1. Enable flow control only when both ends support it.
 
-## Обязательная проверка до заказа PCB
+## Firmware and assembly gates
 
-1. На BRD4205B или первом образце проверить доступность совместимой пары Gecko Bootloader и Z-Wave Serial API Controller для ZGM230SB, с UART на PA08/PA09. Проверить поддержку US_LR, выбор источника НЧ-тактирования и отсутствие зависимости от внешней SPI Flash отладочной платы. Внешняя Flash и LFXO в этой версии не установлены. Файл прошивки не входит в комплект.
-2. ZGM230S поставляется без загрузчика. Для SWD предусмотрены TP46 VTref, TP47 GND, TP48 SWCLK, TP49 SWDIO, TP50 RESETn, TP51 SWO. Питать от J1. VTref служит опорой отладчика. Выход сброса программатора должен отпускать линию в высокоимпедансное состояние. Проверить отсутствие конфликта PB01 с функциями кнопок в выбранной сборке. Условие запуска загрузчика настроить в его конфигурации. Возможность OTW подтвердить реальным обновлением на стенде после резервного копирования NVM.
-3. Проверить идентификацию контроллера на Pi 4, версию SDK, Serial API capabilities, список поддерживаемых регионов и активный регион после перезапуска. Использовать сначала отдельную тестовую сеть. Проверить включение узла Mesh и узла LR. Затем проверить локальный сброс без потери USB, сброс при просадке и выключение внешних 12 В при подключённом USB-C.
-4. Сверить локальное посадочное место SiP 6,5 × 6,5 мм по рис. 8.4. Шаг 0,50 мм, центры периметра ±2,90 мм, площадки 0,35 × 0,25 мм. Четыре площадки 0,50 × 0,50 мм с центрами ±0,45 мм. Паста около 80 % площади, ориентир по трафарету 0,10 мм. Согласовать трафарет всей платы с производством, особенно с учётом CP2108. Открытые переходные отверстия в площадках не использовать. Ранее отмеченные смещения площадок MGM240P остаются предварительными.
+1. On BRD4205B or the first sample, verify compatible Gecko Bootloader and Serial API Controller images with PA08/PA09, US_LR and a suitable LF clock. This design has no external SPI flash or LFXO. Firmware is not included.
+2. The module ships without a bootloader. Use TP46–51 for VTref, ground, SWCLK, SWDIO, RESETn and SWO. Supply the board through J1. Sense VTref and release debug reset to high impedance. Check PB01 for button conflicts and configure the boot condition. Back up NVM before testing an actual over-the-wire update.
+3. Verify controller ID, SDK, capabilities, supported regions and retained region after restart. Include a Mesh node and an LR node on a test network. Check local reset without USB loss, brownout and removal of 12 V with USB present.
+4. Check figure 8.4 for the 6.5 mm square SiP. Perimeter pitch 0.50 mm, centers ±2.90 mm, pads 0.35 × 0.25 mm. Four central 0.50 mm squares sit at ±0.45 mm. Target about 80% paste area. Reconcile the suggested 0.10 mm stencil with CP2108. Avoid open vias in pads.
 
-## ВЧ-тракт
+## RF path
 
-U23.3 → C63 параллельно, R103 последовательно, C64 параллельно → J6 → TE CSH-SGFB-200-UFFR → ANT-916-CW-HWR-SMA. При первой сборке R103 0 Ом, C63/C64 не устанавливать. Места подстройки 0402. При необходимости последовательную позицию можно заменить индуктивностью. Подбирать элементы только по комплексным измерениям с учётом взаимного влияния и паразитных параметров. На плате нет отдельного фильтра SAW, внешнего усилителя и отдельного ограничителя ESD для антенной линии. Защиту доступного SMA и допустимые уровни статического разряда проверить до выпуска.
+U23.3 → C63 shunt → R103 series → C64 shunt → J6 → TE CSH-SGFB-200-UFFR → ANT-916-CW-HWR-SMA. Start with 0 Ω at R103 and both shunts unpopulated. Tune the 0402 network only from complex measurements. No SAW filter, external PA or discrete antenna ESD clamp is fitted. Evaluate accessible SMA protection.
 
-- Расположить субгигагерцовый узел в центре антенной стороны, RFIO к J6. На L1 короткий копланарный тракт 50 Ом над непрерывной землёй L2, без переходов сигнала и отводов. Габариты проводника и зазоры получить для стека изготовителя с учётом маски и меди. Заземление J6 и C63/C64 через короткие отдельные возвраты, земляные переходы по бокам. Увести переключающий узел преобразователя, тактовые и цифровые линии от ВЧ-коридора. Предусмотреть доступ к U.FL и разгрузку пигтейла.
-- Для первого прототипа предусмотреть купон 50 Ом. Проверить VNA отдельно антенну на SMA, затем антенну со шлейфом в реальном положении. Калибровочная плоскость должна быть записана. Потери кабеля измерять отдельно, они могут визуально улучшать S11. Для измерения в сторону нагрузки с площадки R103 снять R103 и отделить U23, учесть переход оснастки. Не подключать активный передатчик к входу VNA.
-- Для сравнения выбрать одинаковую мощность и ориентацию. Измерить S11 на 908,4, 912, 916 и 920 МГц. Предварительная цель проекта S11 ≤ −10 дБ, без обещания по дальности. Проверить уровень и гармоники передатчика с подходящими аттенюаторами на нагрузке 50 Ом. Мощность подбирать по региону и применимым условиям допуска. Обычный SMA, антенна и совместная работа трёх передатчиков требуют проверки применимости сертификации.
-- Для проверки взаимных помех при фиксированном уровне полезного сигнала измерить долю потерянных пакетов и чувствительность одного приёмника при отключённых соседях, передаче каждого соседа отдельно и обоих одновременно. Повторить для трёх радиоканалов, на столе и на стене. Особенно важны одновременные Zigbee и Thread. Для сравнения использовать одинаковые тестовые пакеты, число попыток и настройки повторов. Заполнить RF-check.csv. Все строки в нём являются планом испытаний.
+Keep the center feed on L1 over continuous L2 ground without stubs or layer changes. Provide short ground returns at J6 and each shunt, stitching vias, U.FL access and cable strain relief. Keep switching and digital activity away. Use a 50 Ω coupon. Record VNA calibration planes and measure cable loss independently. For load-side measurement remove R103 and account for fixture effects. Never connect an active transmitter directly to a VNA.
 
-## Источники
+Check S11 at 908.4, 912, 916 and 920 MHz with equal orientation. Target ≤−10 dB. Measure output and harmonics into 50 Ω with suitable attenuation. Review regional power, antenna and simultaneous operation conditions. Compare each receiver alone, with each neighbor and with both transmitting, on a desk and wall. Keep test packets, attempts and retries consistent. RF-check.csv contains planned tests only.
 
-- [ZGM230S, таблицы 2.1, 6.1, разделы 5, 7 и 8](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
-- [UG510, BRD4205B, раздел 5.6](https://www.silabs.com/documents/public/user-guides/ug510-brd4205b-user-guide.pdf)
-- [Z-Wave 800 Integration Guide](https://docs.silabs.com/z-wave/latest/z-wave-800-series-integration-guide/01-overview)
-- [Serial API](https://docs.silabs.com/z-wave/8.1.2/z-wave-serial-api-host-app-programming-guide/07-transmission)
-- [Антенна](https://www.te.com/en/product-ANT-916-CW-HWR-SMA.html) и [кабель](https://www.te.com/en/product-CSH-SGFB-200-UFFR.html)
+## References
+
+- https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf
+- https://www.silabs.com/documents/public/user-guides/ug510-brd4205b-user-guide.pdf
+- https://docs.silabs.com/z-wave/latest/z-wave-800-series-integration-guide/01-overview
+- https://docs.silabs.com/z-wave/8.1.2/z-wave-serial-api-host-app-programming-guide/07-transmission
+- https://www.te.com/en/product-ANT-916-CW-HWR-SMA.html
+- https://www.te.com/en/product-CSH-SGFB-200-UFFR.html

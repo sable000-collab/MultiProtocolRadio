@@ -1,50 +1,47 @@
-# SABLE MultiRadio A03 · Шаг 04 · 4 × 3,3 В
+# Step 04 · Four independent 3.3 V rails
 
-Открыть SABLE-A03-04.kicad_sch в KiCad 10 вместе с соседними Buck.kicad_sch и LDO.kicad_sch. Файл PDF содержит все три листа. Для переноса в EasyEDA используйте BOM.csv и Connections.csv. Внутренние имена цепей в CSV сокращены до последнего сегмента. Input.md и Buck.md описывают предыдущие шаги. В этой версии P4V0 уже связывает листы. Материалы для разработки до выпуска PCB.
-
-## Назначение точек
-
-| LDO | Выход | Вход | Выходной TP | Земля |
+| LDO | Output | Input | Output TP | Ground |
 |---|---|---|---|---|
 | U3 | 3V3_THR | TP7 | TP8 | TP9 |
 | U4 | 3V3_ZW | TP10 | TP11 | TP12 |
 | U5 | 3V3_ZB | TP13 | TP14 | TP15 |
 | U6 | 3V3_DIG | TP16 | TP17 | TP18 |
 
-## Выбор
+## Selection
 
-Типовые данные производителей при 1 МГц, разные режимы измерения.
+Typical rejection at 1 MHz was measured under different conditions.
 
-| LDO | PSRR | Перепад | Ток |
+| LDO | PSRR | Headroom | Current |
 |---|---|---|---|
-| TPS7A20 | 40 дБ | 1 В | 300 мА |
-| TPS7A21 | 50 дБ | 1 В | 500 мА |
-| TPS7A94 | 51 дБ | 0,5 В | 750 мА |
-| LT3045 | 76 дБ | 2 В | 500 мА |
+| TPS7A20 | 40 dB | 1 V | 300 mA |
+| TPS7A21 | 50 dB | 1 V | 500 mA |
+| TPS7A94 | 51 dB | 0.5 V | 750 mA |
+| LT3045 | 76 dB | 2 V | 500 mA |
 
-Для первого образца выбран LT3045IMSE#PBF. Критерии — запас тока, раздельный вывод обратной связи OUTS, настройка ограничения тока, работоспособность при малом перепаде и широкополосное подавление. Порядок строк не даёт ранжирования при 0,7 В. У ADI график G45 построен для 500 мА и RSET 30,1 кОм, кривые 1 и 2 МГц. Численное подавление при 1,2 / 2,4 / 3,6 МГц и 0,7 В не подтверждено.
+LT3045IMSE#PBF provides separate OUTS sensing, programmable limiting, load margin and broadband rejection. The table cannot predict ranking at 0.7 V headroom. ADI plot G45 uses 500 mA and 30.1 kΩ RSET at 1 and 2 MHz. Rejection at 1.2, 2.4 and 3.6 MHz with 0.7 V headroom remains unverified.
 
-## Номиналы и запасы
+## Design margins
 
-- 100 мкА × 33 кОм = 3,3 В номинально. Резистор 0,1% не гарантирует такую же точность напряжения. Ток SET по таблице ADI 98–102 мкА в указанном диапазоне, добавляются смещение и утечка.
-- Выходной бюджет 300 мА на канал, всего 1,2 А. При перепаде 0,7 В потери на проходном элементе 0,21 Вт на канал без собственного потребления. Максимальное падение для 300 мА 350 мВ. Номинальный запас 350 мВ до учёта отклонений и просадок. При 500 мА максимальное падение 450 мВ. Минимальное падение и подавление помех проверяются отдельно.
-- ILIM 374 Ом даёт около 401 мА по номинальному коэффициенту 150 мА·кОм. Не использовать этот ток в качестве длительной нагрузки. При КЗ тепловой режим и срабатывание защиты проверить отдельно.
-- EN/UV и PGFB подключены к локальным 4 В. PG свободен. Без ускоренного старта время до 90% около 2,3 × 33 кОм × 470 нФ = 35,7 мс от начала зарядки SET. До 99% около 71 мс в идеальном RC-приближении. На шаге 05 проверить сброс всех четырёх потребителей, при старте и спаде исключить подпитку по сигнальным выводам.
-- Проверить COUT под смещением и с допусками. Стабильность требует минимум 10 мкФ, ESR ниже 20 мОм и ESL ниже 2 нГн. Для CIN обеспечить не менее 4,7 мкФ по проекту. Локальная входная ёмкость нужна из-за длинной шины. Четыре CIN добавляют до 40 мкФ номинально к 44 мкФ DC/DC. Перепроверить устойчивость U2 и полный пуск. Предыдущая модель фильтра не моделирует эти четыре LDO.
+- Nominal output is 100 µA × 33 kΩ = 3.3 V. Include SET current variation of 98–102 µA, offset and leakage alongside 0.1% resistor tolerance.
+- Budget 300 mA per regulator, 1.2 A total. At 0.7 V headroom each pass element dissipates 0.21 W excluding quiescent current. Maximum dropout is 350 mV at 300 mA and 450 mV at 500 mA. Nominal margin at 300 mA is 350 mV before tolerances and sag. Test dropout and rejection separately.
+- ILIM at 374 Ω gives about 401 mA using 150 mA·kΩ. Check protection and temperature under fault. Do not use the limit as a sustained operating current.
+- Tie EN/UV and PGFB to local 4 V. Leave PG open. Without fast startup, SET charging takes about 2.3 × 33 kΩ × 470 nF = 35.7 ms to 90% and 71 ms to 99%. Verify reset sequencing and signal backfeed during startup and shutdown.
+- Require effective COUT ≥10 µF, ESR <20 mΩ and ESL <2 nH. Target effective CIN ≥4.7 µF locally. Four nominal 10 µF inputs add 40 µF to the nominal 44 µF buck output. Retest U2 startup and stability.
 
-## Разводка и контроль
+## Layout and tests
 
-У каждого потребителя свой локальный LDO. Силовые IN/OUT объединять попарно или втроём по выводам одного прибора, выходные шины между собой не соединять. OUTS отдельной дорожкой к плюсу выходного конденсатора, возврат SET к тихой стороне минуса у нагрузки. Короткий чистый SET вдали от SW и цифровых линий. Использовать геометрию возвратных токов по рекомендациям ADI, особенно разделение ВЧ-токов входного и выходного конденсаторов. EP13 и pin 9 на GND. Никакого подключения к EF_RTN.
+Join parallel IN and OUT pins within each regulator. Keep the four outputs separate. Sense OUTS at the positive output capacitor pad. Return SET to the quiet negative side near the load. Keep SET short and away from SW and digital lines. Separate high-frequency input and output returns per ADI guidance. Tie EP13 to pin 9 and GND. Keep EF_RTN separate.
 
-1. Сначала вместо радиочипов использовать эквиваленты нагрузки. Проверить 20, 100, 200, 300 мА по отдельности и совместно, переход 20↔300 мА. Измерить температуру, выброс и восстановление. Повторить на реальных устройствах с одновременным TX.
-2. Измерить локальные вход и выход относительно соседнего GND короткой пружиной щупа. Пульсации в установившемся режиме — цель ≤5 мВ пик-пик при полосе 20 МГц. Переходы нагрузки и широкополосные иглы фиксировать отдельно.
-3. Для спектра проверить фактическую частоту f преобразователя и 2f, 3f. Диапазоны 1,00–1,35 / 2,00–2,70 / 3,00–4,05 МГц. Для номинала 1,2 МГц также проверить фиксированные точки 1,2 / 2,4 / 3,6 МГц. Отношение амплитуд одной составляющей в одинаковых единицах даёт 20 log10(Vin_ac/Vout_ac). Сначала определить шумовой пол измерения. Если выход ниже него, указывать нижнюю границу подавления.
-4. Для измерения PSRR самого LDO изолировать ветвь от U2 на стенде, подать 4,0 В с контролируемой малой синусоидой, измерять амплитуду прямо на выводах. Не подключать второй активный источник параллельно U2. На работающей плате результат включает паразитную связь. Для входной составляющей 50 мВ пик-пик и бюджета 0,5 мВ на одну гармонику нужно 40 дБ. Это пример бюджета, не измерение.
-5. ERC и проверка цепей не заменяют проверку устойчивости, тепловой режим и стендовые замеры.
+1. Substitute dummy loads at 20, 100, 200 and 300 mA, individually and together. Step between 20 and 300 mA and measure temperature, overshoot and recovery. Use actual radios only within their ratings, then test concurrent transmission.
+2. Probe local input and output with a short ground spring. Target ≤5 mV peak-to-peak steady ripple at 20 MHz bandwidth. Log load steps and broadband spikes separately.
+3. Check actual f, 2f and 3f over 1.00–1.35, 2.00–2.70 and 3.00–4.05 MHz and at nominal 1.2, 2.4 and 3.6 MHz. Use 20 log10(Vin_ac/Vout_ac) for equal units at one frequency. Measure the noise floor first and report a lower bound if output falls below it.
+4. For isolated PSRR tests disconnect the branch from U2 and inject a small sine on a controlled 4 V supply. Measure at the pins. Never parallel active supplies. Board measurements include parasitic coupling. An example 50 mV input ripple and 0.5 mV per-harmonic budget require 40 dB rejection.
 
-## Документация
+See ADI pages 3–4, 10, 12–13 and 16–20. ERC cannot verify stability or thermal behavior.
 
-- https://www.analog.com/media/en/technical-documentation/data-sheets/lt3045.pdf — стр. 3–4, 10, 12–13, 16–20.
+## References
+
+- https://www.analog.com/media/en/technical-documentation/data-sheets/lt3045.pdf
 - https://www.ti.com/lit/ds/symlink/tps7a20.pdf
 - https://www.ti.com/lit/ds/symlink/tps7a21.pdf
 - https://www.ti.com/lit/ds/symlink/tps7a94.pdf

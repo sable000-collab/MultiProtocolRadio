@@ -1,36 +1,31 @@
-# SABLE MultiRadio A03 · Шаг 08 · Zigbee и Thread
+# Step 08 · Zigbee and Thread
 
-Открыть SABLE-A03-08.kicad_pro в KiCad 10. Листы 7 и 8 добавлены к проекту 07a. Файлы Input.md, Buck.md, LDO.md, Supervisor.md, USB.md и Bridge.md описывают решения на предыдущих этапах. Настоящий файл уточняет их для 08. Производственные файлы PCB не выпускались.
-
-## Сборка
-
-| Цепь | Zigbee, UART0 | Thread, UART1 |
+| Circuit | Zigbee, UART0 | Thread, UART1 |
 |---|---|---|
-| Модуль, ВЧ, размещение | U15, J4, справа | U19, J5, слева |
-| Питание | U5, 3V3_ZB | U3, 3V3_THR |
-| Буфер UART | U16 | U20 |
-| Запрос RESET, BOOT | U17, U18 | U21, U22 |
-| TX/RX модуля PA05/PA06 | R81/R80 установить | R90/R89 установить |
-| TX/RX модуля PC01/PC02 | R83/R82 не ставить | R92/R91 не ставить |
-| VTref, GND, SWCLK, SWDIO, RESETn | TP36–40 по порядку | TP41–45 по порядку |
+| Module, RF, position | U15, J4, right | U19, J5, left |
+| Supply | U5, 3V3_ZB | U3, 3V3_THR |
+| Buffer UART | U16 | U20 |
+| RESET, BOOT requests | U17, U18 | U21, U22 |
+| TX/RX module PA05/PA06 | R81/R80 fit | R90/R89 fit |
+| TX/RX module PC01/PC02 | R83/R82 DNP | R92/R91 DNP |
+| VTref, GND, SWCLK, SWDIO, RESETn | TP36–40 in order | TP41–45 in order |
 
-Две пары резисторов на один модуль взаимоисключающие. В каждом канале по умолчанию ставится только PA-пара по рис. 5.1 Silicon Labs. PC-пара допускает иную разводку UART по образцу SONOFF Dongle Plus MG24. Это выбор при сборке. Переход на PC лишает прямой связи с загрузчиком на PA. До смены убедиться в наличии SWD. Сторонние двоичные образы не проверены на этом модуле. Нельзя считать совпадение TX/RX гарантией соответствия загрузчика, памяти, тактирования, радиотракта или RTS/CTS.
+Fit only one resistor pair per module. The default PA pair follows Silicon Labs figure 5.1. The optional PC pair accommodates an alternative SONOFF Dongle Plus MG24 style UART. Switching to PC loses direct access to a PA bootloader. Confirm SWD recovery first. Matching TX/RX alone does not establish third-party image compatibility with the bootloader, memory, clock, RF path or flow control.
 
-## Связи и ввод в эксплуатацию
+## Connections and bring-up
 
-- U14 TX → A1 → B1Y → PA06, U14 RTS → A2 → B2Y → PA08. PA05 → B3 → A3Y → U14 RX, PA07 → B4 → A4Y → U14 CTS. Сигналы направления UART названы со стороны соответствующего устройства. TXU0204 питается от двух доменов, OE на 3V3_DIG. Разместить у радиомодуля. Возвратные резисторы 33 Ом у драйверов A3Y/A4Y. При снятии одной шины проверить ток через сигналы и снятие сброса.
-- R34 и R36 удалены. RESETn вывод 31 имеет внутреннюю подтяжку к DVDD. Только открытый сток на линии, в том числе у отладчика. U9/U11 выполняют общий сброс, U17/U21 дают независимый сброс от CP2108. В штатном режиме настроить GPIO2/3 и GPIO6/7 отпущенными, проверить также при USB suspend. DTR0/1 остаются на TP29/32. RTS используется для потока.
-- BOOT_N на PC00 — проектное назначение для отдельной сборки Gecko Bootloader. До установки подходящего загрузчика вход через GPIO не гарантирован. Проверить через SWD идентификатор и штатный загрузчик, затем настроить вход PC00 с активным нулём. VTref служит только для измерения уровня. Процедура проверки — удерживать BOOT_N низким, дать импульс RESETn, отпустить RESETn, после считывания BOOT отпустить PC00. Испытать отдельно каждый канал с работающим соседом. Программный доступ к GPIO с Pi и интеграция с утилитой прошивки ещё требуют проверки.
-- Для первичных тестов 115200 NCP и 460800 RCP при соответствующих настройках образов. Для Thread подтвердить аппаратный поток в прошивке и на хосте, измерить паузу при снятии CTS. Включить оба передатчика под нагрузкой, проверить просадки, пульсации и ошибку приёма. Отдельно повторить тест с одним USB без 12 В.
+- U14 TX → A1 → B1Y → PA06 and U14 RTS → A2 → B2Y → PA08. PA05 → B3 → A3Y → U14 RX and PA07 → B4 → A4Y → U14 CTS. Place the dual-supply TXU0204 by the radio with OE on 3V3_DIG and 33 Ω return resistors at A3Y/A4Y. Check signal current and reset behavior with each rail removed.
+- R34 and R36 were removed. Pin 31 RESETn has an internal DVDD pull-up. Use open drains only, including the debugger. U9/U11 provide global reset. U17/U21 provide independent bridge resets. Release GPIO2/3 and GPIO6/7 during normal operation and USB suspend. DTR0/1 remain on TP29/32. Keep RTS for flow control.
+- PC00 is a proposed active-low Gecko Bootloader input. Identify the device and loader via SWD first. Use VTref for sensing only. Hold BOOT_N low, pulse RESETn low, release RESETn and release BOOT_N after sampling. Test each channel with its neighbor active. Verify Pi GPIO access and flasher support.
+- Start with 115200 baud NCP and 460800 baud RCP if the firmware agrees. Verify Thread hardware flow control at both ends and measure CTS response. Check rail droop, ripple and errors under simultaneous TX. Repeat the USB-only power test.
 
-## До начала разводки
+## Layout
 
-MGM240P_RF_DRAFT — предварительная геометрия. Нумерация 1–36 проверена. Габариты 12,9 × 15 мм, шаг 1 мм, расстояние рядов 11,3 мм, площадки 0,6 × 2,4 мм. Начальное смещение верхнего ряда по Y от верхней кромки принято 1,25 мм, нижнего от нижней кромки 0,70 мм. Эти два смещения и форму площадок следует подтвердить по размерному чертежу 8.3 или заводскому CAD до выпуска PCB. Зона встроенной антенны для RF-варианта не нужна.
+Step 11 supersedes the draft pad offsets. Use the RF-pin footprint without an integrated antenna keepout. Body 12.9 × 15 mm, pitch 1 mm, row spacing 11.3 mm and pads 0.6 × 2.4 mm. Route RFOUT 33 to U.FL as a short 50 Ω grounded coplanar line with a solid reference and local ground vias. The vendor test board uses 1.84 mm. Provide local 22 µF and 100 nF at VDD in addition to the LDO capacitors. Check removable SMA and antenna conditions before release. MGM240P.csv lists all 72 module pins.
 
-Вести RFOUT 33 к U.FL коротким заземлённым копланарным волноводом 50 Ом по фактическому стеку слоёв. Земля под трактом сплошная, переходы GND у выводов и разъёма. У производителя 1,84 мм на тестовой плате. Геометрию для этой платы рассчитать отдельно. Питание 22 мкФ и 100 нФ у VDD дополнительно к выходным ёмкостям LDO. До выпуска проверить ограничения сертификации для обычных съёмных SMA и используемых антенн, раздел 7.1 Silicon Labs.
+## References
 
-## Проверки
-
-MGM240P.csv содержит 72 контакта двух модулей, Connections.csv — все цепи, BOM.csv — состав текущей схемы. ERC и проверка выгрузки не заменяют DRC, проверку геометрии и стендовые испытания. Z-Wave остаётся на следующем этапе.
-
-[Silicon Labs MGM240P](https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf) · [TI TXU0204](https://www.ti.com/lit/ds/symlink/txu0204.pdf) · [Nexperia 74LVC1G07](https://assets.nexperia.com/documents/data-sheet/74LVC1G07.pdf) · [Обсуждение распиновки SONOFF](https://community.home-assistant.io/t/itead-s-new-sonoff-dongle-plus-mg24-based-on-silicon-labs-efr32mg24-radio-microcontroller-soc-has-now-been-launched/926690/8)
+- https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf
+- https://www.ti.com/lit/ds/symlink/txu0204.pdf
+- https://assets.nexperia.com/documents/data-sheet/74LVC1G07.pdf
+- https://community.home-assistant.io/t/itead-s-new-sonoff-dongle-plus-mg24-based-on-silicon-labs-efr32mg24-radio-microcontroller-soc-has-now-been-launched/926690/8
