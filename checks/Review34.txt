@@ -1,0 +1,45 @@
+10.0.8
+PASS version
+PASS schematic
+PASS netlist
+PASS radios
+PASS expansion
+PASS parity
+PASS assembly
+PASS components
+PASS endpoints
+PASS stencil
+PASS silk
+PASS copper_mark
+PASS placement
+PASS service
+PASS uart3
+PASS routing
+PASS returns
+PASS usb
+PASS kelvin
+PASS fixture
+PASS sections
+PASS impedance
+PASS power
+PASS bias
+PASS loop
+PASS compare_loop
+PASS damper
+PASS integration
+ ** ERC messages: 0  Errors 0  Warnings 0
+** Found 0 DRC violations **
+** Found 0 unconnected pads **
+** Found 0 Footprint errors **
+All numbered PCB endpoints match Connections.csv: 904
+Pads 1020
+Segments 1586
+Vias 657
+U1 MODE reference, U13 DGS port selection and U16/U20/U24 PW assignments match
+SABLE TriLink | © by Sable and Pythagoras 2027
+F.Cu GND, 51 etched contours, one contiguous fill
+18 ground vias within plate
+Gerber F.Cu contour matches saved fill vertices: 4823
+F_Mask no plot coordinates inside mark
+F_Paste no plot coordinates inside mark
+F_Silkscreen no plot coordinates inside mark
