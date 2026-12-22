@@ -1,5 +1,7 @@
 # Step 23 · Base assembly review
 
+[Step 32](../docs/design/Step32.md) proposes removable rails and underside support. Preserve the unpanelized placement frame. Fit J1, J3 and J7–J9 after supported depaneling.
+
 [Step 31](../docs/design/Step31.md) supersedes the Step 22 U14 and U23 aperture geometry. Use the updated [CAM questions](../docs/design/CAM22.md).
 
 [Step 28](../docs/design/Step28.md) reserves TDK C3225X7R1C226M250AC for C14, C17, C20 and C23. The six remaining 22 µF parts retain the Yageo candidate. [Bias worksheet](Bias28.csv).

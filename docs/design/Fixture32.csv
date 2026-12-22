@@ -1,0 +1,39 @@
+Review feature,ID,X_mm,Y_mm,Size_mm,Note
+Existing NPTH,H1,5,69,D3.4,D7 insulated bearing screen
+Existing NPTH,H2,101,69,D3.4,D7 insulated bearing screen
+Existing NPTH,H3,271,69,D3.4,D7 insulated bearing screen
+Existing NPTH,H4,367,69,D3.4,D7 insulated bearing screen
+Existing NPTH,H5,5,5,D3.4,D7 insulated bearing screen
+Existing NPTH,H6,101,5,D3.4,D7 insulated bearing screen
+Existing NPTH,H7,271,5,D3.4,D7 insulated bearing screen
+Existing NPTH,H8,367,5,D3.4,D7 insulated bearing screen
+Rail fiducial,FM1,20,-7,D1 Cu D2 mask,Disposable only
+Rail fiducial,FM2,352,-7,D1 Cu D2 mask,Disposable only
+Rail fiducial,FM3,20,81,D1 Cu D2 mask,Disposable only
+Rail tooling,TH1,8,-7,D2 NPTH,Disposable only
+Rail tooling,TH2,364,-7,D2 NPTH,Disposable only
+Rail tooling,TH3,8,81,D2 NPTH,Disposable only
+Rail tooling,TH4,364,81,D2 NPTH,Disposable only
+Routed bridge,TAB1,14,0,4 x 2,Nearest courtyard U12 at 6.75 mm
+Routed bridge,TAB2,76,0,4 x 2,Nearest courtyard J3 at 9.60 mm
+Routed bridge,TAB3,135,0,4 x 2,Nearest courtyard R111 at 21.00 mm
+Routed bridge,TAB4,163,0,4 x 2,Nearest courtyard R68 at 17.12 mm
+Routed bridge,TAB5,215,0,4 x 2,Nearest courtyard R99 at 40.84 mm
+Routed bridge,TAB6,253,0,4 x 2,Nearest courtyard TP5 at 20.64 mm
+Routed bridge,TAB7,305,0,4 x 2,Nearest courtyard TP4 at 8.07 mm
+Routed bridge,TAB8,355,0,4 x 2,Nearest courtyard D1 at 7.36 mm
+Routed bridge,TAB9,14,74,4 x 2,Nearest courtyard J5 at 6.65 mm
+Routed bridge,TAB10,76,74,4 x 2,Nearest courtyard D10 at 23.87 mm
+Routed bridge,TAB11,135,74,4 x 2,Nearest courtyard TP19 at 22.73 mm
+Routed bridge,TAB12,163,74,4 x 2,Nearest courtyard J9 at 13.13 mm
+Routed bridge,TAB13,215,74,4 x 2,Nearest courtyard R12 at 24.26 mm
+Routed bridge,TAB14,253,74,4 x 2,Nearest courtyard R12 at 51.35 mm
+Routed bridge,TAB15,305,74,4 x 2,Nearest courtyard U11 at 36.82 mm
+Routed bridge,TAB16,355,74,4 x 2,Nearest courtyard J4 at 6.17 mm
+Underside support,S1,10,43,D4 tip,Residual gap 5.80 mm to via
+Underside support,S2,78,43,D4 tip,Residual gap 3.77 mm to via
+Underside support,S3,142,31,D4 tip,Residual gap 4.72 mm to ZW_RESET_REQ_N
+Underside support,S4,193,31,D4 tip,Residual gap 6.12 mm to via
+Underside support,S5,234,31,D4 tip,Residual gap 13.40 mm to via
+Underside support,S6,285,34,D4 tip,Residual gap 9.78 mm to via
+Underside support,S7,340,43,D4 tip,Residual gap 2.54 mm to via

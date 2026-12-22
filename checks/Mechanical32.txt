@@ -1,0 +1,30 @@
+Finished 372 x 74 mm, all footprints on top. Coordinates from lower left, +Y up.
+H1 nearest courtyard J5 center distance 13.526 remaining incl board edge 1.5
+H2 nearest courtyard R32 center distance 30.831 remaining incl board edge 1.5
+H3 nearest courtyard D9 center distance 48.012 remaining incl board edge 1.5
+H4 nearest courtyard U15 center distance 7.555 remaining incl board edge 1.5
+H5 nearest courtyard J2 center distance 5.405 remaining incl board edge 1.5
+H6 nearest courtyard R110 center distance 11.725 remaining incl board edge 1.5
+H7 nearest courtyard TP5 center distance 4.354 remaining incl board edge 0.854
+H8 nearest courtyard J1 center distance 6.475 remaining incl board edge 1.5
+J1 F.Fab body (358.3, 12.0, 372.7, 21.0)
+J2 F.Fab body (0.0, 11.28, 7.35, 20.22)
+J1 access box (372, 10.5, 382, 22.5) nearest other courtyard R15 8.399
+J2 access box (-10, 9.75, 0, 21.75) nearest other courtyard D3 9.525
+J3 access box (42.7, 0.28, 64.7, 10.28) nearest other courtyard C68 0.395
+J4 5 mm straight cable lane, nearest courtyard U15 1.015
+J5 5 mm straight cable lane, nearest courtyard U19 1.015
+J6 5 mm straight cable lane, nearest courtyard C64 0.365
+J7 courtyard to TP13 2.23
+J8 courtyard to R89 1.417
+J9 courtyard to C57 1.78
+16 candidate bridges, maximum pitch 62 mm
+R77 pad edge 0.85 mm from lower edge
+R78 pad edge 0.85 mm from lower edge
+Support 1 10 43 residual gap 5.801 via
+Support 2 78 43 residual gap 3.766 via
+Support 3 142 31 residual gap 4.725 ZW_RESET_REQ_N
+Support 4 193 31 residual gap 6.121 via
+Support 5 234 31 residual gap 13.401 via
+Support 6 285 34 residual gap 9.781 via
+Support 7 340 43 residual gap 2.541 via
