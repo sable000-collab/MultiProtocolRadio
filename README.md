@@ -2,6 +2,8 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**Step 33 · [Stack and impedance review](docs/design/Step33.md)** · [Supplier request](docs/design/ImpedanceRequest33.md) · [Numerical checks](checks/Sweep33.txt). Production stack confirmation pending.
+
 **Step 32 · [Assembly mechanics](docs/design/Step32.md)** · [Fixture drawing](docs/Fixture32.svg) · [Clearance checks](checks/Mechanical32.txt). Review only. The finished board remains 372 × 74 mm.
 
 **Step 31 · [CP2108 mask and Z-Wave stencil](docs/design/Step31.md)** · [Step diagram](docs/Stencil31.svg) · [CAM questions](docs/design/CAM22.md). Use the revised board and filtered paste for review.
@@ -88,7 +90,7 @@ Compare the results against the [Step 22 board](checks/Parity22.txt). The placem
 
 ## Next step
 
-Recheck USB and RF geometry against the proposed stack. Confirm the Step 31 stencil and Step 32 handling plan with the assembler. Verify R5 recovery pulses on the first sample. Capture USB power-loss behavior on the first sample. Confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
+Consolidate the pre-order review and compare the returned stack with Step 33. Confirm the Step 31 stencil and Step 32 handling plan with the assembler. Verify R5 recovery pulses on the first sample. Capture USB power-loss behavior on the first sample. Confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
 
 ## Project language
 

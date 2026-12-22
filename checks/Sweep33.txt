@@ -1,0 +1,12 @@
+RF nominal ohm at 4/3/2 um 49.466 49.512 49.548 domain delta -0.0251 legacy delta at 3 um -0.0126
+40.64 um Cu / 88.9 um PP / no side ground 48.94 46.66 50.89
+Candidate width, nominal and narrow range 147 50.03 45.76 53.89
+narrow-study min/max 45.33 53.36 outside target +/-10% 0 of 16
+wide-study min/max 41.38 58.35 outside target +/-10% 8 of 16
+USB nominal ohm at 4/3/2 um 88.431 88.508 88.57 domain delta -0.0029 legacy delta at 3 um 0.0029
+40.64 um Cu / 88.9 um PP / no side ground 87.43 83.69 88.88
+Full USB domain, both sides / one side, driven differential estimate 88.431 88.656
+Candidate width, nominal and narrow range 165 90.04 82.42 96.85
+narrow-study min/max 81.1 95.25 outside target +/-10% 0 of 16
+wide-study min/max 73.12 105.48 outside target +/-10% 9 of 16
+Sensitivity only. No statistical yield estimate or production acceptance.

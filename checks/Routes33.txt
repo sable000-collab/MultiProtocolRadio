@@ -1,0 +1,27 @@
+Stack excluding masks mm 1.5384 L1-L2 um 99.4
+/07 - Zigbee/RF_50R U15.33 J4.1 F.Cu mm 3.565
+/08 - Thread/RF_50R U19.33 J5.1 F.Cu mm 3.565
+/09 - ZWave/RFIO U23.3 R103.1 F.Cu mm 2.665
+Net-(J6-In) R103.2 J6.1 F.Cu mm 3.015
+/05 - USB-C/PORT_DM total etched centerlines incl branches mm 15.8786 vias 2
+/05 - USB-C/PORT_DP total etched centerlines incl branches mm 16.0636 vias 0
+USB_DM total etched centerlines incl branches mm 13.661 vias 0
+USB_DP total etched centerlines incl branches mm 13.1902 vias 0
+/07 - Zigbee/RF_50R reference samples 432 inside B7 antipads 0
+/08 - Thread/RF_50R reference samples 432 inside B7 antipads 0
+/09 - ZWave/RFIO reference samples 330 inside B7 antipads 0
+Net-(J6-In) reference samples 369 inside B7 antipads 0
+/05 - USB-C/PORT_DM reference samples 2166 inside B7 antipads 402
+/05 - USB-C/PORT_DP reference samples 1977 inside B7 antipads 0
+USB_DM reference samples 1662 inside B7 antipads 0
+USB_DP reference samples 1605 inside B7 antipads 0
+B7 via (8.9, 16.920001) nearest ground via (9.2, 18.95) 2.052 mm
+B7 via (9.0, 15.36) nearest ground via (10.95, 15.75) 1.989 mm
+/05 - USB-C/PORT_DM common run mm 3.61
+USB_DM common run mm 10.11
+U15-J4 both side fills within 5 um of nominal 15 of 35
+U19-J5 both side fills within 5 um of nominal 15 of 35
+U23-R103 both side fills within 5 um of nominal 9 of 27
+R103-J6 both side fills within 5 um of nominal 8 of 30
+/05 - USB-C/PORT_DM both side fills within 5 um of nominal 33 of 37
+USB_DM both side fills within 5 um of nominal 38 of 101
