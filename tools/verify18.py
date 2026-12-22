@@ -1,7 +1,7 @@
 import pcbnew as p,csv,math,glob
 b=p.LoadBoard(glob.glob('project/*pcb')[0]);ns={x:n for n,xs in list(csv.reader(open('project/Connections.csv',encoding='utf-8-sig')))[1:] for x in xs.split()}
 pads=[]
-for r,*_ in list(csv.reader(open('project/Placement18.csv')))[1:]:
+for r,*_ in list(csv.reader(open('project/Placement21.csv')))[1:]:
  f=b.FindFootprintByReference(r)
  for a in f.Pads():
   if a.GetNumber():
@@ -26,7 +26,7 @@ for ref in ('J7','J8','J9'):
 
 refs = {f.GetReference() for f in b.GetFootprints()}
 placed = {r.split(".")[0] for r, _ in pads}
-assert len(placed) == 263 and refs - placed == {f"H{i}" for i in range(1,9)}
+assert len(placed) == 267 and refs - placed == {f"H{i}" for i in range(1,9)}
 assert len(pads) >= len(ns)
 def terminal(ref, n):
     return b.FindFootprintByReference(ref).FindPadByNumber(str(n)).GetNetname()

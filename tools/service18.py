@@ -5,7 +5,7 @@ import pcbnew as p
 
 board = p.LoadBoard(str(next(Path('project').glob('*.kicad_pcb'))))
 fp = board.FindFootprintByReference
-with open('project/Placement18.csv') as f:
+with open('project/Placement21.csv') as f:
     rows = list(csv.DictReader(f))
 for row in rows:
     part = fp(row['Ref'])
@@ -19,9 +19,11 @@ for i in range(10):
     q = pad.GetPosition()
     assert abs(q.x/1e6-24-(58.78-2.54*(i//2))) < .001
     assert abs(174-q.y/1e6-(6.55-2.54*(i%2))) < .001
-    if i in (0,9):
+    if i == 0:
+        assert pad.GetNetname() == "3V3_AUX"
+    if i == 9:
         assert pad.GetNetname() == 'GND'
-print('J3 pin 1 at upper right, pins 1 and 10 grounded')
+print('J3 pin 1 at upper right, pin 1 switched power and pin 10 ground')
 for ref in ('D13','D14'):
     led = fp(ref)
     assert led.IsDNP()

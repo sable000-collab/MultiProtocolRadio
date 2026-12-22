@@ -2,7 +2,9 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
-**A03 · Step 20 · J3 electrical check and local ground returns.** [Review](docs/design/Step20.md) · [J3 pin check](checks/J3-20.txt) · [Radio UART returns](checks/Returns20.txt)
+**A03 · Step 21 · Powered UART3 expansion.** [Circuit and tests](docs/design/Step21.md) · [Pinout](project/J3.csv) · [Electrical check](checks/J3-21.txt)
+
+**Cable change.** Pin 1 is now a 3.3 V output with a 100 mA design load. Pin 10 is the only ground. Do not connect an earlier harness that grounds pin 1.
 
 UART3 at the lower edge. [Service header and LEDs](docs/design/Step18.md) · [Rotation study](docs/design/Step17.md). Physical cable fit and prototype checks are pending.
 
@@ -21,7 +23,7 @@ UART3 at the lower edge. [Service header and LEDs](docs/design/Step18.md) · [Ro
 | UART0 | Zigbee coordinator | MGM240PB32VNN3 · U15 | J4 |
 | UART1 | Thread RCP | MGM240PB32VNN3 · U19 | J5 |
 | UART2 | Z-Wave 800 US LR | ZGM230SB27HGN3 · U23 | J6 |
-| UART3 | Service port, 3.3 V logic | Keyed 2×5 header | — |
+| UART3 | Expansion, 3.3 V logic and power | Keyed 2×5 header | — |
 
 ## Working with the board
 
@@ -30,7 +32,7 @@ Open [SABLE-A03-09.kicad_pro](project/SABLE-A03-09.kicad_pro) in KiCad 10 from a
 - [PCB](project/SABLE-A03-09.kicad_pcb) · [Schematic](project/SABLE-A03-09.kicad_sch) · [Schematic PDF](docs/design/SABLE-A03-09.pdf) · [BOM](project/BOM.csv) · [Connections](project/Connections.csv)
 - [Step 13 and SWD pinout](docs/design/Step13.md) · [Stack and geometry](docs/design/Step11.md) · [Design history](docs/design/)
 - [RF review](docs/rf/SABLE-A03-RF10.pdf) · [Offline calculator](docs/rf/SABLE-RF-Lab.html) · [Test matrix](docs/rf/RF-matrix.csv)
-- [ERC](checks/ERC20.txt) · [DRC and schematic parity](checks/Parity20.txt) · [Connection checks](checks/Checks20.txt) · [Service port](checks/Service18.txt)
+- [ERC](checks/ERC21.txt) · [DRC and schematic parity](checks/Parity21.txt) · [Connection checks](checks/Checks21.txt) · [Service port](checks/J3-21.txt)
 
 Earlier documents reflect their original design stages. Use the current KiCad files for placement and pin assignments. Final channel selection, antenna positions and coax routing await tests with reference devices.
 
@@ -54,11 +56,11 @@ python3 tools/usb_pair.py
 kicad-cli pcb drc --refill-zones --schematic-parity project/SABLE-A03-09.kicad_pcb -o build/Parity.txt
 ~~~
 
-Compare the results against the [Step 20 board](checks/Parity20.txt). The placement checker covers only the references in Placement18.csv. The impedance models require NumPy and SciPy.
+Compare the results against the [Step 21 board](checks/Parity21.txt). The placement checker covers only the references in Placement21.csv. The impedance models require NumPy and SciPy.
 
 ## Next step
 
-Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, USB-only operation, rail noise and simultaneous radio traffic on prototypes.
+Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
 
 ## Project language
 

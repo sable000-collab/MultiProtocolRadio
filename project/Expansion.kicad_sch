@@ -1,0 +1,292 @@
+(kicad_sch(version 20250114)(generator "eeschema")(uuid 31c10ba3-227b-460c-881e-ab23c624b9e1)(paper "A3")(title_block(title "J3 expansion supply")(rev "A03.21")(company "SABLE MultiRadio"))(lib_symbols (symbol "SABLE:TPS2553DBVR-1"(pin_names(offset 0.7))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 40 0)(effects(font(size 1.27 1.27)) ))(property "Value" "TPS2553DBVR-1"(at 0 43 0)(effects(font(size 1.27 1.27)) ))(symbol "TPS2553DBVR-1_0_1"(rectangle(start -20.320 7.620)(end 20.320 -7.620)(stroke(width 0.254)(type default))(fill(type background))))(symbol "TPS2553DBVR-1_1_1"(pin power_in line(at -25.400 5.080 0)(length 5.08)(name "IN"(effects(font(size 1.27 1.27)) ))(number "1"(effects(font(size 1.27 1.27)) )))(pin input line(at -25.400 0.000 0)(length 5.08)(name "EN"(effects(font(size 1.27 1.27)) ))(number "3"(effects(font(size 1.27 1.27)) )))(pin power_in line(at -25.400 -5.080 0)(length 5.08)(name "GND"(effects(font(size 1.27 1.27)) ))(number "2"(effects(font(size 1.27 1.27)) )))(pin power_out line(at 25.400 5.080 180)(length 5.08)(name "OUT"(effects(font(size 1.27 1.27)) ))(number "6"(effects(font(size 1.27 1.27)) )))(pin passive line(at 25.400 0.000 180)(length 5.08)(name "ILIM"(effects(font(size 1.27 1.27)) ))(number "5"(effects(font(size 1.27 1.27)) )))(pin open_collector line(at 25.400 -5.080 180)(length 5.08)(name "~{FAULT}"(effects(font(size 1.27 1.27)) ))(number "4"(effects(font(size 1.27 1.27)) )))))(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)))(text "SABLE   /   J3 peripheral power"(exclude_from_sim no)(at 15.240 15.240 0)(effects(font(size 2.6 2.6)) (justify left))(uuid 01f37a96-3be0-4a15-ae44-36d451be1632))(text "Pin 1   /   3.3 V output only     •     100 mA total design load     •     Pin 10   /   sole ground"(exclude_from_sim no)(at 15.240 30.480 0)(effects(font(size 1.6 1.6)) (justify left))(uuid 82f2c68b-6318-4919-a6b6-64085d53cfc6))(symbol(lib_id "SABLE:TPS2553DBVR-1")(at 121.920 86.360 0)(unit 1)(in_bom yes)(on_board yes)(uuid 62e4710c-7cc7-4a96-b403-5ce8c9082da5)(property "Reference" "U29"(at 101.600 68.580 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Value" "TPS2553DBVR-1"(at 101.600 72.009 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"(at 101.600 75.438 0)(hide yes)(effects(font(size 1.22 1.22)) (justify left)))(pin "1"(uuid f780a7f0-9743-46f3-8fae-a29518b1f6a1))(pin "3"(uuid e63ea396-67c1-47ab-ae25-038c08c80019))(pin "2"(uuid 88e389d3-e30a-4f01-aff2-3321a80a7356))(pin "6"(uuid 7e0b21f9-9be1-49a6-9875-2335f40cccac))(pin "5"(uuid 8a87d520-f3a6-4737-b1bd-a22184fd80db))(pin "4"(uuid 8e5254d3-4654-4230-991b-11337f9f062c))(instances(project "SABLE-A03-09"(path "/cfe09f74-d35e-4c93-bc29-addb71177d04/f7decdcf-7ead-45b6-8aaf-87825feaae92"(reference "U29")(unit 1)))))(symbol(lib_id "Device:C")(at 50.800 86.360 0)(unit 1)(in_bom yes)(on_board yes)(uuid 15b4a0e1-9eeb-4ee8-a776-e9e9853cb697)(property "Reference" "C67"(at 55.118 84.836 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Value" "100n"(at 55.118 88.265 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"(at 55.118 91.694 0)(hide yes)(effects(font(size 1.22 1.22)) (justify left)))(pin "1"(uuid 004ebdcf-c0ca-47da-8eb8-f90b119ccbe3))(pin "2"(uuid e23d1196-3db0-4e7a-99ef-4ca5e97c3179))(instances(project "SABLE-A03-09"(path "/cfe09f74-d35e-4c93-bc29-addb71177d04/f7decdcf-7ead-45b6-8aaf-87825feaae92"(reference "C67")(unit 1)))))(wire(pts(xy 50.800 73.660)(xy 50.800 82.550))(stroke(width 0)(type default))(uuid 23bb6038-0b8c-46d6-b23b-2b18b4b75d15))(global_label "3V3_DIG"(shape bidirectional)(at 50.800 73.660 0)(effects(font(size 1.14 1.14))(justify left))(uuid 18ac6bb6-2cfb-4770-8332-1f18debc1d7a))(wire(pts(xy 50.800 90.170)(xy 50.800 99.060))(stroke(width 0)(type default))(uuid 9c565298-5371-40cf-a6bb-6c62743fd38d))(global_label "GND"(shape bidirectional)(at 50.800 99.060 0)(effects(font(size 1.14 1.14))(justify left))(uuid be03eba5-b8a8-49e7-ab96-d9f4e3136d6a))(symbol(lib_id "Device:C")(at 208.280 86.360 0)(unit 1)(in_bom yes)(on_board yes)(uuid 6be93f2b-a348-4045-bea3-1e21b6a400fb)(property "Reference" "C68"(at 212.598 84.836 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Value" "100n"(at 212.598 88.265 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"(at 212.598 91.694 0)(hide yes)(effects(font(size 1.22 1.22)) (justify left)))(pin "1"(uuid 55b75eea-3c54-4e1d-9487-8eb6ff7eeb86))(pin "2"(uuid dc371eed-df86-4de5-9e16-28451291928b))(instances(project "SABLE-A03-09"(path "/cfe09f74-d35e-4c93-bc29-addb71177d04/f7decdcf-7ead-45b6-8aaf-87825feaae92"(reference "C68")(unit 1)))))(wire(pts(xy 208.280 73.660)(xy 208.280 82.550))(stroke(width 0)(type default))(uuid 80560974-5a35-44b7-af1f-4a94f8d799f6))(global_label "3V3_AUX"(shape bidirectional)(at 208.280 73.660 0)(effects(font(size 1.14 1.14))(justify left))(uuid fa318c23-081f-42a0-9813-546928114a9b))(wire(pts(xy 208.280 90.170)(xy 208.280 99.060))(stroke(width 0)(type default))(uuid 09b2b997-56dd-4498-ad82-d78453621516))(global_label "GND"(shape bidirectional)(at 208.280 99.060 0)(effects(font(size 1.14 1.14))(justify left))(uuid 2cd6e48f-5fbd-4f23-a1b4-d9a54c00b509))(wire(pts(xy 96.520 81.280)(xy 81.280 81.280))(stroke(width 0)(type default))(uuid 90e433a5-c5c2-441c-87f0-c38e3b7897e9))(global_label "3V3_DIG"(shape bidirectional)(at 81.280 81.280 180)(effects(font(size 1.14 1.14))(justify right))(uuid 082017de-8f02-456d-81c4-72e4fe2c199d))(wire(pts(xy 96.520 86.360)(xy 88.900 86.360))(stroke(width 0)(type default))(uuid 785faaaa-6b78-4d17-bb40-4dabef3e336b))(wire(pts(xy 88.900 86.360)(xy 88.900 81.280))(stroke(width 0)(type default))(uuid 0e6500df-b8da-42a6-9027-51270c900dd7))(junction(at 88.900 81.280)(diameter 0)(color 0 0 0 0)(uuid 6438eb33-7382-463c-9cb3-10b1f24af8df))(wire(pts(xy 96.520 91.440)(xy 81.280 91.440))(stroke(width 0)(type default))(uuid 074e3243-c4c0-4fb7-ae29-5a8beeeb8ace))(global_label "GND"(shape bidirectional)(at 81.280 91.440 180)(effects(font(size 1.14 1.14))(justify right))(uuid b897ae40-364e-4519-9ba8-5a4950bdfc0d))(wire(pts(xy 147.320 81.280)(xy 167.640 81.280))(stroke(width 0)(type default))(uuid fa974ecc-419b-4aec-8b21-eeaee77e8117))(global_label "3V3_AUX"(shape bidirectional)(at 167.640 81.280 0)(effects(font(size 1.14 1.14))(justify left))(uuid da335ccc-cb1c-4e76-a129-f5c1779faf4a))(no_connect(at 147.320 91.440)(uuid 8b3df740-4edd-4549-a4c5-1ce8d094c94a))(wire(pts(xy 147.320 86.360)(xy 162.560 86.360))(stroke(width 0)(type default))(uuid 390f0ffa-73c8-4121-bae6-661b4715dbc2))(wire(pts(xy 162.560 86.360)(xy 162.560 95.250))(stroke(width 0)(type default))(uuid 1e3fffdc-235b-4b04-8b0b-7d69fa36a213))(symbol(lib_id "Device:R")(at 162.560 99.060 0)(unit 1)(in_bom yes)(on_board yes)(uuid fe6aa51d-b595-4b96-8b09-485bc8a9d2bd)(property "Reference" "R112"(at 165.989 97.536 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Value" "210k"(at 165.989 100.965 0)(effects(font(size 1.22 1.22)) (justify left)))(property "Footprint" "Resistor_SMD:R_0805_2012Metric"(at 165.989 104.394 0)(hide yes)(effects(font(size 1.22 1.22)) (justify left)))(pin "1"(uuid 40b9cbd5-a2f3-4731-9378-990c8c913cf9))(pin "2"(uuid a4b5610f-dbda-4dd0-ab71-12ea134af6d8))(instances(project "SABLE-A03-09"(path "/cfe09f74-d35e-4c93-bc29-addb71177d04/f7decdcf-7ead-45b6-8aaf-87825feaae92"(reference "R112")(unit 1)))))(wire(pts(xy 162.560 102.870)(xy 162.560 111.760))(stroke(width 0)(type default))(uuid d736e460-6e2d-4e3d-b25a-5946fa5ba6f8))(global_label "GND"(shape bidirectional)(at 162.560 111.760 0)(effects(font(size 1.14 1.14))(justify left))(uuid a4c05743-f937-45d3-a6d5-a11381a2c955))(text "U29   /   Active high, latch-off variant. Remove the fault and cycle external 12 V to recover."(exclude_from_sim no)(at 15.240 132.080 0)(effects(font(size 1.6 1.6)) (justify left))(uuid 650caac3-be69-4039-abb6-4c9fea634bfd))(text "R112   /   210 kOhm, 1 percent. Nominal current limit 130 mA. Verify startup with the actual load."(exclude_from_sim no)(at 15.240 144.780 0)(effects(font(size 1.6 1.6)) (justify left))(uuid b742afd3-33d6-42ed-8c2c-3db2fcc66504))(text "Do not use earlier cables that join pins 1 and 10. No external supply is permitted on pin 1."(exclude_from_sim no)(at 15.240 157.480 0)(effects(font(size 1.6 1.6)) (justify left))(uuid 4fedaa5d-d26f-4368-8ee7-c45f15839b51)))

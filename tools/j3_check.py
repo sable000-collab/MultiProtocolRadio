@@ -1,4 +1,4 @@
-"""Compare J3 to an explicit unpowered header contract in the schematic, PCB and BOM."""
+"""Compare J3 to an explicit powered expansion header contract in the schematic, PCB and BOM."""
 import csv
 from pathlib import Path
 import sys
@@ -25,7 +25,21 @@ for title, nets in (("Schematic", sch), ("PCB", pads)):
     assert {pin for ref,pin in nets if ref == "J3"} == set(map(str, range(1,11)))
     for i in range(1,11):
         header = ("J3", str(i))
-        if i in (1,10):
+        if i == 1:
+            assert endpoints("3V3_AUX") == {header, ("U29","6"), ("C68","1")}
+            for r, value in {"U29":"TPS2553DBVR-1", "R112":"210k", "C67":"100n", "C68":"100n"}.items():
+                part = board.FindFootprintByReference(r)
+                assert not part.IsDNP() and bom[r]["Assembly"] == "FIT"
+                assert values[r] == part.GetValue() == bom[r]["Value"] == value
+            assert endpoints(nets["U29","5"]) == {("U29","5"),("R112","1")}
+            assert endpoints(nets["U29","4"]) == {("U29","4")}
+            for key in (("U29","1"), ("U29","3"), ("C67","1")):
+                assert nets[key] == "3V3_DIG"
+            for ref in ("C67","C68","U29","R112"):
+                assert nets[ref,"2"] == "GND"
+            print(title, i, "3V3_AUX from U29.6, EN tied to 3V3_DIG, ILIM 210k")
+            continue
+        if i == 10:
             assert nets[header] == "GND"
             print(title, i, "GND")
             continue
@@ -45,4 +59,4 @@ for title, nets in (("Schematic", sch), ("PCB", pads)):
             assert nets[r, "1"] == "3V3_DIG"
             role = "pull-up to 3V3_DIG"
         print(title, i, signal, "U14." + str(pin), r, value, role)
-print("PASS J3 has two grounds, eight signals and no supply contact")
+print("PASS J3 has one ground, eight signals and one protected supply output")

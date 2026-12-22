@@ -1,5 +1,5 @@
 ﻿J3,Signal,Direction at U14,CP2108 pin,Resistor
-1,GND,-,-,-
+1,3V3_AUX,OUT (U29),-,"100 mA max, latch-off"
 2,TX3,OUT,4,R70 series 33
 3,RX3,IN,1,R71 pull-up 47k
 4,RTS3,OUT,6,R72 series 33

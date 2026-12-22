@@ -1,5 +1,7 @@
 # Step 20 · J3 electrical check and local ground returns
 
+> Historical pinout. From [Step 21](Step21.md), J3 pin 1 supplies 3.3 V. Only pin 10 is ground.
+
 ## Service connector
 
 J3 provides eight 3.3 V logic signals and two grounds. It cannot power an accessory. The reference for this header is [J3.csv](../../project/J3.csv). Use an independently powered 3.3 V logic fixture with common ground and keep its drivers disabled while the board is unpowered. Do not draw power from idle-high signals.

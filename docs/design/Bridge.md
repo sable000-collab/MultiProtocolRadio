@@ -27,13 +27,13 @@ Viewed into the board header from above with the notch toward the antenna edge, 
 
 | Odd pins by notch | Even pins |
 |---|---|
-| 1 GND | 2 TX3 |
+| 1 +3.3 V OUT (100 mA max) | 2 TX3 |
 | 3 RX3 | 4 RTS3 |
 | 5 CTS3 | 6 DTR3 |
 | 7 DSR3 | 8 DCD3 |
 | 9 RI3 | 10 GND |
 
-See J3.csv for directions and resistor values. Mark pin 1 with a triangle and label UART3 and 3V3 LOGIC. Check drill sizes and outline against the exact part. J3 has no supply pin and uses a custom 3.3 V TTL pinout incompatible with PC COM ports. Inputs lack Ioff isolation. Never drive an unpowered board.
+See J3.csv for directions and resistor values. Pin 1 is the switched output of U29. Pin 10 is the sole return. Never use a cable that joins pins 1 and 10. Check drill sizes and outline against the exact part. J3 uses a custom 3.3 V TTL pinout incompatible with PC COM ports. Inputs lack Ioff isolation. Never drive an unpowered board.
 
 D6/D9 serve Zigbee, D7/D10 Thread, D8/D11 Z-Wave and D13/D14 UART3 via GPIO12/13. D12 near J1 indicates 3V3_DIG. All nine are optional through-hole LEDs, cathode pin 1, DNP by default. Check brightness before fixing the provisional 3 mm and 1 kΩ choices.
 
