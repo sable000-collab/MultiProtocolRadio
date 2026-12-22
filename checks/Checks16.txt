@@ -1,0 +1,20 @@
+Fresh XML vs CSV PASS 269 nets 263 references
+J7 ZB VTref GND SWCLK SWDIO RESETn SWO PASS
+U15 ZB 36 pins PASS, nominal bounding-box gap mm 0.4 J4 pads 1,2,2 PASS
+J8 THR VTref GND SWCLK SWDIO RESETn SWO PASS
+U19 THR 36 pins PASS, nominal bounding-box gap mm 0.4 J5 pads 1,2,2 PASS
+J9 ZW VTref GND SWCLK SWDIO RESETn SWO PASS
+U23 ZW 48 pins PASS, nominal bounding-box gap mm 0.141 J6 pads 1,2,2 PASS
+PASS connections, BOM, DNP, RF / reset / UART / SWD and footprint pad inventory. No physical or RF measurements.
+PASS VBUS detection, U14.19, enable bias, six independent gates, DTR test pads
+pad net check 898
+J7 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J8 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J9 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+PASS via drill and pad clearance, return nets, RT strap, top-only SW and four monitor channels
+USB_DP total drawn segments 13.19 mm, vias 0
+USB_DM total drawn segments 13.66 mm, vias 0
+/05 - USB-C/PORT_DP total drawn segments 16.06 mm, vias 0
+/05 - USB-C/PORT_DM total drawn segments 15.88 mm, vias 2
+PASS complete pad inventory and LED DNP flags
+PASS C4 standard F polarity, 4 x 2 mm lands, 3.1 mm gap

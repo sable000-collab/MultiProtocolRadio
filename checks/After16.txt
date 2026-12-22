@@ -1,0 +1,29 @@
+signal 240 vias, nearest GND via or PTH > 3 mm: 32 max 6.20 mm ('/08 - Thread/BOOT_N', (29.65, 53.75))
+radio UART trunk 43 vias, nearest GND via or PTH > 3 mm: 3 max 4.87 mm ('ZW_CTS_N', (73.8, 31.9))
+GND vias 323
+L1 radio UART projected onto L2 (mm) {'GND': 284.09, 'void': 18.26}
+L3 radio UART projected onto L4 (mm) {'GND': 1619.39, 'void': 19.28}
+L6 radio UART projected onto L5 (mm) {'3V3_DIG': 39.46, '3V3_THR': 5.69, '3V3_ZW': 9.6, 'GND': 11.2, 'void': 6.67}
+L3 parallel 3V3_DIG ZW_CTS_N overlap 42.3 mm, gap 0.450 mm
+L3 parallel 3V3_THR ZW_TX overlap 45.5 mm, gap 0.450 mm
+L3 parallel ZB_RTS_N THR_RESET_REQ_N overlap 39.0 mm, gap 0.450 mm
+L3 parallel ZW_CTS_N ZB_RESET_REQ_N overlap 45.0 mm, gap 0.450 mm
+L3 parallel ZW_CTS_N ZW_RX overlap 36.4 mm, gap 0.450 mm
+U14 nominal mask web, row 0.0800 mm, corner 0.0568 mm
+Radio trunk trace lengths by layer, mm (sum includes branches)
+THR_CTS_N  L1  15.19 L3   0.00 L6  21.38 vias 2
+THR_RTS_N  L1   5.15 L3   8.89 L6   0.00 vias 2
+THR_RX     L1   9.46 L3  20.75 L6   0.00 vias 2
+THR_TX     L1   5.10 L3   6.07 L6   0.00 vias 2
+ZB_CTS_N   L1 171.37 L3 151.95 L6   0.00 vias 4
+ZB_RTS_N   L1   6.72 L3 325.39 L6   0.00 vias 2
+ZB_RX      L1  26.78 L3 283.69 L6  10.60 vias 8
+ZB_TX      L1   5.85 L3 323.01 L6   0.00 vias 2
+ZW_CTS_N   L1   6.70 L3 137.13 L6  18.30 vias 6
+ZW_RTS_N   L1  26.44 L3 125.15 L6   0.00 vias 4
+ZW_RX      L1   6.40 L3 144.23 L6   8.34 vias 6
+ZW_TX      L1  17.19 L3 112.43 L6  14.00 vias 3
+ZW_CTS_N (73.8, 31.9) nearest GND 4.87 mm
+ZB_CTS_N (51.7, 34.3) nearest GND 3.19 mm
+ZB_RX (50.0, 34.4) nearest GND 3.44 mm
+PASS U3-U6: 12 leads plus exposed GND pad 13, nominal 1.651 x 2.845 mm
