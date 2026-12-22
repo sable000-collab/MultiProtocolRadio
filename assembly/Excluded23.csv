@@ -1,0 +1,51 @@
+Designator,Status,Value,Specification
+TP1,PCB,VIN,PCB only
+TP2,PCB,PROT,PCB only
+TP3,PCB,GND,PCB only
+TP4,PCB,VIN,PCB only
+TP5,PCB,4V,PCB only
+TP6,PCB,GND,PCB only
+TP7,PCB,PAD,PCB only
+TP8,PCB,PAD,PCB only
+TP9,PCB,PAD,PCB only
+TP10,PCB,PAD,PCB only
+TP11,PCB,PAD,PCB only
+TP12,PCB,PAD,PCB only
+TP13,PCB,PAD,PCB only
+TP14,PCB,PAD,PCB only
+TP15,PCB,PAD,PCB only
+TP16,PCB,PAD,PCB only
+TP17,PCB,PAD,PCB only
+TP18,PCB,PAD,PCB only
+TP19,PCB,PAD,PCB pad
+TP20,PCB,PAD,PCB pad
+TP21,PCB,PAD,PCB pad
+TP22,PCB,PAD,PCB pad
+TP23,PCB,PAD,PCB pad
+TP24,PCB,PAD,PCB pad
+TP25,PCB,PAD,PCB pad
+TP26,PCB,PAD,PCB pad
+D6,DNP,DNP,THT 3 mm high efficiency
+D7,DNP,DNP,THT 3 mm high efficiency
+D8,DNP,DNP,THT 3 mm high efficiency
+D9,DNP,DNP,THT 3 mm high efficiency
+D10,DNP,DNP,THT 3 mm high efficiency
+D11,DNP,DNP,THT 3 mm high efficiency
+D12,DNP,DNP,THT 3 mm high efficiency
+D13,DNP,DNP,THT 3 mm high efficiency
+D14,DNP,DNP,THT 3 mm high efficiency
+TP27,PCB,PAD,PCB pad
+TP28,PCB,PAD,PCB pad
+TP29,PCB,PAD,PCB pad
+TP30,PCB,PAD,PCB pad
+TP31,PCB,PAD,PCB pad
+TP32,PCB,PAD,PCB pad
+TP33,PCB,PAD,PCB pad
+TP34,PCB,PAD,PCB pad
+TP35,PCB,PAD,PCB pad
+R82,DNP,0,Assembly option
+R83,DNP,0,Assembly option
+R91,DNP,0,Assembly option
+R92,DNP,0,Assembly option
+C63,DNP,DNP,"RF shunt option C0G, tune by VNA"
+C64,DNP,DNP,"RF shunt option C0G, tune by VNA"

@@ -1,0 +1,6 @@
+Designator,Manufacturer,Candidate MPN,Footprint
+J1,CUI Devices,PJ-102AH,SABLE:BarrelJack_CUI_PJ-102AH_Edge
+J3,3M,N2510-6002-RB,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+J7,Samtec,TSW-106-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J8,Samtec,TSW-106-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J9,Samtec,TSW-106-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical

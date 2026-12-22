@@ -2,6 +2,8 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**A03 · Step 23 · [Assembly review](assembly/README.md).** [SMT BOM](assembly/BOM23-review.csv) · [Placement file](assembly/CPL23-review.csv) · [Candidate parts](assembly/Candidates23.csv). Use the filtered stencil workflow to omit DNP options.
+
 **A03 · Step 22 · Fabrication review.** [Gerber measurements and U23 revision](docs/design/Step22.md) · [Open CAM questions](docs/design/CAM22.md). Fabrication is on hold.
 
 Powered UART3 expansion. [Circuit and tests](docs/design/Step21.md) · [Pinout](project/J3.csv) · [Electrical check](checks/J3-22.txt)
@@ -58,6 +60,8 @@ python3 tools/usb_pair.py
 kicad-cli pcb drc --refill-zones --schematic-parity project/SABLE-A03-09.kicad_pcb -o build/Parity.txt
 kicad-cli pcb export gerbers -l F.Mask,F.Paste,F.Cu --no-protel-ext -o build/g22 project/SABLE-A03-09.kicad_pcb
 python3 tools/dfm22.py build/g22
+/usr/bin/python3 tools/assembly23.py
+python3 tools/dfm22.py build/assembly23
 ~~~
 
 Compare the results against the [Step 22 board](checks/Parity22.txt). The placement checker covers only the references in Placement21.csv. The impedance models require NumPy and SciPy.
