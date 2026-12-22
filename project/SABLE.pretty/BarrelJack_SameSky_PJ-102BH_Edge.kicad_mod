@@ -1,9 +1,9 @@
-(footprint "BarrelJack_CUI_PJ-102AH_Edge"
+(footprint "BarrelJack_SameSky_PJ-102BH_Edge"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Thin-pin DC Barrel Jack, https://cdn-shop.adafruit.com/datasheets/21mmdcjackDatasheet.pdf")
+	(descr "Same Sky PJ-102BH, 5.5 x 2.5 mm, https://www.sameskydevices.com/product/resource/pj-102bh.pdf")
 	(tags "Power Jack")
 	(property "Reference" "REF**"
 		(at 5.75 8.45 90)
@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "BarrelJack_CUI_PJ-102AH_Horizontal"
+	(property "Value" "PJ-102BH"
 		(at -5.5 6.2 90)
 		(layer "F.Fab")
 		(uuid "865d12bf-9bdc-492d-99b3-743431766612")
@@ -351,15 +351,4 @@
 		(uuid "0e44316c-8911-42cb-bc20-ea130827a431")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-102AH_Horizontal.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

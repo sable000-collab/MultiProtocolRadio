@@ -99,7 +99,7 @@ R102,174.15,37,90,Resistor_SMD:R_0805_2012Metric
 R100,180.0,39.95,-90,Resistor_SMD:R_0805_2012Metric
 R101,181.95,39.95,-90,Resistor_SMD:R_0805_2012Metric
 J9,175,61.955,0,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
-J1,359.0,16.5,90.0,SABLE:BarrelJack_CUI_PJ-102AH_Edge
+J1,359.0,16.5,90.0,SABLE:BarrelJack_SameSky_PJ-102BH_Edge
 F1,352.0,16.5,180.0,Fuse:Fuse_1206_3216Metric
 D1,348.9,10.8,-90.0,Diode_SMD:D_SMB
 C1,344.2,8.85,-90.0,Capacitor_SMD:C_1210_3225Metric

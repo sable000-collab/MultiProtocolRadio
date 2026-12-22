@@ -1,7 +1,7 @@
 MPN,References,Count,Component screen and remaining checks,Evidence URL
 N2510-6002-RB,J3,1,"Keyed 2x5 2.54 mm. Check notch, stripe, ribbon exit and pin 1 power on actual cable.",https://www.digikey.com/en/products/detail/3m/N2510-6002-RB/MHC10K-ND/755176
 LT3045IMSE#PBF,U3 U4 U5 U6,4,"500 mA MSE-12 plus ground EP. Check SET, OUTS, ILIM, headroom and mounted output impedance.",https://www.analog.com/media/en/technical-documentation/data-sheets/lt3045.pdf
-PJ-102AH,J1,1,Right-angle center positive. Confirm 5.5/2.1 plug fit and pins 1/2 continuity under insertion.,https://www.sameskydevices.com/product/resource/pj-102ah.pdf
+PJ-102BH,J1,1,Right-angle center positive. Confirm 5.5/2.5 plug fit and pins 1/2 continuity under insertion.,https://www.sameskydevices.com/product/resource/pj-102bh.pdf
 XAL6030-102MEC,L1,1,1 uH 20% input filter. Check DCR and damping at hot bias.,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal60xx/xal6030-102/
 XAL6030-332MEC,L2,1,"3.3 uH 20% buck. Check hot loss and saturation during faults, including startup.",https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal60xx/xal6030-332/
 USB4105-GF-A,J2,1,"USB 2.0 Type C 16 contacts. Verify shell tabs, edge and body datum before placement.",https://www.digikey.com/en/products/detail/gct-emea-ltd/USB4105-GF-A/11198441

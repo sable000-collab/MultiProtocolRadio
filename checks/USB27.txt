@@ -1,0 +1,20 @@
+PASS J2 VBUS sense only, CC, data, unused channels, supply and guard tap
+PASS J1 in board axes, 3 x 1.60 mm, pin 2 (+6,0), pin 3 (+3,+4.7) mm
+VBUS divider, +/-1% resistors, +/-5 uA U12 input sensitivity
+Driven 0.00 V -> -0.076..0.076 V
+Driven 4.40 V -> 2.908..3.097 V
+Driven 4.75 V -> 3.145..3.337 V
+Driven 5.00 V -> 3.315..3.509 V
+Driven 5.25 V -> 3.484..3.681 V
+Driven 5.50 V -> 3.654..3.852 V
+Unplugged, 5 uA through R40 only: 0.240 V max from U12 alone
+5 V nominal divider 71.84 uA excluding CC and leakage
+10 nF option, nominal time constants in us: driven 150.8, open 475.0
+U13 absolute D limit for positive local VCC = VCC + 0.3 V
+VCC 3.30 V -> 3.60 V absolute, headroom vs example 3.3 V host high 0.30 V
+VCC 3.06 V -> 3.36 V absolute, headroom vs example 3.3 V host high 0.06 V
+VCC 2.70 V -> 3.00 V absolute, headroom vs example 3.3 V host high -0.30 V
+VCC 2.00 V -> 2.30 V absolute, headroom vs example 3.3 V host high -1.00 V
+VCC 1.00 V -> 1.30 V absolute, headroom vs example 3.3 V host high -2.00 V
+No transient, analog isolation or physical fit certification
+PASS J1 PJ-102BH in assembly list and native PCB

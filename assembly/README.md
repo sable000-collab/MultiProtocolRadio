@@ -1,5 +1,7 @@
 # Step 23 · Base assembly review
 
+Step 27 selects **Same Sky PJ-102BH** at J1 for a 5.5 × 2.5 mm center-positive 12 V adapter. Fit J1 after reflow. [Selection and checks](../docs/design/Step27.md).
+
 Step 25 updates the SET capacitor candidate and R8 evidence. See the [component register](Review25.csv) and [limits](../docs/design/Step25.md).
 
 **Review only. No fabrication or order release.** The [Step 22 mask and stencil questions](../docs/design/CAM22.md) remain open. The board and schematic are unchanged. All counts are for one 372 × 74 mm board, before attrition or minimum order quantities.
