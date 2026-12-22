@@ -1,0 +1,6 @@
+Board outline including stroke (mm) 372.05 74.05
+FIT 217 SMT 212 separate THT 5 excluded {'PCB': 35, 'DNP': 15}
+Paste bounds center minus anchor (mm, +Y up), inspect without auto-shift: [('J2', 1.14, 0.0), ('J4', 0.0, -0.475), ('U15', 0.4, 0.0), ('J5', 0.0, -0.475), ('U19', 0.4, 0.0), ('J6', 0.0, -0.475)]
+DNP paste removed ['C63', 'C64', 'R82', 'R83', 'R91', 'R92'] raw 850 base 838 unique 834
+Front copper and mask plot commands unchanged
+Candidate MPN count 65 SMT groups 62

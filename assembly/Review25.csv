@@ -9,7 +9,7 @@ U.FL-R-SMT-1(10),J4 J5 J6,3,"50 ohm board receptacle. Check plug clearance, cabl
 046601.5NRHF,F1,1,1.5 A 63 V 1206 fuse. Compare clearing curve with adapter foldback and TVS energy.,https://www.digikey.com/en/products/detail/littelfuse-inc/046601-5NRHF/3306954
 "74LVC1G07GW,125",U8 U9 U10 U11 U17 U18 U21 U22 U25 U26,10,Open drain SOT353. Preserve Ioff and high input tolerance across power domains.,https://www.nexperia.com/product/74LVC1G07GW
 EEHZC1V101P,C4,1,"100 uF 35 V F case 8 x 10.2 mm hybrid. Confirm polarity, ESR and ripple heating.",https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/conductive-polymer-hybrid-aluminum-electrolytic/series/80/model/121630
-ERJ-8RQFR22V,R5,1,220 mOhm 1% 250 mW 1206. Pulse capability unqualified. See Step25.,https://industrial.panasonic.com/ww/products/pt/current-sensing-chip-resistors/models/ERJ8RQFR22V
+ERJ-8RQFR22V,R5,1,220 mOhm 1% 250 mW 1206. Recovery pulse unqualified. See Step30.,https://industrial.panasonic.com/ww/products/pt/current-sensing-chip-resistors/models/ERJ8RQFR22V
 SMBJ24CA,D1,1,Bidirectional 24 V standoff SMB. Check clamp at actual pulse and coordinate with F1.,https://www.st.com/en/protections-and-emi-filters/smbj24ca.html
 TSW-106-07-G-S,J7 J8 J9,3,1x6 2.54 mm. Check post diagonal vs plated hole and lead access.,https://www.digikey.com/en/products/detail/samtec-inc/TSW-106-07-G-S/1101321
 CP2108-B03-GM,U14,1,"B03 QFN64 plus EP65. Verify mask dams, self-powered configuration and GPIO defaults.",https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf

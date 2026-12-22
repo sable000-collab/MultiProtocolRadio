@@ -1,0 +1,6 @@
+U3 3V3_THR OUTS to C14.1 2.507 mm, R11.2 via C13.2 to C14.2 5.435 mm
+U4 3V3_ZW OUTS to C17.1 2.507 mm, R13.2 via C16.2 to C17.2 5.435 mm
+U5 3V3_ZB OUTS to C20.1 2.507 mm, R15.2 via C19.2 to C20.2 5.435 mm
+U6 3V3_DIG OUTS to C23.1 2.507 mm, R17.2 via C22.2 to C23.2 5.435 mm
+4 local negative sense legs clear of sampled top pour. 8 COUT return vias bonded to GND2/GND4.
+R5.2 to C4.1 5.739 mm x 0.80 mm on F.Cu

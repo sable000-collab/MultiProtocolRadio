@@ -2,6 +2,8 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**Step 30 · [Revised LT3045 returns and R5 review](docs/design/Step30.md)** · [Geometry](checks/Kelvin30.txt) · [R5 stresses](checks/Damper30.txt). Earlier copper previews are historical.
+
 **Step 29 · [Input dips and distributed 4 V loop](docs/design/Step29.md)** · [Results](checks/Power29.txt) · [Bench log](docs/design/Dips29.csv). Retain C4 and C10/C11. Hardware measurements pending.
 
 **Step 28 · [Capacitor selection and power review](docs/design/Step28.md)** · [Bias estimates](assembly/Bias28.csv). C14, C17, C20 and C23 use a dedicated TDK part. Keep the two 22 µF groups separate.
@@ -82,7 +84,7 @@ Compare the results against the [Step 22 board](checks/Parity22.txt). The placem
 
 ## Next step
 
-Check LT3045 Kelvin routing and the R5 pulse rating, then close the remaining layout and assembly reviews. Capture USB power-loss behavior on the first sample. Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
+Review U14 mask webs and U23 paste coverage. Verify R5 recovery pulses on the first sample. Capture USB power-loss behavior on the first sample. Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
 
 ## Project language
 
