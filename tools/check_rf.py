@@ -49,8 +49,14 @@ for i,design in enumerate(['ZB','THR','ZW']):
  same(h+'7',j+'.2','U14.25')
  reset=['U11.4','U9.4','U10.4'][i]
  exact(m+('31' if i<2 else '1'),reset,['U17.4','U21.4','U25.4'][i],['TP25.1','TP23.1','TP24.1'][i],f'J{7+i}.5')
- same(['U14.38','U14.32','U14.28'][i],['U17.2','U21.2','U25.2'][i])
- same(['U14.37','U14.31','U14.27'][i],['U18.2','U22.2','U26.2'][i])
+ for offset,gate in enumerate(('U27','U28')):
+  raw = f"U14.{[38,32,28][i]-offset}"
+  request = f"U{17+4*i+offset}.2"
+  bias = 57+2*i+offset
+  exact(raw, f"R{bias}.2", gate+'.'+str([5,9,12][i]))
+  exact(request, f"R{bias+49}.2", gate+'.'+str([6,8,11][i]))
+  for r in [bias, bias+49]:
+   assert pin[f'R{r}.1']=='3V3_DIG' and parts[f'R{r}'].findtext('value')=='10k'
  same(m+('22' if i<2 else '10'),['U18.4','U22.4','U26.4'][i])
  header = f'J{7+i}'
  assert parts[header].findtext('footprint') == 'Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical'
@@ -78,3 +84,19 @@ for i,design in enumerate(['ZB','THR','ZW']):
  print(ref,design,len(labels),'pins PASS, nominal bounding-box gap mm',round(gap,3),j,'pads 1,2,2 PASS')
 exact('D5.1','R39.1','J2.A4','J2.A9','J2.B4','J2.B9')
 print('PASS connections, BOM, DNP, RF / reset / UART / SWD and footprint pad inventory. No physical or RF measurements.')
+
+exact('U14.19','R104.1','U27.2')
+exact('U12.4','TP26.1','R41.1','U14.61','U13.1','U27.1')
+exact('U27.3','R105.1',*[f'{u}.{p}' for u in ('U27','U28') for p in (4,10,13)])
+exact('D5.1','R39.1','J2.A4','J2.A9','J2.B4','J2.B9')
+exact('R39.2','R40.1','U12.2')
+exact('U28.3')
+same('U28.1','U28.2','U14.59')
+for r in ('R41','R104','R105'):
+ assert pin[r+'.2']=='GND' and parts[r].findtext('value')=='10k'
+for u in ('U27','U28'):
+ assert parts[u].findtext('value')=='SN74LVC126APWR'
+ assert pin[u+'.7']=='GND' and pin[u+'.14']=='3V3_DIG'
+for i in range(3):
+ exact(f'R{44+i*3}.2',f'TP{29+i*3}.1')
+print('PASS VBUS detection, U14.19, enable bias, six independent gates, DTR test pads')

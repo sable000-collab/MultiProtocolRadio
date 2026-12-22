@@ -2,3 +2,7 @@
 (rule "ZGM230S corner copper"
  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U23') && B.memberOfFootprint('U23')")
  (constraint clearance (min 0.13mm)))
+
+(rule "CP2108 prescribed corner lands"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U14') && B.memberOfFootprint('U14')")
+ (constraint clearance (min 0.175mm)))
