@@ -1,5 +1,7 @@
 # Step 12 · Local power and radio interfaces
 
+> Historical layout. [Step 13](Step13.md) replaces TP36–TP51 with populated recovery headers J7–J9.
+
 Open SABLE-A03-09.kicad_pro in KiCad 10. The stem tracks the schematic revision. The [layout preview](../SABLE-A03-RF12.png) shows separate enlarged views with L3 in blue. Placement12.csv uses a lower-left origin and is for review only.
 
 | Network | LDO | Radio | TXU0204 | Reset / BOOT | SWD | Input / output / GND |

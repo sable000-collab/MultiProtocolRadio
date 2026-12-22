@@ -1,5 +1,7 @@
 # Step 08 · Zigbee and Thread
 
+> Historical layout. [Step 13](Step13.md) replaces TP36–TP51 with populated recovery headers J7–J9.
+
 | Circuit | Zigbee, UART0 | Thread, UART1 |
 |---|---|---|
 | Module, RF, position | U15, J4, right | U19, J5, left |

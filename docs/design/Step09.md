@@ -1,5 +1,7 @@
 # Step 09 · Z-Wave 800 US LR
 
+> Historical layout. [Step 13](Step13.md) replaces TP36–TP51 with populated recovery headers J7–J9.
+
 U23 is a ZGM230SB27HGN3 with EFR32ZG23, Secure Vault High, +14 dBm class, internal 50 Ω matching and an RF crystal. The controller image runs on U23 and Z-Wave JS UI runs on the Pi 4.
 
 U4 supplies 3V3_ZW. Place C57/C58 at VREGVDD and C59/C60 at IOVDD. Verify ≥10 µF effective per input after bias, tolerance and temperature using the specific 22 µF MLCC curves. Leave DECOUPLE 18 and VDCDC 24 open. Ground all eight ground pads including 45–48 and RF neighbors 2 and 4.

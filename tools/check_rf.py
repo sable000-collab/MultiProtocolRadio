@@ -48,11 +48,18 @@ for i,design in enumerate(['ZB','THR','ZW']):
  assert pin[h+'14']=='3V3_'+design and pin[h+'1']==pin[h+'8']=='3V3_DIG'
  same(h+'7',j+'.2','U14.25')
  reset=['U11.4','U9.4','U10.4'][i]
- exact(m+('31' if i<2 else '1'),reset,['U17.4','U21.4','U25.4'][i],['TP25.1','TP23.1','TP24.1'][i],['TP40.1','TP45.1','TP50.1'][i])
+ exact(m+('31' if i<2 else '1'),reset,['U17.4','U21.4','U25.4'][i],['TP25.1','TP23.1','TP24.1'][i],f'J{7+i}.5')
  same(['U14.38','U14.32','U14.28'][i],['U17.2','U21.2','U25.2'][i])
  same(['U14.37','U14.31','U14.27'][i],['U18.2','U22.2','U26.2'][i])
  same(m+('22' if i<2 else '10'),['U18.4','U22.4','U26.4'][i])
- for t in range(2):same(m+str((8 if i<2 else 13)+t),'TP'+str([38,43,48][i]+t)+'.1')
+ header = f'J{7+i}'
+ assert parts[header].findtext('footprint') == 'Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical'
+ assert pin[header+'.1']=='3V3_'+design and pin[header+'.2']=='GND'
+ for index,terminal in enumerate((3,4,6)):
+  node=m+str((8 if i<2 else 13)+index)
+  exact(node, header+'.'+str(terminal))
+  assert pin[node].endswith('/'+('SWCLK','SWDIO','SWO')[index])
+ print(header,design,'VTref GND SWCLK SWDIO RESETn SWO PASS')
  for a,b in zip(['2','3'],[0,2]):serial('U14.'+str([57,49,16][i]-b),'R'+str(42+3*i+b//2),h+a)
  for a,b in zip(['4','5'],[1,3]):serial(h+a,'R'+str([84,93,98][i]+(b-1)//2),'U14.'+str([57,49,16][i]-b))
  if i<2:

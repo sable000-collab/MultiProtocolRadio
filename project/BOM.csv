@@ -193,6 +193,7 @@ C46,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 C47,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 C48,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 J4,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+J7,SWD_ZB,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Vertical male 1x6 2.54 mm pitch 0.64 mm square pins THT for individual female jumper leads,FIT
 R80,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
 R81,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
 R82,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
@@ -202,11 +203,6 @@ R85,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
 R86,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R87,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R88,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
-TP36,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP37,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP38,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP39,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP40,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
 U15,MGM240PB32VNN3,SABLE:MGM240P_RF_R14,Silicon Labs RF pin Fig. 8.3 Rev 1.4,FIT
 U16,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
 U17,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
@@ -218,6 +214,7 @@ C52,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 C53,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 C54,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 J5,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+J8,SWD_THR,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Vertical male 1x6 2.54 mm pitch 0.64 mm square pins THT for individual female jumper leads,FIT
 R89,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
 R90,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
 R91,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
@@ -227,11 +224,6 @@ R94,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
 R95,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R96,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R97,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
-TP41,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP42,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP43,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP44,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP45,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
 U19,MGM240PB32VNN3,SABLE:MGM240P_RF_R14,Silicon Labs RF pin Fig. 8.3 Rev 1.4,FIT
 U20,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
 U21,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
@@ -247,18 +239,13 @@ C62,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
 C63,DNP,Capacitor_SMD:C_0402_1005Metric,"RF shunt option C0G, tune by VNA",DNP
 C64,DNP,Capacitor_SMD:C_0402_1005Metric,"RF shunt option C0G, tune by VNA",DNP
 J6,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+J9,SWD_ZW,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Vertical male 1x6 2.54 mm pitch 0.64 mm square pins THT for individual female jumper leads,FIT
 R98,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
 R99,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
 R100,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R101,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R102,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R103,0,Resistor_SMD:R_0402_1005Metric,RF through link 0402 zero ohm,FIT
-TP46,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP47,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP48,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP49,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP50,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
-TP51,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
 U23,ZGM230SB27HGN3,SABLE:ZGM230S_SiP48_6.5mm,"Silicon Labs SiP 48, verify DFM",FIT
 U24,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
 U25,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
