@@ -23,7 +23,7 @@ Directions are relative to the bridge. TX drives RX and RTS drives CTS. The _N s
 
 Use a vertical keyed 3M N2510-6002-RB with a 3M 3473-6600 socket on ten-conductor 1.27 mm ribbon. Header pitch is 2.54 mm. The fixture cable and socket are outside the PCB BOM.
 
-Viewed into the board header from above with the notch on the left, pin 1 is upper left. The mating socket view is mirrored. Align the red stripe with pin 1 and check continuity. Keying cannot prevent a reversed crimp.
+Viewed into the board header from above with the notch toward the antenna edge, pin 1 is upper right. The odd row runs right to left along the notch. The mating socket view is mirrored. Align the red stripe with pin 1 and check continuity. Keying cannot prevent a reversed crimp.
 
 | Odd pins by notch | Even pins |
 |---|---|
