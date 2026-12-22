@@ -1,0 +1,11 @@
+Schematic matches BOM values and footprints: 267
+Connections match schematic: 272 nets, 904 pin entries
+64 MPNs, 217 fitted, 212 SMT, 5 THT, 50 excluded
+Yageo nominal, case and rating checks: 37 MPNs
+Offline consistency only. Sources, leakage, curves, transient ratings and orderability need engineering review.
+UV rise 9.7626 to 10.5722 V
+UV fall 8.9722 to 9.7103 V
+OV rise 14.2242 to 15.4857 V
+OV fall 13.1897 to 14.2229 V
+Corner -1 U2 at 25 C 3.9537 V, SET 3.2308 V, 5 V divider 3.3906 V
+Corner +1 U2 at 25 C 4.0465 V, SET 3.3694 V, 5 V divider 3.4339 V

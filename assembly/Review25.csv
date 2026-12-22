@@ -1,0 +1,65 @@
+MPN,References,Count,Component screen and remaining checks,Evidence URL
+N2510-6002-RB,J3,1,"Keyed 2x5 2.54 mm. Check notch, stripe, ribbon exit and pin 1 power on actual cable.",https://www.digikey.com/en/products/detail/3m/N2510-6002-RB/MHC10K-ND/755176
+LT3045IMSE#PBF,U3 U4 U5 U6,4,"500 mA MSE-12 plus ground EP. Check SET, OUTS, ILIM, headroom and mounted output impedance.",https://www.analog.com/media/en/technical-documentation/data-sheets/lt3045.pdf
+PJ-102AH,J1,1,Right-angle center positive. Confirm 5.5/2.1 plug fit and pins 1/2 continuity under insertion.,https://www.sameskydevices.com/product/resource/pj-102ah.pdf
+XAL6030-102MEC,L1,1,1 uH 20% input filter. Check DCR and damping at hot bias.,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal60xx/xal6030-102/
+XAL6030-332MEC,L2,1,"3.3 uH 20% buck. Check hot loss and saturation during faults, including startup.",https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal60xx/xal6030-332/
+USB4105-GF-A,J2,1,"USB 2.0 Type C 16 contacts. Verify shell tabs, edge and body datum before placement.",https://www.digikey.com/en/products/detail/gct-emea-ltd/USB4105-GF-A/11198441
+U.FL-R-SMT-1(10),J4 J5 J6,3,"50 ohm board receptacle. Check plug clearance, cable retention and mating center.",https://www.newark.com/hirose-hrs/u-fl-r-smt-1-10/rf-conn-u-fl-jack-50-ohm-pcb/dp/49AM7646
+046601.5NRHF,F1,1,1.5 A 63 V 1206 fuse. Compare clearing curve with adapter foldback and TVS energy.,https://www.digikey.com/en/products/detail/littelfuse-inc/046601-5NRHF/3306954
+"74LVC1G07GW,125",U8 U9 U10 U11 U17 U18 U21 U22 U25 U26,10,Open drain SOT353. Preserve Ioff and high input tolerance across power domains.,https://www.nexperia.com/product/74LVC1G07GW
+EEHZC1V101P,C4,1,"100 uF 35 V F case 8 x 10.2 mm hybrid. Confirm polarity, ESR and ripple heating.",https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/conductive-polymer-hybrid-aluminum-electrolytic/series/80/model/121630
+ERJ-8RQFR22V,R5,1,220 mOhm 1% 250 mW 1206. Pulse capability unqualified. See Step25.,https://industrial.panasonic.com/ww/products/pt/current-sensing-chip-resistors/models/ERJ8RQFR22V
+SMBJ24CA,D1,1,Bidirectional 24 V standoff SMB. Check clamp at actual pulse and coordinate with F1.,https://www.st.com/en/protections-and-emi-filters/smbj24ca.html
+TSW-106-07-G-S,J7 J8 J9,3,1x6 2.54 mm. Check post diagonal vs plated hole and lead access.,https://www.digikey.com/en/products/detail/samtec-inc/TSW-106-07-G-S/1101321
+CP2108-B03-GM,U14,1,"B03 QFN64 plus EP65. Verify mask dams, self-powered configuration and GPIO defaults.",https://www.silabs.com/documents/public/data-sheets/cp2108-datasheet.pdf
+MGM240PB32VNN3,U15 U19,2,"RF pin cut tape. Match 36 lands, antenna output, firmware pin map and orientation.",https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf
+ZGM230SB27HGN3,U23,1,"US application. Confirm tray, orientation, stencil, reference network and regional firmware.",https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf
+SN74LVC126APWR,U27 U28,2,14 TSSOP active-high OE. Verify guard default during USB removal and suspend.,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC126APWR/377422
+SN74LVC1G17DBVR,U12,1,"DBV Schmitt, preserve Ioff. Check divider margins during supply transitions.",https://www.ti.com/product/SN74LVC1G17
+TPD2E2U06DCKR,D3 D4 D5,3,DCK SC70-3 ground pin 3. Verify ESD returns and D5 unused channel.,https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf
+TPS2553DBVR-1,U29,1,DBV active high latch-off -1. Keep R112 at 210 kOhm. Check inrush.,https://www.ti.com/lit/ds/symlink/tps2553.pdf
+TPS26600PWPR,U1,1,PWP16 EP17 RTN. MODE to RTN auto-retry. Maintain isolation from pin 9 GND.,https://www.ti.com/lit/ds/symlink/tps2660.pdf
+TPS386000RGPR,U7,1,"Open drain RGP20. Preserve wired reset, CT pull-ups, SENSE4H ground and divider accuracy.",https://www.ti.com/lit/ds/symlink/tps386000.pdf
+TPS62933FDRLR,U2,1,"F forced continuous, SOT583 SS pin 7. RT grounded, 1.2 MHz typical. Verify loaded loop.",https://www.ti.com/lit/ds/symlink/tps62933f.pdf
+TS3USB30EDGSR,U13,1,"DGS 10 pin. D2 pins 3/7, common 4/6. Preserve Ioff and OE low.",https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf
+TXU0204PWR,U16 U20 U24,3,"PW14 A1/A2 to B1Y/B2Y, B3/B4 to A3Y/A4Y. Check OE during unequal ramps.",https://www.ti.com/lit/ds/symlink/txu0204.pdf
+SS16-E3/61T,D2,1,60 V 1 A SMA Schottky. Cathode to protected output. Check negative transient current.,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SS16-E3-61T/1091540
+TNPW080540K0BEEA,R8,1,"40.0 kOhm 0.1% 0805. Exact code in Vishay notice p396. Confirm supply, no 40.2k swap.",https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8894/PIN-DBR-00005-2026-REV-0.pdf#page=396
+CC0603JRNPO9BN102,C24 C25 C26 C27,4,1 nF 5% C0G 50 V. Supervisor sense filter.,https://www.digikey.com/en/products/detail/yageo/CC0603JRNPO9BN102/2833729
+CC0603KRX7R6BB225,C35,1,2.2 uF 10 V X7R. Check effective bridge bypass.,https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R6BB225/5195699
+CC0603KRX7R7BB104,C9 C28 C29 C30 C31 C32 C33 C34 C36 C38 C40 C42 C43 C44 C46 C47 C48 C49 C50 C52 C53 C54 C55 C56 C58 C60 C61 C62 C65 C66 C67 C68,32,100 nF 16 V X7R. Includes bootstrap C9 and local bypass. Check bias.,https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R7BB104/302822
+CC0603KRX7R8BB105,C37 C39 C41,3,1 uF 25 V X7R. Check effective local bridge bypass.,https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R8BB105/5195210
+CC0603KRX7R9BB104,C7,1,100 nF 50 V X7R. High frequency buck input bypass.,https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R9BB104/2103082
+CC0805KRX7R7BB104,C2,1,"100 nF 16 V X7R. dVdT timing, check ramp tolerance.",https://www.digikey.com/es/products/detail/yageo/CC0805KRX7R7BB104/302876
+CC0805KRX7R7BB473,C8,1,47 nF 16 V X7R. Soft start tolerance.,https://www.digikey.com/en/products/detail/yageo/CC0805KRX7R7BB473/8025401
+CC0805KKX7R7BB474,C13 C16 C19 C22,4,470 nF 16 V X7R 10%. Revised code. Verify SET leakage and cleaning.,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
+CC1206KKX7R7BB106,C12 C15 C18 C21,4,10 uF 16 V X7R. Require 4.7 uF effective at 4 V per input.,https://www.digikey.com/en/products/detail/yageo/CC1206KKX7R7BB106/5195362
+CC1206KKX7R9BB105,C3,1,1 uF 50 V X7R. Check filter capacitance at 12 to 15 V.,https://www.digikey.com/en/products/detail/yageo/CC1206KKX7R9BB105/5195369
+CC1210KKX7R7BB226,C10 C11 C14 C17 C20 C23 C45 C51 C57 C59,10,22 uF 16 V X7R. Three applications with separate acceptance criteria in Step25.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R7BB226/5195930
+CC1210KKX7R9BB106,C5 C6,2,10 uF 50 V X7R exceeds 35 V minimum. Check combined capacitance at 12 to 15 V.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R9BB106/5195441
+CC1210KKX7R9BB225,C1,1,2.2 uF 50 V X7R. Target 1 uF effective at 12 V.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R9BB225/7164419
+RC0402JR-070RL,R103,1,0402 jumper fitted in RF series path. VNA verification required.,https://www.yageogroup.com/component-documentation/download/specsheet/RC0402JR-070RL
+RC0603FR-0733RL,R84 R85 R93 R94 R98 R99,6,33 ohm 1% 100 mW. Verify edge damping at drivers.,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0733RL/727158
+RC0603JR-070RL,R80 R81 R89 R90,4,0603 fitted zero ohm links. Keep DNP counterparts open.,https://www.digikey.com/en/products/detail/yageo/RC0603JR-070RL/729622
+RC0805FR-07100KL,R26 R27 R28 R29 R31 R32,6,100k ohm 1% thick film 125 mW. CT and logic bias.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491
+RC0805FR-0710KL,R30 R41 R57 R58 R59 R60 R61 R62 R86 R87 R88 R95 R96 R97 R100 R101 R102 R104 R105 R106 R107 R108 R109 R110 R111,25,10k ohm 1% thick film 125 mW. Logic and guard pull network.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/730482
+RC0805FR-07110KL,R6,1,110k ohm 1% thick film 125 mW. Buck EN upper.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07110KL/727560
+RC0805FR-0712KL,R4,1,12k ohm 1% thick film 125 mW. eFuse ILIM.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0712KL/727568
+RC0805FR-071KL,R63 R64 R65 R66 R67 R68 R69 R77 R78,9,1k ohm 1% thick film 125 mW. DNP LED current resistors fitted.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/730391
+RC0805FR-0720KL,R7,1,20k ohm 1% thick film 125 mW. Buck EN lower.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0720KL/730667
+RC0805FR-07210KL,R112,1,210k ohm 1% thick film 125 mW. AUX ILIM.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07210KL/727732
+RC0805FR-0722K1L,R39,1,22.1k ohm 1% thick film 125 mW. VBUS upper.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0722K1L/727738
+RC0805FR-0733RL,R42 R43 R44 R45 R46 R47 R48 R49 R50 R70 R72 R73,12,33 ohm 1% thick film 125 mW. Series damping.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0733RL/727862
+RC0805FR-07374RL,R10 R12 R14 R16,4,374 ohm 1% thick film 125 mW. LDO ILIM.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374RL/730839
+RC0805FR-073K48L,R2,1,3.48k ohm 1% thick film 125 mW. Input divider middle.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-073K48L/730769
+RC0805FR-0747K5L,R40,1,47.5k ohm 1% thick film 125 mW. VBUS lower.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747K5L/727975
+RC0805FR-0747KL,R51 R52 R53 R54 R55 R56 R71 R74 R75 R76 R79,11,47k ohm 1% thick film 125 mW. Signal bias.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/730920
+RC0805FR-074K7L,R33,1,4.7k ohm 1% thick film 125 mW. Reset pull.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/311-4.70KCRCT-ND/730876
+RC0805FR-075K1L,R37 R38,2,5.1k ohm 1% thick film 125 mW. CC1 and CC2 independent Rd.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-075K1L/727988
+RC0805FR-077K5L,R3,1,7.5k ohm 1% thick film 125 mW. Input divider lower.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-077K5L/728116
+RC0805FR-0782KL,R1,1,82k ohm 1% thick film 125 mW. Input divider upper.,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0782KL/728165
+RT0805BRD0710KL,R9,1,10k ohm 0.1% 25 ppm/K thin film 125 mW. Buck FB lower.,https://www.digikey.com/en/products/detail/yageo/RT0805BRD0710KL/5139211
+RT0805BRD0713K3L,R18 R20 R22 R24,4,13.3k ohm 0.1% 25 ppm/K thin film 125 mW. Supervisor upper.,https://www.digikey.com/en/products/detail/yageo/RT0805BRD0713K3L/1075593
+RT0805BRD072KL,R19 R21 R23 R25,4,2k ohm 0.1% 25 ppm/K thin film 125 mW. Supervisor lower.,https://www.digikey.com/en/products/detail/yageo/RT0805BRD072KL/1075799
+RT0805BRD0733KL,R11 R13 R15 R17,4,33k ohm 0.1% 25 ppm/K thin film 125 mW. LDO SET.,https://www.digikey.com/en/products/detail/yageo/RT0805BRD0733KL/5139320
