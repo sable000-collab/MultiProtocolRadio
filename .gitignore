@@ -1,0 +1,16 @@
+# KiCad local state, locks and recovery
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+~*.lck
+_autosave-*
+*.bak
+fp-info-cache
+# Generated files
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
