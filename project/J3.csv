@@ -1,0 +1,11 @@
+﻿J3,Signal,Direction at U14,CP2108 pin,Resistor
+1,GND,-,-,-
+2,TX3,OUT,4,R70 series 33
+3,RX3,IN,1,R71 pull-up 47k
+4,RTS3,OUT,6,R72 series 33
+5,CTS3,IN,5,R74 pull-up 47k
+6,DTR3,OUT,10,R73 series 33
+7,DSR3,IN,9,R75 pull-up 47k
+8,DCD3,IN,8,R76 pull-up 47k
+9,RI3,IN,7,R79 pull-up 47k
+10,GND,-,-,-

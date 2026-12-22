@@ -1,0 +1,49 @@
+﻿U23 pad,Function,Assigned role,Net,Other contacts
+1,RESETn,RESET OD,RST_ZW_N,TP24.1 TP50.1 U10.4 U25.4
+2,GND,Ground,GND,Plane
+3,RFIO,RF 50 ohm,/09 - ZWave/RFIO,C63.1 R103.1
+4,GND,Ground,GND,Plane
+5,PB06,NC,unconnected-(U23-PB06-Pad5),
+6,PB05,NC,unconnected-(U23-PB05-Pad6),
+7,PB04,NC,unconnected-(U23-PB04-Pad7),
+8,PB03,NC,unconnected-(U23-PB03-Pad8),
+9,PB02,NC,unconnected-(U23-PB02-Pad9),
+10,PB01,BOOT_N proposed,/09 - ZWave/BOOT_N,R102.2 U26.4
+11,PB00,NC,unconnected-(U23-PB00-Pad11),
+12,PA00,RTS out,/09 - ZWave/M_RTS_N,R101.2 U24.10
+13,PA01,SWCLK,/09 - ZWave/SWCLK,TP48.1
+14,PA02,SWDIO,/09 - ZWave/SWDIO,TP49.1
+15,PA03,SWO,/09 - ZWave/SWO,TP51.1
+16,PA04,NC,unconnected-(U23-PA04-Pad16),
+17,PA05,NC,unconnected-(U23-PA05-Pad17),
+18,DECOUPLE,NC,unconnected-(U23-DECOUPLE-Pad18),
+19,PA06,NC,unconnected-(U23-PA06-Pad19),
+20,PA07,NC,unconnected-(U23-PA07-Pad20),
+21,PA08,TX out,/09 - ZWave/FROM_TX,R100.2 U24.11
+22,PA09,RX in,/09 - ZWave/RADIO_RX,U24.13
+23,PA10,CTS in,/09 - ZWave/M_CTS_N,U24.12
+24,VDCDC,NC,unconnected-(U23-VDCDC-Pad24),
+25,VREGVDD,VREGVDD,3V3_ZW,Plane
+26,IOVDD,IOVDD,3V3_ZW,Plane
+27,GND,Ground,GND,Plane
+28,PD05,NC,unconnected-(U23-PD05-Pad28),
+29,PD04,NC,unconnected-(U23-PD04-Pad29),
+30,PD03,NC,unconnected-(U23-PD03-Pad30),
+31,PD02,NC,unconnected-(U23-PD02-Pad31),
+32,PD01,NC,unconnected-(U23-PD01-Pad32),
+33,PD00,NC,unconnected-(U23-PD00-Pad33),
+34,PC00,NC,unconnected-(U23-PC00-Pad34),
+35,PC01,NC,unconnected-(U23-PC01-Pad35),
+36,PC02,NC,unconnected-(U23-PC02-Pad36),
+37,PC03,NC,unconnected-(U23-PC03-Pad37),
+38,PC04,NC,unconnected-(U23-PC04-Pad38),
+39,PC05,NC,unconnected-(U23-PC05-Pad39),
+40,PC06,NC,unconnected-(U23-PC06-Pad40),
+41,PC07,NC,unconnected-(U23-PC07-Pad41),
+42,PC08,NC,unconnected-(U23-PC08-Pad42),
+43,PC09,NC,unconnected-(U23-PC09-Pad43),
+44,GND,Ground,GND,Plane
+45,GND,Ground,GND,Plane
+46,GND,Ground,GND,Plane
+47,GND,Ground,GND,Plane
+48,GND,Ground,GND,Plane

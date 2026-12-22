@@ -1,0 +1,265 @@
+﻿Ref,Value,KiCad footprint,Specification,Assembly
+C1,2.2u / 50V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
+C2,100n,Capacitor_SMD:C_0805_2012Metric,X7R 16V,FIT
+C3,1u / 50V,Capacitor_SMD:C_1206_3216Metric,X7R,FIT
+D1,SMBJ24CA,Diode_SMD:D_SMB,,FIT
+D2,SS16,Diode_SMD:D_SMA,,FIT
+F1,1.5 A / 63 V,Fuse:Fuse_1206_3216Metric,046601.5NRHF,FIT
+J1,PJ-102AH,Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal,,FIT
+R1,82k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R2,3k48,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R3,7k50,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R4,12k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP1,VIN,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP2,PROT,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP3,GND,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+U1,TPS26600PWPR,Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm_ThermalVias,,FIT
+C4,100u / 35V,Capacitor_SMD:CP_Elec_8x10.5,EEHZC1V101P verify pad dimensions,FIT
+C5,10u / 35V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
+C6,10u / 35V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
+C7,100n / 50V,Capacitor_SMD:C_0603_1608Metric,X7R,FIT
+C8,47n,Capacitor_SMD:C_0805_2012Metric,X7R 16V,FIT
+C9,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C10,22u / 16V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
+C11,22u / 16V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
+L1,1uH,Inductor_SMD:L_Coilcraft_XAL6030-XXX,XAL6030-102MEC,FIT
+L2,3.3uH,Inductor_SMD:L_Coilcraft_XAL6030-XXX,XAL6030-332MEC,FIT
+R5,0R22,Resistor_SMD:R_1206_3216Metric,1% 0.25 W pulse rated,FIT
+R6,110k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R7,20k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R8,40k0,Resistor_SMD:R_0805_2012Metric,0.1%,FIT
+R9,10k0,Resistor_SMD:R_0805_2012Metric,0.1%,FIT
+TP4,VIN,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP5,4V,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP6,GND,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+U2,TPS62933FDRLR,Package_TO_SOT_SMD:SOT-583-8,,FIT
+C12,10u,Capacitor_SMD:C_1206_3216Metric,X7R 16V effective >=4.7uF,FIT
+C13,470n,Capacitor_SMD:C_0805_2012Metric,X7R 16V low leakage,FIT
+C14,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V effective >=10uF ESR <20mOhm ESL <2nH,FIT
+C15,10u,Capacitor_SMD:C_1206_3216Metric,X7R 16V effective >=4.7uF,FIT
+C16,470n,Capacitor_SMD:C_0805_2012Metric,X7R 16V low leakage,FIT
+C17,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V effective >=10uF ESR <20mOhm ESL <2nH,FIT
+C18,10u,Capacitor_SMD:C_1206_3216Metric,X7R 16V effective >=4.7uF,FIT
+C19,470n,Capacitor_SMD:C_0805_2012Metric,X7R 16V low leakage,FIT
+C20,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V effective >=10uF ESR <20mOhm ESL <2nH,FIT
+C21,10u,Capacitor_SMD:C_1206_3216Metric,X7R 16V effective >=4.7uF,FIT
+C22,470n,Capacitor_SMD:C_0805_2012Metric,X7R 16V low leakage,FIT
+C23,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V effective >=10uF ESR <20mOhm ESL <2nH,FIT
+R10,374R,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R11,33k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R12,374R,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R13,33k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R14,374R,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R15,33k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R16,374R,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R17,33k,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+TP7,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP8,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP9,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP10,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP11,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP12,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP13,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP14,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP15,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP16,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP17,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+TP18,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
+U3,LT3045IMSE#PBF,Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm,Verify EP land pattern,FIT
+U4,LT3045IMSE#PBF,Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm,Verify EP land pattern,FIT
+U5,LT3045IMSE#PBF,Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm,Verify EP land pattern,FIT
+U6,LT3045IMSE#PBF,Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm,Verify EP land pattern,FIT
+C24,1n,Capacitor_SMD:C_0603_1608Metric,C0G 5% 16V,FIT
+C25,1n,Capacitor_SMD:C_0603_1608Metric,C0G 5% 16V,FIT
+C26,1n,Capacitor_SMD:C_0603_1608Metric,C0G 5% 16V,FIT
+C27,1n,Capacitor_SMD:C_0603_1608Metric,C0G 5% 16V,FIT
+C28,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C29,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C30,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C31,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C32,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+R18,13k3,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R19,2k00,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R20,13k3,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R21,2k00,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R22,13k3,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R23,2k00,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R24,13k3,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R25,2k00,Resistor_SMD:R_0805_2012Metric,0.1% 25ppm/K,FIT
+R26,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R27,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R28,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R29,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R30,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R31,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R32,100k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R33,4k70,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP19,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP20,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP21,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP22,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP23,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP24,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+TP25,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+U7,TPS386000RGPR,SABLE:RGP20_4x4_EP2.15,TI open drain only,FIT
+U8,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia open drain SOT353,FIT
+U9,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia open drain SOT353,FIT
+U10,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia open drain SOT353,FIT
+U11,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia open drain SOT353,FIT
+C33,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C34,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+D3,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TI SC70-3,FIT
+D4,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TI SC70-3,FIT
+D5,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TI SC70-3,FIT
+J2,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT 16P top mount,FIT
+R37,5k10,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R38,5k10,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R39,22k1,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R40,47k5,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R41,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP26,PAD,TestPoint:TestPoint_Pad_D1.5mm,PCB pad,PCB
+U12,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,TI Ioff required,FIT
+U13,TS3USB30EDGSR,Package_SO:TSSOP-10_3x3mm_P0.5mm,TI Ioff required,FIT
+C35,2u2,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C36,100n,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C37,1u,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C38,100n,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C39,1u,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C40,100n,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C41,1u,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+C42,100n,Capacitor_SMD:C_0603_1608Metric,X7R 10V,FIT
+D6,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D7,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D8,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D9,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D10,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D11,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D12,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D13,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+D14,DNP,LED_THT:LED_D3.0mm,THT 3 mm high efficiency,DNP
+J3,N2510-6002-RB,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical,3M N2510-6002-RB keyed vertical 2x5 2.54mm,FIT
+R42,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R43,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R44,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R45,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R46,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R47,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R48,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R49,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R50,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R51,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R52,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R53,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R54,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R55,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R56,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R57,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R58,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R59,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R60,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R61,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R62,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R63,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R64,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R65,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R66,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R67,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R68,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R69,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R70,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R71,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R72,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R73,33,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R74,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R75,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R76,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R77,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R78,1k0,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R79,47k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP27,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP28,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP29,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP30,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP31,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP32,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP33,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP34,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+TP35,PAD,TestPoint:TestPoint_Pad_D1.0mm,PCB pad,PCB
+U14,CP2108-B03-GM,SABLE:CP2108_QFN64_9x9_EP4.25,Silicon Labs QFN64,FIT
+C43,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C44,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C45,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V,FIT
+C46,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C47,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C48,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+J4,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+R80,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
+R81,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
+R82,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
+R83,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
+R84,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R85,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R86,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R87,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R88,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP36,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP37,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP38,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP39,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP40,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+U15,MGM240PB32VNN3,SABLE:MGM240P_RF_R14,Silicon Labs RF pin Fig. 8.3 Rev 1.4,FIT
+U16,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
+U17,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
+U18,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
+C49,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C50,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C51,22u,Capacitor_SMD:C_1210_3225Metric,X7R 16V,FIT
+C52,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C53,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C54,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+J5,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+R89,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
+R90,0,Resistor_SMD:R_0603_1608Metric,Assembly option,FIT
+R91,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
+R92,0,Resistor_SMD:R_0603_1608Metric,Assembly option,DNP
+R93,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R94,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R95,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R96,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R97,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+TP41,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP42,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP43,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP44,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP45,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+U19,MGM240PB32VNN3,SABLE:MGM240P_RF_R14,Silicon Labs RF pin Fig. 8.3 Rev 1.4,FIT
+U20,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
+U21,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
+U22,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
+C55,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C56,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C57,22u,Capacitor_SMD:C_1210_3225Metric,"X7R 16 V, effective >= 10 uF at 3.3 V",FIT
+C58,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C59,22u,Capacitor_SMD:C_1210_3225Metric,"X7R 16 V, effective >= 10 uF at 3.3 V",FIT
+C60,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C61,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C62,100n,Capacitor_SMD:C_0603_1608Metric,X7R 16V,FIT
+C63,DNP,Capacitor_SMD:C_0402_1005Metric,"RF shunt option C0G, tune by VNA",DNP
+C64,DNP,Capacitor_SMD:C_0402_1005Metric,"RF shunt option C0G, tune by VNA",DNP
+J6,U.FL-R-SMT-1,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,Hirose U.FL-R-SMT-1(10),FIT
+R98,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R99,33,Resistor_SMD:R_0603_1608Metric,1%,FIT
+R100,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R101,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R102,10k,Resistor_SMD:R_0805_2012Metric,1%,FIT
+R103,0,Resistor_SMD:R_0402_1005Metric,RF through link 0402 zero ohm,FIT
+TP46,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP47,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP48,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP49,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP50,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+TP51,PAD,TestPoint:TestPoint_Pad_D1.5mm,SWD pad,PCB
+U23,ZGM230SB27HGN3,SABLE:ZGM230S_SiP48_6.5mm,"Silicon Labs SiP 48, verify DFM",FIT
+U24,TXU0204PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments PW,FIT
+U25,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT
+U26,74LVC1G07GW,Package_TO_SOT_SMD:SOT-353_SC-70-5,Nexperia SOT353,FIT

@@ -1,0 +1,10 @@
+Fresh XML vs CSV PASS 261 nets 264 references
+U15 ZB 36 pins PASS, nominal bounding-box gap mm 0.4 J4 pads 1,2,2 PASS
+U19 THR 36 pins PASS, nominal bounding-box gap mm 0.4 J5 pads 1,2,2 PASS
+U23 ZW 48 pins PASS, nominal bounding-box gap mm 0.141 J6 pads 1,2,2 PASS
+PASS connections, BOM, DNP, RF / reset / UART / SWD and footprint pad inventory. No physical or RF measurements.
+Step11: preserved tracks 15 of 15 GND vias preserved 48 of 49 removed {(211500000, 115750000)}
+17 original placements unchanged
+RF segments 6
+Total tracks 412
+pad net check 387

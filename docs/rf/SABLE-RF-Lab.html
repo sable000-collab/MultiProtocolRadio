@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SABLE • RF Lab 10</title>
+<style>
+*{box-sizing:border-box}body{background:#eff3f5;color:#162e3e;font:16px/1.54 system-ui;margin:0}main{max-width:990px;margin:auto;padding:25px 18px}article{background:white;border-radius:14px;padding:22px;margin:18px 0}h1,h2,p{margin:0 0 12px}h1{font-size:30px}h2{font-size:20px}small,.tag{color:#116a68;font-weight:bold;letter-spacing:.07em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:16px}label{font-size:14px}input,select,button{font:inherit;padding:9px;border:1px solid #b1c2cc;border-radius:7px;width:100%;background:white;color:inherit}button{width:auto;background:#105963;color:white;cursor:pointer;margin:5px 6px 5px 0}b{display:block;font-size:23px}.box{background:#eaf3f3;border-radius:9px;padding:12px;font-size:14px}#status{border-left:4px solid;padding-left:10px;font-weight:600}#bar{height:10px;background:#c6dbdf;border-radius:5px;margin-bottom:16px}#bar div{height:100%;border-radius:5px}table{border-collapse:collapse;font-size:14px;width:100%}td,th{padding:6px;border-bottom:1px solid #ccd6db;text-align:left}.table{overflow:auto}a{color:#086c70}footer{font-size:14px} @media(max-width:500px){article{padding:14px}.grid{grid-template-columns:1fr 1fr;gap:9px}b{font-size:19px}}
+</style><main><small>SABLE / A03-09 • RF 10</small><h1>Развязка Zigbee и Thread</h1>
+<p>Подставьте S21 между концами двух пигтейлов со стороны платы. Начальные числа — пример. Они не получены на прототипе.</p>
+<article><h2>1. Оценка взаимной помехи</h2><div class="grid">
+<label>Канал передатчика<select id="tx"></select></label><label>Канал приёмника<select id="rx"></select></label>
+<label>TX у U.FL, dBm<input id="pt" type="number" min="-30" max="20" step="any" value="10"></label>
+<label>S21 на частоте TX, dB<input type="number" id="s" step="any" min="-150" max="0" value="-35"></label>
+<label>Запас проекта, dB<input id="m" type="number" min="0" max="30" step="any" value="6"></label></div>
+<div class="grid"><div class="box">Разнос<b id="df"></b></div><div class="box">Помеха на RX<b id="block"></b></div><div class="box">Нужная развязка<b id="need"></b></div><div class="box">Остаток с запасом<b id="margin"></b></div></div>
+<div id="bar"><div id="fill"></div></div><p id="status" aria-live="polite"></p>
+<p>Опорный полезный сигнал −82 dBm, PER 1%. Типовое подавление MGM240P берётся для знака TX − RX. При разнице 0 и ровно 3 канала модель отключена. Для более слабого сигнала измерьте PER напрямую.</p>
+<details><summary>Метод и ограничения</summary><p>I = TX + S21. Порог помехи = −82 + подавление. Развязка = TX − порог + запас. Остаток = −S21 − развязка. Шкала показывает долю нужной развязки, до 100%. Тестовые данные O-QPSK из таблицы приёмника Silicon Labs, стр. 18. Дополнительные пути по плате, фоновый Wi-Fi, CCA и внеполосные излучения в модель не входят. Значение TX — расчётный сценарий, а не разрешение на передачу.</p></details></article>
+<article><h2>2. Оценка потерь пакетов</h2><div class="grid"><label>Отправлено без повторов<input id="n" type="number" min="1" value="1000"></label><label>Потеряно<input id="l" type="number" min="0" value="0"></label><label>Порог RX отдельно, dBm<input id="a" type="number" step="any" placeholder="например −103"></label><label>Порог с помехой, dBm<input id="b" type="number" step="any" placeholder="например −100"></label></div>
+<p id="per"></p><p id="delta"></p><p>Порог — уровень при PER 1% для одной и той же длины пакета, PHY и канала. Измерьте оба порога отдельными сериями. Доверительная граница предполагает независимые пакеты.</p>
+<label>Условия измерения и направление<input id="memo" placeholder="Стол, Thread → Zigbee, 20 байт, без Wi-Fi"></label>
+<button id="save">Добавить строку</button><button id="export">Скачать CSV</button><button id="undo">Убрать последнюю</button>
+<p id="msg">Журнал хранится только до закрытия или перезагрузки страницы. Записывайте фактические значения.</p>
+<div class="table"><table><thead><tr><th>TX → RX</th><th>S21, dB</th><th>PER</th><th>Δ RX</th><th>Условия</th></tr></thead><tbody id="log"></tbody></table></div></article>
+<footer><a href="https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf">MGM240P Rev. 1.4</a> · Модель только для пары 2,4 ГГц. Открывается локально в браузере.</footer></main>
+<script>
+const $=s=>document.getElementById(s), val=s=>$(s).valueAsNumber,fmt=n=>n.toFixed(1),rows=[]
+for(let k of ['tx','rx'])for(let i=11;i<=26;i++)$(k).add(new Option(i+' / '+(2350+5*i)+' MHz',i))
+$('tx').value=20;$('rx').value=15
+function update(){
+ let d=+$('tx').value-+$('rx').value,g=Math.abs(d),p=val('pt'),s=val('s'),m=val('m')
+ let rej=g===1?(d>0?36.8:37.5):g===2?(d>0?48.9:49.4):g>3?(d>0?55.1:55.3):null
+ let ok=['pt','s','m'].every(k=>Number.isFinite(val(k))&&$(k).checkValidity()),need=ok&&rej!==null?p+82-rej+m:NaN,h=-s-need
+ $('df').textContent=g*5+' MHz';$('block').textContent=ok?fmt(p+s)+' dBm':'—'
+ $('need').textContent=isFinite(h)?fmt(need)+' dB':'—';$('margin').textContent=isFinite(h)?fmt(h)+' dB':'—'
+ $('status').textContent=!ok?'Проверьте мощность, S21 и запас.':!g?'Совпадающий канал. Выберите разные каналы.':g===3?'Ровно 15 MHz. В таблице приведено строго больше 15 MHz. Нужен замер.':h<0?'Для расчётного запаса не хватает '+fmt(-h)+' dB.':'Расчётный запас достигнут. Проверьте слабый сигнал на стенде.'
+ $('fill').style.width=(isFinite(h)?need<=0?100:Math.min(100,-100*s/need):0)+'%';$('fill').style.background=$('status').style.color=h>=0?'#067468':'#a34721'
+ let n=val('n'),l=val('l'),good=Number.isInteger(n)&&n>0&&Number.isInteger(l)&&l>=0&&l<=n,q=l/n,z=1.644853627
+ let upper=(q+z*z/(2*n)+z*Math.sqrt(q*(1-q)/n+z*z/(4*n*n)))/(1+z*z/n),delta=val('b')-val('a')
+ $('per').textContent=good?'PER '+(100*q).toFixed(2)+'% · верхняя односторонняя граница Уилсона 95% ≈ '+(100*upper).toFixed(2)+'%':'Проверьте число пакетов.'
+ $('delta').textContent=isFinite(delta)?'Потеря чувствительности '+fmt(delta)+' dB. '+(delta>3?'Превышен проектный предел 3 dB.':'В пределах цели 3 dB. Проверить повторяемость.'):'Для Δ RX нужны оба порога.'
+ $('save').disabled=!(good&&ok);return [$('tx').value,$('rx').value,p,s,m,isFinite(h)?fmt(h):'',n,l,(100*q).toFixed(3),$('a').value,$('b').value,isFinite(delta)?fmt(delta):'',$('memo').value]
+}
+function show(){$('log').replaceChildren();for(let r of rows){let tr=$('log').insertRow();for(let v of [r[0]+' → '+r[1],r[3],r[8]+'%',r[11]||'—',r[12]])tr.insertCell().textContent=v}}
+document.addEventListener('input',update);update()
+$('save').onclick=()=>{rows.push(update());show()};$('undo').onclick=()=>{rows.pop();show()}
+$('export').onclick=()=>{let data=[['TXch','RXch','TXdBm','S21dB','reserve_dB','remaining_dB','sent','lost','PER_pct','alone_dBm','busy_dBm','delta_dB','notes'],...rows].map(r=>r.map((x,i)=>'"'+(i===12&&/^\s*[=+@-]/.test(x)?"'":"")+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data],{type:'text/csv;charset=utf-8'}));a.download='SABLE-measurements.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>
