@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="895" viewBox="0 0 1600 895">
+<rect x="0" y="0" width="1600" height="895" rx="0" fill="#f5f8fa"/>
+<text x="54" y="59" font-family="DejaVu Sans" font-weight="700" font-size="34" text-anchor="start" fill="#163647">SABLE TriLink   /   Probe map</text>
+<text x="1546" y="54" font-family="DejaVu Sans" font-weight="700" font-size="18" text-anchor="end" fill="#163647">A03    •    TOP VIEW    /    372 × 74 mm</text>
+<text x="54" y="95" font-family="DejaVu Sans" font-weight="400" font-size="18" text-anchor="start" fill="#163647">USB at left   ·   12 V at right   ·   Antenna edge up   ·   Origin at lower left   ·   Labels show TP numbers</text>
+<rect x="56" y="126" width="1488" height="296" rx="9" fill="#113748"/>
+<text x="56" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">0</text>
+<circle cx="56" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="56" cy="162" r="1.2" fill="#44616b"/>
+<text x="156" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">25</text>
+<circle cx="156" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="156" cy="162" r="1.2" fill="#44616b"/>
+<text x="256" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">50</text>
+<circle cx="256" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="256" cy="162" r="1.2" fill="#44616b"/>
+<text x="356" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">75</text>
+<circle cx="356" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="356" cy="162" r="1.2" fill="#44616b"/>
+<text x="456" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">100</text>
+<circle cx="456" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="456" cy="162" r="1.2" fill="#44616b"/>
+<text x="556" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">125</text>
+<circle cx="556" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="556" cy="162" r="1.2" fill="#44616b"/>
+<text x="656" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">150</text>
+<circle cx="656" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="656" cy="162" r="1.2" fill="#44616b"/>
+<text x="756" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">175</text>
+<circle cx="756" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="756" cy="162" r="1.2" fill="#44616b"/>
+<text x="856" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">200</text>
+<circle cx="856" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="856" cy="162" r="1.2" fill="#44616b"/>
+<text x="956" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">225</text>
+<circle cx="956" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="956" cy="162" r="1.2" fill="#44616b"/>
+<text x="1056" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">250</text>
+<circle cx="1056" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="1056" cy="162" r="1.2" fill="#44616b"/>
+<text x="1156" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">275</text>
+<circle cx="1156" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="1156" cy="162" r="1.2" fill="#44616b"/>
+<text x="1256" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">300</text>
+<circle cx="1256" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="1256" cy="162" r="1.2" fill="#44616b"/>
+<text x="1356" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">325</text>
+<circle cx="1356" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="1356" cy="162" r="1.2" fill="#44616b"/>
+<text x="1456" y="445" font-family="DejaVu Sans" font-weight="400" font-size="13" text-anchor="middle" fill="#163647">350</text>
+<circle cx="1456" cy="402" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="362" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="322" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="282" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="242" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="202" r="1.2" fill="#44616b"/>
+<circle cx="1456" cy="162" r="1.2" fill="#44616b"/>
+<text x="1492.0" y="361.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J1</text>
+<text x="70.7" y="364.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J2</text>
+<text x="291.12" y="400.8" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J3</text>
+<text x="1460.0" y="163.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J4</text>
+<text x="140.0" y="163.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J5</text>
+<text x="800.0" y="163.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">J6</text>
+<text x="1404.0" y="376.6" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U1</text>
+<text x="1220.0" y="379.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U2</text>
+<text x="252.0" y="227.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U3</text>
+<text x="848.0" y="234.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U4</text>
+<text x="1496.0" y="291.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U5</text>
+<text x="360.0" y="335.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U6</text>
+<text x="584.0" y="259.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U7</text>
+<text x="196.0" y="352.0" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U14</text>
+<text x="1475.2" y="205.96" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U15</text>
+<text x="155.2" y="205.96" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U19</text>
+<text x="794.0" y="207.5" font-family="DejaVu Sans" font-weight="700" font-size="12" text-anchor="middle" fill="#a0bbc2">U23</text>
+<circle cx="1513.8" cy="268.6" r="3" fill="#ffd17d"/>
+<text x="1529.8" y="251.60000000000002" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">14</text>
+<circle cx="304.0" cy="346.0" r="3" fill="#74edd6"/>
+<text x="304.0" y="373.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">22</text>
+<circle cx="242.2" cy="314.0" r="3" fill="#c6afff"/>
+<circle cx="147.4" cy="348.32" r="3" fill="#c6afff"/>
+<circle cx="156.0" cy="373.0" r="3" fill="#74edd6"/>
+<circle cx="144.0" cy="306.4" r="3" fill="#c6afff"/>
+<circle cx="126.4" cy="306.4" r="3" fill="#c6afff"/>
+<circle cx="1376.0" cy="262.0" r="3" fill="#74edd6"/>
+<text x="1376.0" y="245.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">25</text>
+<circle cx="1496.0" cy="268.6" r="3" fill="#b6c6d5"/>
+<text x="1496.0" y="251.60000000000002" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">15</text>
+<circle cx="1269.6" cy="384.6" r="3" fill="#ffd17d"/>
+<text x="1269.6" y="411.6" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">4</text>
+<circle cx="865.2" cy="246.4" r="3" fill="#ffd17d"/>
+<text x="881.2" y="272.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">10</text>
+<circle cx="242.2" cy="331.6" r="3" fill="#c6afff"/>
+<circle cx="135.2" cy="306.4" r="3" fill="#c6afff"/>
+<circle cx="1156.8" cy="384.0" r="3" fill="#ffd17d"/>
+<text x="1142.8" y="410.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">5</text>
+<circle cx="1451.6" cy="342.8" r="3" fill="#ffd17d"/>
+<text x="1451.6" y="323.8" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">1</text>
+<circle cx="212.0" cy="302.0" r="3" fill="#74edd6"/>
+<text x="212.0" y="285.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">23</text>
+<circle cx="360.0" cy="312.6" r="3" fill="#b6c6d5"/>
+<text x="360.0" y="296.6" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">18</text>
+<circle cx="608.0" cy="222.0" r="3" fill="#74edd6"/>
+<text x="597.0" y="206.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">19</text>
+<circle cx="1358.8" cy="352.4" r="3" fill="#b6c6d5"/>
+<text x="1346.8" y="335.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">3</text>
+<circle cx="848.0" cy="246.4" r="3" fill="#b6c6d5"/>
+<text x="848.0" y="272.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">12</text>
+<circle cx="572.0" cy="234.0" r="3" fill="#74edd6"/>
+<text x="559.0" y="261.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">20</text>
+<circle cx="377.8" cy="312.6" r="3" fill="#ffd17d"/>
+<text x="389.8" y="296.6" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">17</text>
+<circle cx="1171.2" cy="384.0" r="3" fill="#b6c6d5"/>
+<text x="1185.2" y="410.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">6</text>
+<circle cx="156.0" cy="349.72" r="3" fill="#c6afff"/>
+<circle cx="1363.6" cy="393.6" r="3" fill="#ffd17d"/>
+<text x="1363.6" y="419.6" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">2</text>
+<circle cx="242.2" cy="322.8" r="3" fill="#c6afff"/>
+<circle cx="620.0" cy="222.0" r="3" fill="#b6c6d5"/>
+<text x="631.0" y="206.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">21</text>
+<circle cx="342.8" cy="312.6" r="3" fill="#ffd17d"/>
+<text x="330.8" y="296.6" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">16</text>
+<circle cx="252.0" cy="239.4" r="3" fill="#b6c6d5"/>
+<text x="252.0" y="265.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#b6c6d5">9</text>
+<circle cx="830.2" cy="246.4" r="3" fill="#ffd17d"/>
+<text x="814.2" y="272.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">11</text>
+<circle cx="1478.8" cy="268.6" r="3" fill="#ffd17d"/>
+<text x="1462.8" y="251.60000000000002" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">13</text>
+<circle cx="234.2" cy="239.4" r="3" fill="#ffd17d"/>
+<text x="218.2" y="265.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">8</text>
+<circle cx="132.8" cy="335.8" r="3" fill="#c6afff"/>
+<circle cx="724.0" cy="246.0" r="3" fill="#74edd6"/>
+<text x="724.0" y="273.0" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">24</text>
+<circle cx="269.2" cy="239.4" r="3" fill="#ffd17d"/>
+<text x="285.2" y="265.4" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#ffd17d">7</text>
+<rect x="54" y="480" width="390" height="337" rx="12" fill="#113748"/>
+<text x="75" y="514" font-family="DejaVu Sans" font-weight="700" font-size="19" text-anchor="start" fill="white">USB / UART detail</text>
+<circle cx="176.2" cy="749.125" r="5" fill="#74edd6"/>
+<text x="176.2" y="738.125" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#74edd6">26</text>
+<circle cx="176.2" cy="682.1949999999999" r="5" fill="#c6afff"/>
+<text x="176.2" y="671.1949999999999" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">27</text>
+<circle cx="153.84000000000003" cy="678.17" r="5" fill="#c6afff"/>
+<text x="153.84000000000003" y="667.17" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">28</text>
+<circle cx="115.88" cy="642.175" r="5" fill="#c6afff"/>
+<text x="115.88" y="664.175" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">29</text>
+<circle cx="145.0" cy="557.65" r="5" fill="#c6afff"/>
+<text x="145.0" y="546.65" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">30</text>
+<circle cx="122.12" cy="557.65" r="5" fill="#c6afff"/>
+<text x="122.12" y="546.65" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">31</text>
+<circle cx="99.24000000000001" cy="557.65" r="5" fill="#c6afff"/>
+<text x="99.24000000000001" y="546.65" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">32</text>
+<circle cx="400.32" cy="630.1" r="5" fill="#c6afff"/>
+<text x="421.32" y="635.1" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">33</text>
+<circle cx="400.32" cy="604.8" r="5" fill="#c6afff"/>
+<text x="421.32" y="609.8" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">34</text>
+<circle cx="400.32" cy="579.5" r="5" fill="#c6afff"/>
+<text x="421.32" y="584.5" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#c6afff">35</text>
+<text x="75" y="797" font-family="DejaVu Sans" font-weight="400" font-size="14" text-anchor="start" fill="#c6dce2">TP26–35   /   enlarged for clarity</text>
+<text x="484" y="508" font-family="DejaVu Sans" font-weight="700" font-size="16" text-anchor="start" fill="#163647">INPUT / THREAD</text>
+<rect x="484" y="530" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="547" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP1</text>
+<text x="550" y="547" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">VIN_FUSED</text>
+<rect x="484" y="561" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="578" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP2</text>
+<text x="550" y="578" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P12_PROT</text>
+<rect x="484" y="592" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="511" y="609" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP3</text>
+<text x="550" y="609" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<rect x="484" y="623" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="640" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP4</text>
+<text x="550" y="640" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">VIN_BUCK</text>
+<rect x="484" y="654" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="671" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP5</text>
+<text x="550" y="671" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P4V0</text>
+<rect x="484" y="685" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="511" y="702" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP6</text>
+<text x="550" y="702" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<rect x="484" y="716" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="733" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP7</text>
+<text x="550" y="733" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P4V0</text>
+<rect x="484" y="747" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="511" y="764" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP8</text>
+<text x="550" y="764" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">3V3_THR</text>
+<rect x="484" y="778" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="511" y="795" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP9</text>
+<text x="550" y="795" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<text x="757" y="508" font-family="DejaVu Sans" font-weight="700" font-size="16" text-anchor="start" fill="#163647">RADIOS / DIGITAL</text>
+<rect x="757" y="530" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="547" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP10</text>
+<text x="823" y="547" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P4V0</text>
+<rect x="757" y="561" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="578" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP11</text>
+<text x="823" y="578" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">3V3_ZW</text>
+<rect x="757" y="592" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="784" y="609" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP12</text>
+<text x="823" y="609" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<rect x="757" y="623" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="640" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP13</text>
+<text x="823" y="640" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P4V0</text>
+<rect x="757" y="654" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="671" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP14</text>
+<text x="823" y="671" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">3V3_ZB</text>
+<rect x="757" y="685" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="784" y="702" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP15</text>
+<text x="823" y="702" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<rect x="757" y="716" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="733" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP16</text>
+<text x="823" y="733" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">P4V0</text>
+<rect x="757" y="747" width="55" height="23" rx="4" fill="#ffd17d"/>
+<text x="784" y="764" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP17</text>
+<text x="823" y="764" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">3V3_DIG</text>
+<rect x="757" y="778" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="784" y="795" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP18</text>
+<text x="823" y="795" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<text x="1030" y="508" font-family="DejaVu Sans" font-weight="700" font-size="16" text-anchor="start" fill="#163647">SUPERVISOR / USB</text>
+<rect x="1030" y="530" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="547" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP19</text>
+<text x="1096" y="547" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ALL_OK</text>
+<rect x="1030" y="561" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="578" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP20</text>
+<text x="1096" y="578" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">MR_N</text>
+<rect x="1030" y="592" width="55" height="23" rx="4" fill="#b6c6d5"/>
+<text x="1057" y="609" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP21</text>
+<text x="1096" y="609" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">GND</text>
+<rect x="1030" y="623" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="640" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP22</text>
+<text x="1096" y="640" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">RST_USB_N</text>
+<rect x="1030" y="654" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="671" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP23</text>
+<text x="1096" y="671" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">RST_THR_N</text>
+<rect x="1030" y="685" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="702" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP24</text>
+<text x="1096" y="702" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">RST_ZW_N</text>
+<rect x="1030" y="716" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="733" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP25</text>
+<text x="1096" y="733" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">RST_ZB_N</text>
+<rect x="1030" y="747" width="55" height="23" rx="4" fill="#74edd6"/>
+<text x="1057" y="764" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP26</text>
+<text x="1096" y="764" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">VBUS_DET</text>
+<text x="1303" y="508" font-family="DejaVu Sans" font-weight="700" font-size="16" text-anchor="start" fill="#163647">BRIDGE OUTPUTS</text>
+<rect x="1303" y="530" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="547" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP27</text>
+<text x="1369" y="547" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZB_TX</text>
+<rect x="1303" y="561" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="578" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP28</text>
+<text x="1369" y="578" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZB_RTS_N</text>
+<rect x="1303" y="592" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="609" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP29</text>
+<text x="1369" y="609" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZB_DTR_N</text>
+<rect x="1303" y="623" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="640" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP30</text>
+<text x="1369" y="640" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">THR_TX</text>
+<rect x="1303" y="654" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="671" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP31</text>
+<text x="1369" y="671" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">THR_RTS_N</text>
+<rect x="1303" y="685" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="702" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP32</text>
+<text x="1369" y="702" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">THR_DTR_N</text>
+<rect x="1303" y="716" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="733" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP33</text>
+<text x="1369" y="733" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZW_TX</text>
+<rect x="1303" y="747" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="764" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP34</text>
+<text x="1369" y="764" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZW_RTS_N</text>
+<rect x="1303" y="778" width="55" height="23" rx="4" fill="#c6afff"/>
+<text x="1330" y="795" font-family="DejaVu Sans" font-weight="700" font-size="14" text-anchor="middle" fill="#163647">TP35</text>
+<text x="1369" y="795" font-family="DejaVu Sans" font-weight="400" font-size="16" text-anchor="start" fill="#163647">ZW_DTR_N</text>
+<text x="54" y="863" font-family="DejaVu Sans" font-weight="700" font-size="16" text-anchor="start" fill="#163647">Use local GND for probing. Keep scope ground off EF_RTN. VTref is sense only. Coordinates and nearest GND pads are in TestPoints26.csv.</text>
+</svg>

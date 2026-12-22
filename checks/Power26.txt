@@ -1,0 +1,24 @@
+A03 | estimates only | no measured values
+U1 fast at 12 V: 7.701 ms, 120 uF C4 draws 187.0 mA
+U1 nominal at 12 V: 10.379 ms, 120 uF C4 draws 138.7 mA
+U1 slow at 12 V: 13.895 ms, 120 uF C4 draws 103.6 mA
+U2 SS ms (C8 +/-10%, reference and charging current corners) 5.102 6.836 9.375
+Four nominal 300 mA loads, 12 V at 90%: 0.444 A before overhead
+U2 modeled 3.9077..4.0925 V
+SET 3.2308..3.3694 V before offset
+At TP4 12.0 V, 80% efficiency, 1.305 A buck load: 0.556 A
+At TP4 10.6 V, 80% efficiency, 1.305 A buck load: 0.630 A
+At TP4 9.0 V, 80% efficiency, 1.305 A buck load: 0.742 A
+Thermal screen at high rail, low SET and 25 mA ground allowance
+One LDO 0.361 W, four 1.443 W
+Buck conversion loss at 80% 1.335 W
+U3 at 70 C copper: positive path 47.8 mV, remaining dropout margin 140.5 mV
+U6 at 70 C copper: positive path 44.3 mV, remaining dropout margin 144.1 mV
+U4 at 70 C copper: positive path 23.0 mV, remaining dropout margin 165.4 mV
+U5 at 70 C copper: positive path 9.6 mV, remaining dropout margin 178.8 mV
+U6 available within 300 mA after J3 and 56 mA typical bridge: [244, 144, 94] mA at 0/100/150 mA
+Linear filter cases 32 Rs ohm, C5..7 uF, L1 uH, C4 uF, ESR ohm
+R5 max ramp current A, power W: [0.187   0.00769]
+Worst TP4 dip case (0.25, 6.0, 1.2, 80.0, 0.015)
+Independent maxima: TP4 dip V, R5 current A, R5 energy uJ over 400 us: [0.15372 0.4279  0.69615]
+Peak convergence within 0.5% at half sample interval
