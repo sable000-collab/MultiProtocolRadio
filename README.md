@@ -1,6 +1,10 @@
-# SABLE MultiProtocol Radio
+# SABLE TriLink
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
+
+**A03 · Step 24 · [Etched front copper](docs/design/Step24.md).** Zigbee, Thread and Z-Wave share one USB connection. The preview uses enhanced contrast.
+
+![SABLE TriLink — © by Sable and Pythagoras 2027](docs/TriLink24.png)
 
 **A03 · Step 23 · [Assembly review](assembly/README.md).** [SMT BOM](assembly/BOM23-review.csv) · [Placement file](assembly/CPL23-review.csv) · [Candidate parts](assembly/Candidates23.csv). Use the filtered stencil workflow to omit DNP options.
 

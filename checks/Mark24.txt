@@ -1,0 +1,7 @@
+SABLE TriLink | © by Sable and Pythagoras 2027
+F.Cu GND, 51 etched contours, one contiguous fill
+18 ground vias within plate
+Gerber F.Cu contour matches saved fill vertices: 4823
+F_Mask no plot coordinates inside mark
+F_Paste no plot coordinates inside mark
+F_Silkscreen no plot coordinates inside mark
