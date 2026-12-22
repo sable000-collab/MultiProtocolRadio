@@ -1,0 +1,26 @@
+pad net check 898
+J7 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J8 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+J9 six fitted PTH contacts, 2.54 mm pitch, 1 mm drill PASS
+PASS via drill and pad clearance, return nets, RT strap, top-only SW and four monitor channels
+USB_DP total drawn segments 13.19 mm, vias 0
+USB_DM total drawn segments 13.66 mm, vias 0
+/05 - USB-C/PORT_DP total drawn segments 16.06 mm, vias 0
+/05 - USB-C/PORT_DM total drawn segments 15.88 mm, vias 2
+PASS complete pad inventory and LED DNP flags
+PASS C4 standard F polarity, 4 x 2 mm lands, 3.1 mm gap
+Placement and orientation checked 263
+J3 pin 1 at upper right, pins 1 and 10 grounded
+D13 /06 - CP2108/AUX_TX_LED 26.50 mm, 2 vias
+D14 /06 - CP2108/AUX_RX_LED 30.96 mm, 3 vias
+PASS 22 x 10 mm J3 insertion rectangle free of adjacent footprint bodies
+project/SABLE-A03-09.kicad_pcb
+2 TX         33.17  2  14
+3 RX         35.92  1   7
+4 RTS_N      27.32  3  12
+5 CTS_N      30.90  1   8
+6 DTR_N      23.54  3  13
+7 DSR_N      24.48  2   7
+8 DCD_N      30.77  1  10
+9 RI_N       24.94  2   8
+total 231.03 mm, 15 vias, 79 spans

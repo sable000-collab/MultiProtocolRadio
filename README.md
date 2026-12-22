@@ -2,7 +2,9 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
-**A03 · Step 18 · UART3 at the lower edge.** [Service header and LEDs](docs/design/Step18.md) · [Rotation study](docs/design/Step17.md). Physical cable fit and prototype checks are pending.
+**A03 · Step 19 · Radio UART ground returns.** [Layout changes](docs/design/Step19.md) · [All 43 transitions](checks/Returns19.txt)
+
+UART3 at the lower edge. [Service header and LEDs](docs/design/Step18.md) · [Rotation study](docs/design/Step17.md). Physical cable fit and prototype checks are pending.
 
 [Return paths and assembly review](docs/design/Step16.md) · Confirm CP2108 corner mask webs with the fabricator before ordering.
 
@@ -28,7 +30,7 @@ Open [SABLE-A03-09.kicad_pro](project/SABLE-A03-09.kicad_pro) in KiCad 10 from a
 - [PCB](project/SABLE-A03-09.kicad_pcb) · [Schematic](project/SABLE-A03-09.kicad_sch) · [Schematic PDF](docs/design/SABLE-A03-09.pdf) · [BOM](project/BOM.csv) · [Connections](project/Connections.csv)
 - [Step 13 and SWD pinout](docs/design/Step13.md) · [Stack and geometry](docs/design/Step11.md) · [Design history](docs/design/)
 - [RF review](docs/rf/SABLE-A03-RF10.pdf) · [Offline calculator](docs/rf/SABLE-RF-Lab.html) · [Test matrix](docs/rf/RF-matrix.csv)
-- [ERC](checks/ERC18.txt) · [DRC and schematic parity](checks/Parity18.txt) · [Connection checks](checks/Checks18.txt) · [Service port](checks/Service18.txt)
+- [ERC](checks/ERC19.txt) · [DRC and schematic parity](checks/Parity19.txt) · [Connection checks](checks/Checks19.txt) · [Service port](checks/Service18.txt)
 
 Earlier documents reflect their original design stages. Use the current KiCad files for placement and pin assignments. Final channel selection, antenna positions and coax routing await tests with reference devices.
 
@@ -45,12 +47,13 @@ kicad-cli sch export netlist --format kicadxml project/SABLE-A03-09.kicad_sch -o
 /usr/bin/python3 tools/service18.py
 /usr/bin/python3 tools/uart3_compare.py
 /usr/bin/python3 tools/audit16.py
+/usr/bin/python3 tools/returns19.py
 python3 tools/drop14.py
 python3 tools/usb_pair.py
 kicad-cli pcb drc --refill-zones --schematic-parity project/SABLE-A03-09.kicad_pcb -o build/Parity.txt
 ~~~
 
-Compare the results against the [Step 18 board](checks/Parity18.txt). The placement checker covers only the references in Placement18.csv. The impedance models require NumPy and SciPy.
+Compare the results against the [Step 19 board](checks/Parity19.txt). The placement checker covers only the references in Placement18.csv. The impedance models require NumPy and SciPy.
 
 ## Next step
 
