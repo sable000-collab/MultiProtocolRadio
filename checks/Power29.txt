@@ -1,0 +1,24 @@
+TP4 to 8 V after isolation | calculated only
+case / extra effective uF / us / ideal us / R5 uJ
+moderate 0 1635.33 1666.5 21.03
+moderate 47 2349.62 2371.5 14.83
+moderate 100 3150.11 3166.5 11.14
+plan 0 802.16 833.25 41.31
+plan 47 1163.95 1185.75 29.22
+plan 100 1566.92 1583.25 22.01
+stress 0 368.1 395.74 34.42
+stress 47 594.21 612.02 22.6
+stress 100 843.16 855.9 16.35
+Fast-ramp added mA at +47/+100 uF [ 73.24 155.83]
+Stress ideal total uF to 8 V for 1.7 ms 369.4
+TI 24/5 V, 105.6 uF, ESR assumption 2.5 mOhm, kHz/deg [14.72 53.48]
+P4V0 | model only | 4374 cases | single crossing 100 Hz to 500 kHz
+base nominal kHz/deg [23.   60.94] min [18.03 53.15] max [30.91 65.34] PM <45 0
+Lowest phase margin at variant, C, nH/mm, Vin, Vo, MHz, uH, load factor ('base', 'high', 0.1, 8.0, 4.093, 1.0, 3.96, 0)
+C11-10 nominal kHz/deg [26.01 63.32] min [20.16 55.67] max [35.36 67.27] PM <45 0
+Lowest phase margin at variant, C, nH/mm, Vin, Vo, MHz, uH, load factor ('C11-10', 'high', 0.1, 8.0, 4.093, 1.0, 3.96, 0)
+plus47 nominal kHz/deg [15.78 57.42] min [13.58 49.78] max [18.65 63.18] PM <45 0
+Lowest phase margin at variant, C, nH/mm, Vin, Vo, MHz, uH, load factor ('plus47', 'high', 1.0, 8.0, 4.093, 1.0, 3.96, 0)
+Simultaneous +250 mA/feed | nominal C, 0.5 nH/mm | TP5 and U3 input mV
+base min [-41.27 -72.59] max [41.26 35.8 ] max waveform change at 300 kHz cutoff mV 0.0
+C11-10 min [-40.92 -71.73] max [40.91 34.94] max waveform change at 300 kHz cutoff mV 0.0

@@ -1,0 +1,8 @@
+Case,Requested stimulus,Observe,Actual TP1 minimum V,Actual duration us,TP4 minimum V,TP5 minimum V,TP7 minimum V,TP8 minimum V,TP19 asserted,Recovery us,Capture,Notes
+D1,12 to 10.5 V for 1 ms,Shallow sag,,,,,,,,,,
+D2,Open source for 50 then 100 then 250 us,Reverse isolation and return,,,,,,,,,,
+D3,Open source for 500 then 1000 then 2000 us,First reset and clean restart,,,,,,,,,,
+D4,Controlled drop below U1 UVLO and return,Residual voltage and recovery,,,,,,,,,,
+D5,Concurrent branch loads within budgets,TP5 vs TP7 and TP8,,,,,,,,,,
+D6,Load release with J3 at 100 mA,Ringing and supervisor,,,,,,,,,,
+D7,Repeat worst gap with USB attached,No sustained USB supply or reset chatter,,,,,,,,,,
