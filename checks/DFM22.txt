@@ -1,0 +1,26 @@
+Mask regions excluded from flash screen: ['J4', 'J5', 'J6']
+Mask flashes 920, paste flashes 850
+U14: 65 lands, 73 paste apertures
+  min gap mm: Cu 0.176777, mask 0.056777, paste 0.176777
+  center: 9 x 1 mm square, 1.5 mm pitch, 49.83% area
+  9 x (1.0, 1.0) mm, AR at 100/120/125 um: 2.5 2.0833 2.0
+  64 x (0.3, 0.85) mm, AR at 100/120/125 um: 1.1087 0.9239 0.887
+U15: 36 lands, 36 paste apertures
+  min gap mm: Cu 0.400000, mask 0.400000, paste 0.400000
+  36 x (0.6, 2.4) mm, AR at 100/120/125 um: 2.4845 2.0704 1.9876
+U19: 36 lands, 36 paste apertures
+  min gap mm: Cu 0.400000, mask 0.400000, paste 0.400000
+  36 x (0.6, 2.4) mm, AR at 100/120/125 um: 2.4845 2.0704 1.9876
+U23: 48 lands, 48 paste apertures
+  min gap mm: Cu 0.166274, mask 0.166274, paste 0.211630
+  U23 paste / copper range: 79.995% to 80.094%
+  44 x (0.25, 0.28) mm, AR at 100/120/125 um: 0.683 0.5691 0.5464
+  4 x (0.4472, 0.4472) mm, AR at 100/120/125 um: 1.118 0.9317 0.8944
+Coincident mask flashes: 4
+Unique paste flashes by component: 846
+Mask flash pairs below 0.100 mm (overlapping shapes may share an opening):
+U14 U14 0.05678 count 4
+U14 U14 0.08 count 60
+AR below 0.66 at 0.100 mm: {}
+AR below 0.66 at 0.120 mm: {'U23': 44}
+AR below 0.66 at 0.125 mm: {'U23': 44}
