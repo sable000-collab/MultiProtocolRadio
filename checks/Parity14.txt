@@ -1,0 +1,178 @@
+** Drc report for SABLE-A03-09.kicad_pcb **
+** Created on 2026-12-22T18:19:45 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 80 Footprint errors **
+[missing_footprint]: Missing footprint C33 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint C34 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint D3 (TPD2E2U06DCKR)
+    Local override; warning
+[missing_footprint]: Missing footprint D4 (TPD2E2U06DCKR)
+    Local override; warning
+[missing_footprint]: Missing footprint D5 (TPD2E2U06DCKR)
+    Local override; warning
+[missing_footprint]: Missing footprint J2 (USB4105-GF-A)
+    Local override; warning
+[missing_footprint]: Missing footprint R37 (5k10)
+    Local override; warning
+[missing_footprint]: Missing footprint R38 (5k10)
+    Local override; warning
+[missing_footprint]: Missing footprint R39 (22k1)
+    Local override; warning
+[missing_footprint]: Missing footprint R40 (47k5)
+    Local override; warning
+[missing_footprint]: Missing footprint R41 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint TP26 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint U12 (SN74LVC1G17DBVR)
+    Local override; warning
+[missing_footprint]: Missing footprint U13 (TS3USB30EDGSR)
+    Local override; warning
+[missing_footprint]: Missing footprint C35 (2u2)
+    Local override; warning
+[missing_footprint]: Missing footprint C36 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint C37 (1u)
+    Local override; warning
+[missing_footprint]: Missing footprint C38 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint C39 (1u)
+    Local override; warning
+[missing_footprint]: Missing footprint C40 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint C41 (1u)
+    Local override; warning
+[missing_footprint]: Missing footprint C42 (100n)
+    Local override; warning
+[missing_footprint]: Missing footprint D6 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D7 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D8 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D9 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D10 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D11 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D12 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D13 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint D14 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint J3 (N2510-6002-RB)
+    Local override; warning
+[missing_footprint]: Missing footprint R42 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R43 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R44 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R45 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R46 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R47 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R48 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R49 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R50 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R51 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R52 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R53 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R54 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R55 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R56 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R57 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R58 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R59 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R60 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R61 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R62 (10k)
+    Local override; warning
+[missing_footprint]: Missing footprint R63 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R64 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R65 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R66 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R67 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R68 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R69 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R70 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R71 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R72 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R73 (33)
+    Local override; warning
+[missing_footprint]: Missing footprint R74 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R75 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R76 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint R77 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R78 (1k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R79 (47k)
+    Local override; warning
+[missing_footprint]: Missing footprint TP27 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP28 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP29 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP30 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP31 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP32 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP33 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP34 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint TP35 (PAD)
+    Local override; warning
+[missing_footprint]: Missing footprint U14 (CP2108-B03-GM)
+    Local override; warning
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

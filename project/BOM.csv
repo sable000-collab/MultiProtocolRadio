@@ -5,7 +5,7 @@ C3,1u / 50V,Capacitor_SMD:C_1206_3216Metric,X7R,FIT
 D1,SMBJ24CA,Diode_SMD:D_SMB,,FIT
 D2,SS16,Diode_SMD:D_SMA,,FIT
 F1,1.5 A / 63 V,Fuse:Fuse_1206_3216Metric,046601.5NRHF,FIT
-J1,PJ-102AH,Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal,,FIT
+J1,PJ-102AH,SABLE:BarrelJack_CUI_PJ-102AH_Edge,,FIT
 R1,82k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R2,3k48,Resistor_SMD:R_0805_2012Metric,1%,FIT
 R3,7k50,Resistor_SMD:R_0805_2012Metric,1%,FIT
@@ -13,7 +13,7 @@ R4,12k,Resistor_SMD:R_0805_2012Metric,1%,FIT
 TP1,VIN,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
 TP2,PROT,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
 TP3,GND,TestPoint:TestPoint_Pad_D1.5mm,PCB only,PCB
-U1,TPS26600PWPR,Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm_ThermalVias,,FIT
+U1,TPS26600PWPR,Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm,,FIT
 C4,100u / 35V,Capacitor_SMD:CP_Elec_8x10.5,EEHZC1V101P verify pad dimensions,FIT
 C5,10u / 35V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
 C6,10u / 35V,Capacitor_SMD:C_1210_3225Metric,X7R,FIT
