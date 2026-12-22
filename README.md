@@ -2,6 +2,8 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**Step 35 · [Independent review decisions](docs/design/Step35.md)** · [Quote comparison](docs/design/Quote35.csv). No hardware changes or production approval.
+
 **Step 34 · [Prototype order review](docs/design/Step34.md)** · [Regression log](checks/Review34.txt). Order on hold pending supplier feedback and independent review.
 
 **Step 33 · [Stack and impedance review](docs/design/Step33.md)** · [Supplier request](docs/design/ImpedanceRequest33.md) · [Numerical checks](checks/Sweep33.txt). Production stack confirmation pending.
@@ -92,7 +94,7 @@ Compare the results against the [Step 22 board](checks/Parity22.txt). The placem
 
 ## Next step
 
-Reconcile independent reviews against the Step 33 hardware snapshot. Obtain stack, stencil and board handling feedback before ordering. Follow the [Step 34 decision sequence](docs/design/Step34.md).
+Compare supplier responses using the [quote worksheet](docs/design/Quote35.csv). Review any proposed edits before generating release files. Confirm firmware pin assignments and adapter fit.
 
 ## Project language
 
