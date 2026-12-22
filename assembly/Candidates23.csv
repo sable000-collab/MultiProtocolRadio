@@ -36,7 +36,8 @@ YAGEO,CC0805KRX7R7BB473,C8,
 YAGEO,CC0805KKX7R7BB474,C13 C16 C19 C22,SET node leakage
 YAGEO,CC1206KKX7R7BB106,C12 C15 C18 C21,Confirm DC bias and impedance at operating point
 YAGEO,CC1206KKX7R9BB105,C3,
-YAGEO,CC1210KKX7R7BB226,C10 C11 C14 C17 C20 C23 C45 C51 C57 C59,Confirm DC bias and impedance at operating point
+YAGEO,CC1210KKX7R7BB226,C10 C11 C45 C51 C57 C59,Confirm DC bias and impedance at operating point
+TDK,C3225X7R1C226M250AC,C14 C17 C20 C23,LT3045 outputs only. Preserve low ESL and check stability per Step28.
 YAGEO,CC1210KKX7R9BB106,C5 C6,Confirm DC bias and impedance at operating point
 YAGEO,CC1210KKX7R9BB225,C1,
 YAGEO,RC0402JR-070RL,R103,RF series link. Check on prototype

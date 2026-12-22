@@ -1,0 +1,13 @@
+A03 Step 28 | estimates, not measurements | uF typical / low initial / sensitivity
+65 fitted ceramics, 59 with curve estimates
+C35 3.3 V 1.826 1.6434 1.3464
+C14 3.3 V 21.34 17.072 14.0624
+C5-C7 12 V 11.097 9.9873 8.0279
+C5-C7 15.5 V 9.092 8.1828 6.4941
+C10+C11 4 V 39.6 35.64 29.2842
+Above local 25-35 uF design target. Review U2 loop and load steps.
+P4V0 4 V 74.504 67.0536 55.0655
+Yageo 100 MHz apparent nH 2.71
+TDK 100 MHz apparent nH 1.11
+96 cases, independent maxima R5 A / W / slope error A 0.187 0.007693 0.000442
+96 cases, independent maxima TP4 dip V / R5 A / R5 uJ 0.153718 0.428916 0.697968

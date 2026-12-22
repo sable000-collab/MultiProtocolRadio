@@ -36,7 +36,8 @@ CC0805KRX7R7BB473,C8,1,47 nF 16 V X7R. Soft start tolerance.,https://www.digikey
 CC0805KKX7R7BB474,C13 C16 C19 C22,4,470 nF 16 V X7R 10%. Revised code. Verify SET leakage and cleaning.,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
 CC1206KKX7R7BB106,C12 C15 C18 C21,4,10 uF 16 V X7R. Require 4.7 uF effective at 4 V per input.,https://www.digikey.com/en/products/detail/yageo/CC1206KKX7R7BB106/5195362
 CC1206KKX7R9BB105,C3,1,1 uF 50 V X7R. Check filter capacitance at 12 to 15 V.,https://www.digikey.com/en/products/detail/yageo/CC1206KKX7R9BB105/5195369
-CC1210KKX7R7BB226,C10 C11 C14 C17 C20 C23 C45 C51 C57 C59,10,22 uF 16 V X7R. Three applications with separate acceptance criteria in Step25.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R7BB226/5195930
+CC1210KKX7R7BB226,C10 C11 C45 C51 C57 C59,6,22 uF 16 V X7R. Buck and module bulk only. Do not merge with LT3045 output group.,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C3225X7R1C226M250AC,C14 C17 C20 C23,4,22 uF 16 V X7R 20%. Check assembled ESL and transient response per Step28.,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3225x7r1c226m250ac.pdf
 CC1210KKX7R9BB106,C5 C6,2,10 uF 50 V X7R exceeds 35 V minimum. Check combined capacitance at 12 to 15 V.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R9BB106/5195441
 CC1210KKX7R9BB225,C1,1,2.2 uF 50 V X7R. Target 1 uF effective at 12 V.,https://www.digikey.com/en/products/detail/yageo/CC1210KKX7R9BB225/7164419
 RC0402JR-070RL,R103,1,0402 jumper fitted in RF series path. VNA verification required.,https://www.yageogroup.com/component-documentation/download/specsheet/RC0402JR-070RL

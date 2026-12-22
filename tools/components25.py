@@ -25,7 +25,7 @@ def index(name, key):
 bom = index("project/BOM.csv", "Ref")
 parts = index("assembly/Candidates23.csv", "Candidate MPN")
 review = index("assembly/Review25.csv", "MPN")
-assert parts.keys() == review.keys() and len(parts) == 64
+assert parts.keys() == review.keys() and len(parts) == 65
 with tempfile.TemporaryDirectory() as tmp:
     xml = Path(tmp) / "board.xml"
     subprocess.run(["kicad-cli", "sch", "export", "netlist", "--format", "kicadxml",
@@ -44,6 +44,8 @@ print("Schematic matches BOM values and footprints:", len(bom))
 print("Connections match schematic:", len(nets), "nets,", sum(map(len,nets.values())), "pin entries")
 
 fit = {}
+ldo_caps = "C3225X7R1C226M250AC"
+assert parts[ldo_caps]["References"].split() == ["C14", "C17", "C20", "C23"]
 for mpn, item in parts.items():
     refs = item["References"].split()
     detail = review[mpn]
@@ -63,6 +65,9 @@ for mpn, item in parts.items():
             assert ohms(mpn.split("07",1)[1][:-1]) == ohms(val), ref
             if val != "0":
                 assert spec.startswith("0.1%" if mpn[6]=="B" else "1%") and mpn[6] in "BF"
+        if mpn == ldo_caps:
+            assert item["Manufacturer"] == "TDK" and val == "22u" and spec.startswith("X7R 16V")
+            assert "_1210_" in row["KiCad footprint"] and "ESL <2nH" in spec
         if mpn.startswith(("CC0","CC1")):
             pf = int(mpn[-3:-1])*10**int(mpn[-1])
             number, unit, frac = re.fullmatch(r"([0-9.]+)([nu])([0-9]*)",val).groups()
@@ -74,6 +79,7 @@ assert set(fit) == {r for r,v in bom.items() if v["Assembly"] == "FIT"}
 smt = {}
 for group in read("assembly/BOM23-review.csv"):
     refs = group["Designator"].split(",")
+    assert group["Manufacturer"] == parts[group["Manufacturer Part Number"]]["Manufacturer"]
     assert len(refs) == int(group["Quantity"])
     for ref in refs:
         assert ref not in smt

@@ -2,11 +2,13 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**Step 28 · [Capacitor selection and power review](docs/design/Step28.md)** · [Bias estimates](assembly/Bias28.csv). C14, C17, C20 and C23 use a dedicated TDK part. Keep the two 22 µF groups separate.
+
 **Step 27 · J1 is Same Sky PJ-102BH, 5.5 × 2.5 mm, 12 V DC center positive.** [Adapter selection and USB checks](docs/design/Step27.md) · [Measurements](docs/design/Adapters27.csv).
 
 **A03 · Steps 25A and 26** · [Review decisions](docs/design/Review25A.md) · [Power and reset](docs/design/Step26.md) · [Probe map](docs/Probes26.svg) · [Bench log](docs/design/Bench26.csv). Fabrication remains on hold.
 
-**A03 · Step 25 · [Component review](docs/design/Step25.md)** · [64 candidate records](assembly/Review25.csv). Independent reviews received.
+**A03 · Step 25 · [Component review](docs/design/Step25.md)** · [65 current candidate records](assembly/Review25.csv). Independent reviews received.
 
 **A03 · Step 24 · [Etched front copper](docs/design/Step24.md).** Zigbee, Thread and Z-Wave share one USB connection. The preview uses enhanced contrast.
 
@@ -78,7 +80,7 @@ Compare the results against the [Step 22 board](checks/Parity22.txt). The placem
 
 ## Next step
 
-Check capacitor bias curves, then close the remaining layout and assembly reviews. Capture USB power-loss behavior on the first sample. Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
+Review the U2 loop with distributed P4V0 capacitance, then close the remaining layout and assembly reviews. Capture USB power-loss behavior on the first sample. Resolve U14 solder mask and stencil capability, confirm the stackup and check the connector samples. Validate the hardware guard, absence of USB back-power, rail noise and simultaneous radio traffic on prototypes.
 
 ## Project language
 

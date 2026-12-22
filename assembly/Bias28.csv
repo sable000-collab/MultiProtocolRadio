@@ -1,0 +1,71 @@
+Ref,MPN,Role,Pin1,Pin2,Nominal_uF,Tol_pct,Bias_V,Delta_pct,Typical_uF,LowInitial_uF,Sensitivity_uF,Curve
+C1,CC1210KKX7R9BB225,Input,/VIN_FUSED,GND,2.2,10,12,-5,2.09,1.881,1.54836,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB225
+C1,CC1210KKX7R9BB225,Input,/VIN_FUSED,GND,2.2,10,15.5,-9,2.002,1.8018,1.48104,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB225
+C2,CC0805KRX7R7BB104,Ramp example vs EF_RTN,Net-(U1-dVdT),/EF_RTN,0.1,10,0.49,0,0.1,0.09,0.074205,https://yageogroup.com/download/specsheet/CC0805KRX7R7BB104
+C3,CC1206KKX7R9BB105,Filter source,P12_PROT,GND,1,10,12,-9,0.91,0.819,0.6732,https://yageogroup.com/download/specsheet/CC1206KKX7R9BB105
+C3,CC1206KKX7R9BB105,Filter source,P12_PROT,GND,1,10,15.5,-14,0.86,0.774,0.63495,https://yageogroup.com/download/specsheet/CC1206KKX7R9BB105
+C5,CC1210KKX7R9BB106,Buck input,/02 - Filter + buck/VIN_BUCK,GND,10,10,12,-45,5.5,4.95,3.978,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB106
+C5,CC1210KKX7R9BB106,Buck input,/02 - Filter + buck/VIN_BUCK,GND,10,10,15.5,-55,4.5,4.05,3.213,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB106
+C6,CC1210KKX7R9BB106,Buck input,/02 - Filter + buck/VIN_BUCK,GND,10,10,12,-45,5.5,4.95,3.978,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB106
+C6,CC1210KKX7R9BB106,Buck input,/02 - Filter + buck/VIN_BUCK,GND,10,10,15.5,-55,4.5,4.05,3.213,https://yageogroup.com/download/specsheet/CC1210KKX7R9BB106
+C7,CC0603KRX7R9BB104,HF bypass,/02 - Filter + buck/VIN_BUCK,GND,0.1,10,12,-3,0.097,0.0873,0.07191,https://yageogroup.com/download/specsheet/CC0603KRX7R9BB104
+C7,CC0603KRX7R9BB104,HF bypass,/02 - Filter + buck/VIN_BUCK,GND,0.1,10,15.5,-8,0.092,0.0828,0.068085,https://yageogroup.com/download/specsheet/CC0603KRX7R9BB104
+C8,CC0805KRX7R7BB473,SS curve pending,Net-(U2-SS),GND,0.047,10,0.8,,,,,
+C9,CC0603KRX7R7BB104,BST to SW differential pending,Net-(U2-BST),/02 - Filter + buck/SW_4V,0.1,10,,,,,,
+C10,CC1210KKX7R7BB226,Buck local,P4V0,GND,22,10,4,-10,19.8,17.82,14.6421,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C11,CC1210KKX7R7BB226,Buck local,P4V0,GND,22,10,4,-10,19.8,17.82,14.6421,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C12,CC1206KKX7R7BB106,LDO input,P4V0,GND,10,10,4,-13,8.7,7.83,6.426,https://yageogroup.com/download/specsheet/CC1206KKX7R7BB106
+C13,CC0805KKX7R7BB474,SET endpoint,Net-(U3-SET),GND,0.47,10,3.3,0,0.47,0.423,0.348764,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
+C14,C3225X7R1C226M250AC,LDO output,3V3_THR,GND,22,20,3.3,-3,21.34,17.072,14.0624,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3225x7r1c226m250ac.pdf
+C15,CC1206KKX7R7BB106,LDO input,P4V0,GND,10,10,4,-13,8.7,7.83,6.426,https://yageogroup.com/download/specsheet/CC1206KKX7R7BB106
+C16,CC0805KKX7R7BB474,SET endpoint,Net-(U4-SET),GND,0.47,10,3.3,0,0.47,0.423,0.348764,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
+C17,C3225X7R1C226M250AC,LDO output,3V3_ZW,GND,22,20,3.3,-3,21.34,17.072,14.0624,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3225x7r1c226m250ac.pdf
+C18,CC1206KKX7R7BB106,LDO input,P4V0,GND,10,10,4,-13,8.7,7.83,6.426,https://yageogroup.com/download/specsheet/CC1206KKX7R7BB106
+C19,CC0805KKX7R7BB474,SET endpoint,Net-(U5-SET),GND,0.47,10,3.3,0,0.47,0.423,0.348764,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
+C20,C3225X7R1C226M250AC,LDO output,3V3_ZB,GND,22,20,3.3,-3,21.34,17.072,14.0624,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3225x7r1c226m250ac.pdf
+C21,CC1206KKX7R7BB106,LDO input,P4V0,GND,10,10,4,-13,8.7,7.83,6.426,https://yageogroup.com/download/specsheet/CC1206KKX7R7BB106
+C22,CC0805KKX7R7BB474,SET endpoint,Net-(U6-SET),GND,0.47,10,3.3,0,0.47,0.423,0.348764,https://yageogroup.com/download/specsheet/CC0805KKX7R7BB474
+C23,C3225X7R1C226M250AC,LDO output,3V3_DIG,GND,22,20,3.3,-3,21.34,17.072,14.0624,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3225x7r1c226m250ac.pdf
+C24,CC0603JRNPO9BN102,C0G sense filter excluded,/04 - Supervisor/S1,GND,0.001,5,,,,,,
+C25,CC0603JRNPO9BN102,C0G sense filter excluded,/04 - Supervisor/S2,GND,0.001,5,,,,,,
+C26,CC0603JRNPO9BN102,C0G sense filter excluded,/04 - Supervisor/S3,GND,0.001,5,,,,,,
+C27,CC0603JRNPO9BN102,C0G sense filter excluded,/04 - Supervisor/S4,GND,0.001,5,,,,,,
+C28,CC0603KRX7R7BB104,Supervisor,P4V0,GND,0.1,10,4,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C29,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C30,CC0603KRX7R7BB104,Local bypass,3V3_THR,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C31,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C32,CC0603KRX7R7BB104,Local bypass,3V3_ZB,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C33,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C34,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C35,CC0603KRX7R6BB225,Bridge bypass,3V3_DIG,GND,2.2,10,3.3,-17,1.826,1.6434,1.3464,https://yageogroup.com/download/specsheet/CC0603KRX7R6BB225
+C36,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C37,CC0603KRX7R8BB105,Bridge IO,3V3_DIG,GND,1,10,3.3,-4,0.96,0.864,0.71145,https://yageogroup.com/download/specsheet/CC0603KRX7R8BB105
+C38,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C39,CC0603KRX7R8BB105,Bridge IO,3V3_DIG,GND,1,10,3.3,-4,0.96,0.864,0.71145,https://yageogroup.com/download/specsheet/CC0603KRX7R8BB105
+C40,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C41,CC0603KRX7R8BB105,Bridge IO,3V3_DIG,GND,1,10,3.3,-4,0.96,0.864,0.71145,https://yageogroup.com/download/specsheet/CC0603KRX7R8BB105
+C42,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C43,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C44,CC0603KRX7R7BB104,Local bypass,3V3_ZB,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C45,CC1210KKX7R7BB226,Module bulk,3V3_ZB,GND,22,10,3.3,-5,20.9,18.81,15.4836,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C46,CC0603KRX7R7BB104,Local bypass,3V3_ZB,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C47,CC0603KRX7R7BB104,Local bypass,3V3_ZB,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C48,CC0603KRX7R7BB104,Local bypass,3V3_ZB,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C49,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C50,CC0603KRX7R7BB104,Local bypass,3V3_THR,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C51,CC1210KKX7R7BB226,Module bulk,3V3_THR,GND,22,10,3.3,-5,20.9,18.81,15.4836,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C52,CC0603KRX7R7BB104,Local bypass,3V3_THR,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C53,CC0603KRX7R7BB104,Local bypass,3V3_THR,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C54,CC0603KRX7R7BB104,Local bypass,3V3_THR,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C55,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C56,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C57,CC1210KKX7R7BB226,Module bulk,3V3_ZW,GND,22,10,3.3,-5,20.9,18.81,15.4836,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C58,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C59,CC1210KKX7R7BB226,Module bulk,3V3_ZW,GND,22,10,3.3,-5,20.9,18.81,15.4836,https://yageogroup.com/download/specsheet/CC1210KKX7R7BB226
+C60,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C61,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C62,CC0603KRX7R7BB104,Local bypass,3V3_ZW,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C65,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C66,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C67,CC0603KRX7R7BB104,Local bypass,3V3_DIG,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104
+C68,CC0603KRX7R7BB104,Local bypass,3V3_AUX,GND,0.1,10,3.3,4,0.104,0.0936,0.077265,https://yageogroup.com/download/specsheet/CC0603KRX7R7BB104

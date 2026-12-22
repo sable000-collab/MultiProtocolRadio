@@ -49,8 +49,8 @@ print("U6 available within 300 mA after J3 and 56 mA typical bridge:",
 
 # TP2 modeled as an imposed source through Rs. C3, then L1 with DCR, then C5..7
 # in parallel with R5 + ESR + C4. State = (V3, IL1, Vbuck, V4).
-def response(rs, c_in, l, c4, esr, ramp, step, dt=.1):
-    c3=1.0  # uF, time in us and inductance in uH
+def response(rs, c_in, l, c4, esr, ramp, step, dt=.1, c3=1.0):
+    # c3 in uF, time in us and inductance in uH
     rd=.22+esr
     a=np.array([[-1/(rs*c3),-1/c3,0,0],[1/l,-.0062/l,-1/l,0],
                 [0,1/c_in,-1/(rd*c_in),1/(rd*c_in)],[0,0,1/(rd*c4),-1/(rd*c4)]])
