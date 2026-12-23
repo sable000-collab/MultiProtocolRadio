@@ -1,0 +1,7 @@
+PASS U15 UART0 data, flow, J7 debug, reset and PC00 boot path
+PASS U19 UART1 data, flow, J8 debug, reset and PC00 boot path
+PASS U23 UART2 data, flow, J9 debug, reset and PB01 boot path
+PASS pinned SDK file hashes: 17
+PASS BRD4205B USART0 loader transport
+EXPECTED REJECT custom default: SL_SERIAL_UART_TX_PIN: expected ('8',), got 0
+PASS custom USART0 transport with A03 override, GPIO activation still required
