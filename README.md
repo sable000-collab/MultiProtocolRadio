@@ -2,6 +2,8 @@
 
 A self-powered USB radio board for Raspberry Pi 4. One CP2108 exposes three independent radio interfaces and a service UART. The external 12 V input is the only power source. USB-C carries data and host detection.
 
+**Step 38 · [Claude audit and procurement decisions](docs/design/Step38.md)** · [Original report](docs/audits/SABLE_TriLink_A03_audit.md). Hardware frozen; procurement and CAM gates open.
+
 **Step 37 · [JLCPCB quote package](docs/design/Step37.md)** · [Export and verification](tools/quote37.py). Estimate only.
 
 **Step 36 · [Radio firmware feasibility](docs/design/Step36.md)** · [Source checks](checks/Firmware36.txt). Target builds and hardware verification pending.
@@ -98,7 +100,7 @@ Compare the results against the [Step 22 board](checks/Parity22.txt). The placem
 
 ## Next step
 
-Build and inspect the [radio profiles](docs/design/Step36.md). Compare supplier responses in the [quote worksheet](docs/design/Quote35.csv) before releasing manufacturing files.
+Follow the [Step 38 release gates](docs/design/Step38.md): monitor component availability, confirm any owner-fit parts, obtain CAM/assembler responses, and build and inspect the [radio profiles](docs/design/Step36.md). Antenna evidence is pending. Do not release manufacturing files before owner approval.
 
 ## Project language
 
