@@ -2,7 +2,7 @@
 
 **2026-12-28 · CONDITIONAL · Hardware frozen. No order or production release.**
 
-Claude independently reviewed the blind audit package, hardware snapshot `5b5c380fca373a9179cfc232dd0cf3c0be953b09`, and Step 37 export baseline `7574833c580281c853616027481f06cf6d9dcb62`. The [original report](../audits/SABLE_TriLink_A03_audit.md) is preserved verbatim in its original language (Russian) as external evidence; project decisions remain in English. SHA-256: `37da577e51d1a20c7772ad5be02e3d285ad8cc1f4097e7649bc424eab6d5f7e2`.
+Claude independently reviewed the blind audit package, hardware snapshot `5b5c380fca373a9179cfc232dd0cf3c0be953b09`, and Step 37 export baseline `7574833c580281c853616027481f06cf6d9dcb62`. The [original report](../../Claude/SABLE_TriLink_A03_audit.md) is preserved verbatim in its original language (Russian) as external evidence; project decisions remain in English. SHA-256: `37da577e51d1a20c7772ad5be02e3d285ad8cc1f4097e7649bc424eab6d5f7e2`.
 
 The reviewer found no P0/P1 defects, nine P2 and six P3 findings. Reported checks: 62 manifest entries, 272 nets, 1586 segments, 657 vias, 41 zones, six copper layers, 706 round plated holes, four plated slots, ten NPTH, and 212 SMT BOM/CPL positions. These are independent file checks, not new KiCad ERC/DRC runs or physical validation. They complement [Step 35](Step35.md) (Grok/Gemini), not supersede it. The report did not use the complete current project history. No finding presently justifies an unconditional copper change.
 
